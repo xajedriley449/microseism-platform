@@ -4,20 +4,38 @@ import { resolve } from 'path'
 
 export default defineConfig({
   plugins: [vue()],
-  root: process.cwd(),  // ✅ 明确指定项目根目录
+  root: process.cwd(),
+  
+  // ✅ 启用 Source Map
+  build: {
+    sourcemap: true,  // 生产环境也生成 source map
+  },
+  
   server: { 
-    host: '0.0.0.0',  // ✅ 改为 '0.0.0.0' 而不是 true
+    host: '0.0.0.0',
     port: 5173,
-    strictPort: true,  // ✅ 改为 true
-    open: true,  // ✅ 自动打开浏览器
+    strictPort: true,
+    open: true,
     cors: true,
+    
+    // ✅ HMR 热更新配置
+    hmr: {
+      overlay: true  // 显示错误覆盖层
+    },
+    
     fs: {
-      strict: false  // ✅ 允许访问项目根目录外的文件
+      strict: false
     }
   },
+  
   resolve: {
     alias: {
-      '@': resolve(__dirname, 'src')  // ✅ 配置路径别名
+      '@': resolve(__dirname, 'src')
     }
+  },
+  
+  // ✅ 优化依赖预构建
+  optimizeDeps: {
+    include: ['vue', 'vue-router', 'pinia', 'axios', 'element-plus']
   }
 })

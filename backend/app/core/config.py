@@ -35,6 +35,10 @@ class Settings(BaseSettings):
         """构建 Redis 连接字符串"""
         return f"redis://{self.REDIS_HOST}:{self.REDIS_PORT}/{self.REDIS_DB}"
     
+    # ✅ ML 服务配置
+    ML_SERVICE_URL: str = "http://localhost:9000"  # 开发环境
+    # ML_SERVICE_URL: str = "http://ml-service:9000"  # Docker 环境
+    
     class Config:
         env_file = ".env"
         env_file_encoding = "utf-8"
