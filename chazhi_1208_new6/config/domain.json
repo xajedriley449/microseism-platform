@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "domain_id": null,
+  "role": "正式XYZ计算域待核定",
+  "x_min_m": null,
+  "x_max_m": null,
+  "y_min_m": null,
+  "y_max_m": null,
+  "z_min_m": null,
+  "z_max_m": null,
+  "shape_xyz": null,
+  "xy_cell_m": 5.0,
+  "z_nominal_cell_m": 5.0,
+  "timezone": "Asia/Shanghai",
+  "calendar": ["2022-01-16", "2023-11-09"],
+  "splits": null,
+  "history": {"frames": 7, "rolling_days": 3, "lookback_days": 9},
+  "energy_edges_j": [1000.0, 10000.0, 100000.0],
+  "catalog_preview_xy": {
+    "role": "CAD候选走廊与全目录XY并集的描述性5米格网",
+    "bounds_xy_m": [-5.0, 3460.0, -145.0, 600.0],
+    "shape_xy": [693, 149]
+  }
+}

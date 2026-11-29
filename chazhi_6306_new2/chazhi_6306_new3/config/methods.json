@@ -1,0 +1,1 @@
+{"status":"not_trained","default_action":"data_audit_only","training_requires_explicit_user_request":true,"legacy_checkpoint_policy":"reject_by_default","static_plots_only":true}

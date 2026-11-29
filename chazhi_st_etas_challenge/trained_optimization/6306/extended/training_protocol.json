@@ -1,0 +1,43 @@
+{
+  "training_days": 118,
+  "training_events": 405,
+  "prefix_limits": [
+    "2020-06-05",
+    "2020-07-31",
+    "2020-09-25",
+    "2020-11-20",
+    "2021-01-15",
+    "2021-03-12",
+    "2021-05-07",
+    "2021-07-02"
+  ],
+  "negative_per_day": 8192,
+  "epochs": [
+    2,
+    5,
+    12,
+    20
+  ],
+  "scales": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "seed": 842,
+  "optimizer": "AdamW lr 0.0007, weight decay 0.02, 8 days per update, output penalty 0.10",
+  "code_sha256": "53fe8ffd32fe57081a795138eed9f3a667f1f89b244838bbac3b405a85650b86",
+  "source_hashes": {
+    "chazhi_6306_new6/config/domain.json": "2ee4b4252339f87f291125aef018c40db66bbea930879e355d75dc838ff1d252",
+    "chazhi_6306_new6/data/source/events_local.csv": "5318666420a577d67e58c3525f3fd8043fdd03efd5570e8711600d04ce763108",
+    "chazhi_6306_new6/data/reference/production_daily.csv": "ef00172cbac60729a412769ccefbaef575a1343914f85abe9a041c88154aca00",
+    "chazhi_6306_new6/data/reference/mining_positions_calibrated.csv": "97d58e033aa3d0a82a1fd7d9dc41ae28ee8e0aee387193dcd17caf0c92ca9456",
+    "chazhi_6306_new6/data/reference/mining_calibration.json": "0eab4d5108adf7790016d74097e33c338137ac0c4392ea92294423a95a67b43d",
+    "chazhi_6306_new6/data/source/manifest.json": "d65a1b6f21da25aa9916ac2f25bd88fe9ab25718524a9bee5009e85dc92de6d8"
+  },
+  "three_view_initial_encoders_sha256": {
+    "XY_seed42_best.pt": "f82548c67a2065089c52159e54b97c559d25a88e9b6d4ae013e31a4f555204b6",
+    "XZ_seed42_best.pt": "425672792076d2307e14e664de63bb09e18a7bada21fbc378404b48c13d48fe7",
+    "YZ_seed42_best.pt": "1377a0fdf96d31e47c1d2521791e22ecf07a7ec5a57247b793d2f5edd3bb3e1c"
+  },
+  "baseline_protocol": "be4a2c89f64007dbf1de5d695d52b46d9bb96767dd1c453d357eda0628f63576"
+}

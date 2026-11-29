@@ -1,0 +1,314 @@
+{
+  "candidate_grid": [
+    {
+      "name": "route3",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        40.0,
+        40.0,
+        5.0
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "advance_half",
+      "source": "advance",
+      "fraction": 0.5,
+      "widths": [
+        40.0,
+        40.0,
+        5.0
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "advance_full",
+      "source": "advance",
+      "fraction": 1.0,
+      "widths": [
+        40.0,
+        40.0,
+        5.0
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "advance_half_plus_xwide",
+      "source": "advance",
+      "fraction": 0.5,
+      "widths": [
+        50,
+        40,
+        5
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "recent_x_trend",
+      "source": "xtrend",
+      "fraction": 0.5,
+      "widths": [
+        40.0,
+        40.0,
+        5.0
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "recent_xyz_trend",
+      "source": "xyztrend",
+      "fraction": 0.5,
+      "widths": [
+        40.0,
+        40.0,
+        5.0
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "x_narrow_y_nominal",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        27,
+        40,
+        5
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "x_nominal_y_narrow",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        40,
+        27,
+        5
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "x_wide_y_narrow",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        52,
+        27,
+        5
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "xy_narrow",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        30,
+        30,
+        5
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "xy_wide",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        54,
+        54,
+        5
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "z_narrow",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        40,
+        40,
+        3.5
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "z_wide",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        40,
+        40,
+        7
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "advance_half_z_wide",
+      "source": "advance",
+      "fraction": 0.5,
+      "widths": [
+        40,
+        40,
+        7
+      ],
+      "tau": 2.0
+    },
+    {
+      "name": "recent_faster",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        40.0,
+        40.0,
+        5.0
+      ],
+      "tau": 1.0
+    },
+    {
+      "name": "recent_slower",
+      "source": "none",
+      "fraction": 0.0,
+      "widths": [
+        40.0,
+        40.0,
+        5.0
+      ],
+      "tau": 3.5
+    },
+    {
+      "name": "advance_half_slower",
+      "source": "advance",
+      "fraction": 0.5,
+      "widths": [
+        40,
+        40,
+        5
+      ],
+      "tau": 3.5
+    }
+  ],
+  "winner": "z_narrow",
+  "shortlist": [
+    "advance_half_plus_xwide",
+    "advance_half_slower",
+    "route3",
+    "x_wide_y_narrow",
+    "xy_wide",
+    "z_narrow"
+  ],
+  "stage": "validation then immutable evaluation",
+  "target": "min mean NLL without reduction in validation 1% hit count from incumbent",
+  "validation_sha256": {
+    "validation_analytic_grid.csv": "2bb73a9b964c035c0218b349fcbb99cb406df7f74ca393b8efe3ea11ccc68c15",
+    "validation_exact_shortlist.csv": "85aea58e8c756e2c5d4cd79ece09d41d29d6f2c0503dd08f255a5076fbc18f66"
+  },
+  "sources": {
+    "code_sha256": "b07a19e045ca7f29f8816ddc597b535c8510979ff4708d2f6fe3ce07ddf231f2",
+    "model_packet_sha256": "28cb6201ac818c9d12741fda2a2ee58d4c049815d6a6833318722751abcbe1e2",
+    "archive_score_sha256": "0fb908df8dfea62861d645e834ceaf606956b9081e5f953b9be9a7127f53159c",
+    "catalog": {
+      "chazhi_1208_new6/config/domain.json": "c56afc98c7876523442c1a236d749661cc01887d023bb08e2118fc71895259c0",
+      "chazhi_1208_new6/data/source/events_local.csv": "aeaa5d9d962f367938c7c49fcae5623129eff16f12cde7d6a192e6a63c4f1166",
+      "chazhi_1208_new6/data/source/daily_catalog.csv": "92737ea99c0f528dee2fe5ada9c5a8a705ac50debf57ef170965d001cf878626",
+      "chazhi_1208_new6/data/raw/monitoring/sos_observation_calendar.csv": "9a2ac90ecb719844292074faa5617d3e50b5413cf3061c512bc57f39c0aefa63",
+      "chazhi_1208_new6/config/spatial_pilot.json": "c129c8939fa7ad4ea055aa56376b2493e2b66d8c889e43e81b338ade8fd8b142",
+      "chazhi_1208_new6/results/new6_spatial_pilot_v1/cohort.csv": "ef0f90d0791ac94a311356409cc64755f88534b2a625d79a3c21e58755832c61"
+    },
+    "original_frozen_settings": {
+      "source_sha256": {
+        "results/v3_marked_process/1208/run_audit.json": "aeaddd1a77b653034bb22930adb3e9e524db07dfdd85b8ad25decf0bfdf67203",
+        "results/v3_marked_process/activity.py": "db0e1d5a38d6f4822a144e3180703f41c99cb4dc32536025dfa3ef61f6d1dcf6",
+        "results/v3_marked_process/face.py": "0e37701d1cc7323836d180d1b057d9c99b60f357582df2e8373b755a837c9a81",
+        "results/v3_marked_process/generative.py": "dc4ae7260b3a7d530dfe7028ddbfb315a5e40c5f504fee5f07ac719eed09b6a1",
+        "results/v3_marked_process/kernels.py": "2dc58f753936a8611efefdc2ede2a974b191367e5b2b84dc6ff160fc31edc84f",
+        "results/v3_marked_process/replay.py": "426647039efe562bf9fbc30c6e4159485061f6af28b1ebc738666fc090014129",
+        "catalog.py": "9602744b83f65ae4c157d33d919ee215fa9dfac623dd390a8566f0b3233a3fe4",
+        "temporal.py": "2a594ad2d352017a41b96e4a3cbcdf7d35871cdc6ac7c30c9ea9cb1a93bb61e1",
+        "spatial.py": "840a876f21769d89d8839ae136898407244ecdef8c7ebf8031862a09baec4617"
+      },
+      "site_source_sha256": {
+        "chazhi_1208_new6/config/domain.json": "c56afc98c7876523442c1a236d749661cc01887d023bb08e2118fc71895259c0",
+        "chazhi_1208_new6/data/source/events_local.csv": "aeaa5d9d962f367938c7c49fcae5623129eff16f12cde7d6a192e6a63c4f1166",
+        "chazhi_1208_new6/data/source/daily_catalog.csv": "92737ea99c0f528dee2fe5ada9c5a8a705ac50debf57ef170965d001cf878626",
+        "chazhi_1208_new6/data/raw/monitoring/sos_observation_calendar.csv": "9a2ac90ecb719844292074faa5617d3e50b5413cf3061c512bc57f39c0aefa63",
+        "chazhi_1208_new6/config/spatial_pilot.json": "c129c8939fa7ad4ea055aa56376b2493e2b66d8c889e43e81b338ade8fd8b142",
+        "chazhi_1208_new6/results/new6_spatial_pilot_v1/cohort.csv": "ef0f90d0791ac94a311356409cc64755f88534b2a625d79a3c21e58755832c61"
+      },
+      "face_source_sha256": {
+        "chazhi_1208_new6/data/source/daily_catalog.csv": "92737ea99c0f528dee2fe5ada9c5a8a705ac50debf57ef170965d001cf878626",
+        "chazhi_1208_new6/config/sixviews_face_anchors.json": "c3c368c341cc304779888bc6ef5bef1d00899713186a934e69a9987c8f67b7dc",
+        "chazhi_1208_new6/data/source/cad_registration.json": "b665fc788b42ef4c36b61b5fb0db8eb16c89810f5b23347c94557341d7da817d",
+        "chazhi_spatiotemporal_exploration/run_kde_external_1208.py": "ee47c85da03963672035162ce6d6a92917377871a688157dd7732b4df69ffcfd",
+        "chazhi_st_cross_workface/cd_transfer/catalog.py": "4e8475c475a6c4d3d1b825a3e0bca8735ef8f86dccdf66220959eb1cf8f61358"
+      },
+      "v3_protocol_lock": {
+        "protocol": "锁定方案.md",
+        "sha256": "8dc7d8bcc0665440f1d23a36269d425385f6c730ef68416c3faede7646aa294b",
+        "time_beijing": "2026-11-21T21:45:47+08:00"
+      },
+      "v3_cohort": "primary",
+      "training_days": 241,
+      "band_edges_j": [
+        1000.0,
+        10000.0,
+        100000.0
+      ],
+      "band_weights": [
+        1.0333546677313152,
+        1.202009392364828,
+        2.2743538844821014,
+        7.269096283706261
+      ],
+      "band_training_counts": [
+        1564,
+        1320,
+        82,
+        1
+      ],
+      "band_rule": "Median of 1+log1p(E_J/10000) within each v3 eligible training band; fixed representative if empty",
+      "empty_band_representatives_j": [
+        316.2278,
+        3162.2777,
+        31622.7766,
+        316227.766
+      ],
+      "prior_sha256_float64_le": {
+        "AB": [
+          "8fad5592481c6d0b6979a8425cf5a6ee3c968f925a1148bd23b9e4fa0ed3bd80",
+          "6a63682b767a63cf6cae25693817215e13f27506c5fc0d2350c37a8ad570da50",
+          "4d155c0fcb486fdace834f3b796c1ce98901b10860dc3e2fa66aeedbabcc16ac"
+        ],
+        "CD": [
+          "24b65e1cc52784f4d4f5b52027e88db58d3532e1064628db754311ea31736ba3",
+          "0afc2f6ee278a0d09ef536a5b59d72ba234caf9f3140631859da2fd240a9bd5e",
+          "ed36dae9924591d3ac1ce85c99ad68f55994b1d7b489549a1283867ea1f89b48"
+        ],
+        "all": [
+          "c54213a5b62bb05f678aea284e52ded6a96a277d073054f7a069408436fc2833",
+          "68f6d0cc6a11b3cf6e94469bfd79560791292a3e4f0afb757f185fa9b1aedf16",
+          "e275cb2b6615b95ae2435a9bc45c03ab8e6c5b2cf6c14062766c02f2627e7642"
+        ],
+        "energy": [
+          "c54213a5b62bb05f678aea284e52ded6a96a277d073054f7a069408436fc2833",
+          "68f6d0cc6a11b3cf6e94469bfd79560791292a3e4f0afb757f185fa9b1aedf16",
+          "e275cb2b6615b95ae2435a9bc45c03ab8e6c5b2cf6c14062766c02f2627e7642"
+        ]
+      },
+      "placebo": {
+        "seeds": [
+          43,
+          71,
+          109,
+          137,
+          211,
+          313,
+          419,
+          521
+        ],
+        "entropy": "seed, integer site, Gregorian target-day ordinal",
+        "rule": "Within-day pre-release history only; permute raw energy weights within energy band, normalize each permutation, then average component weights"
+      }
+    }
+  }
+}

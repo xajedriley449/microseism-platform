@@ -1,0 +1,23 @@
+{
+  "provenance": {
+    "site": "6306",
+    "sources": {
+      "chazhi_6306_new6/config/domain.json": "2ee4b4252339f87f291125aef018c40db66bbea930879e355d75dc838ff1d252",
+      "chazhi_6306_new6/data/source/events_local.csv": "5318666420a577d67e58c3525f3fd8043fdd03efd5570e8711600d04ce763108",
+      "chazhi_6306_new6/data/reference/production_daily.csv": "ef00172cbac60729a412769ccefbaef575a1343914f85abe9a041c88154aca00",
+      "chazhi_6306_new6/data/reference/mining_positions_calibrated.csv": "97d58e033aa3d0a82a1fd7d9dc41ae28ee8e0aee387193dcd17caf0c92ca9456",
+      "chazhi_6306_new6/data/reference/mining_calibration.json": "0eab4d5108adf7790016d74097e33c338137ac0c4392ea92294423a95a67b43d",
+      "chazhi_6306_new6/data/source/manifest.json": "d65a1b6f21da25aa9916ac2f25bd88fe9ab25718524a9bee5009e85dc92de6d8"
+    },
+    "code": "69d2f3c13b281c68ca48174c4ad19b90571f4fa69e34853cfe831ab6d135e4ee",
+    "protocol": "e3885326a1dca7c1bc4ab81c86d8305361901a35791f31a20da53dc646d76fed"
+  },
+  "best_nll": "history9",
+  "best_mae": "history9",
+  "guard": "route3_nb_0.15",
+  "n_candidates": 53,
+  "n_guard": 3,
+  "validation_days": 60,
+  "validation_events": 7,
+  "validation_calibration_days": 59
+}

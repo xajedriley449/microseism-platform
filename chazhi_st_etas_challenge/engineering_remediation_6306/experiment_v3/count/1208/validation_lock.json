@@ -1,0 +1,23 @@
+{
+  "provenance": {
+    "site": "1208",
+    "sources": {
+      "chazhi_1208_new6/config/domain.json": "c56afc98c7876523442c1a236d749661cc01887d023bb08e2118fc71895259c0",
+      "chazhi_1208_new6/data/source/events_local.csv": "aeaa5d9d962f367938c7c49fcae5623129eff16f12cde7d6a192e6a63c4f1166",
+      "chazhi_1208_new6/data/source/daily_catalog.csv": "92737ea99c0f528dee2fe5ada9c5a8a705ac50debf57ef170965d001cf878626",
+      "chazhi_1208_new6/data/raw/monitoring/sos_observation_calendar.csv": "9a2ac90ecb719844292074faa5617d3e50b5413cf3061c512bc57f39c0aefa63",
+      "chazhi_1208_new6/config/spatial_pilot.json": "c129c8939fa7ad4ea055aa56376b2493e2b66d8c889e43e81b338ade8fd8b142",
+      "chazhi_1208_new6/results/new6_spatial_pilot_v1/cohort.csv": "ef0f90d0791ac94a311356409cc64755f88534b2a625d79a3c21e58755832c61"
+    },
+    "code": "69d2f3c13b281c68ca48174c4ad19b90571f4fa69e34853cfe831ab6d135e4ee",
+    "protocol": "e3885326a1dca7c1bc4ab81c86d8305361901a35791f31a20da53dc646d76fed"
+  },
+  "best_nll": "route3_nb_0.8",
+  "best_mae": "delayed_threshold_14d_18",
+  "guard": "route3_nb_0.8",
+  "n_candidates": 53,
+  "n_guard": 3,
+  "validation_days": 16,
+  "validation_events": 22,
+  "validation_calibration_days": 15
+}

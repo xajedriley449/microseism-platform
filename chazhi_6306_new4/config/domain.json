@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "domain_id": "rect5m_xyz_20261108_v1",
+  "role": "论文计算域；工程轮廓仅作参照，不作硬掩膜",
+  "x_min_m": -50.0,
+  "x_max_m": 1470.0,
+  "y_min_m": 0.0,
+  "y_max_m": 535.0,
+  "z_min_m": -659.61,
+  "z_max_m": -288.68,
+  "xy_cell_m": 5.0,
+  "z_nominal_cell_m": 5.0,
+  "shape_xyz": [304, 107, 75],
+  "timezone": "Asia/Shanghai",
+  "calendar": ["2020-02-14", "2024-01-18"],
+  "splits": {"train_end": "2021-12-31", "validation_year": 2022, "evaluation_start": "2023-01-01"},
+  "history": {"frames": 7, "rolling_days": 3, "lookback_days": 9},
+  "energy_edges_j": [1000.0, 10000.0, 100000.0],
+  "pending_data": "Z保留原目录坐标；绝对高程基准和监测完整性未知。"
+}

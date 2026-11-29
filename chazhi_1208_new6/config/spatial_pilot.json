@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "study": "1208_spatial_pilot_v1",
+  "role": "描述性矩形内的同批日期试验。工作面边界和精确垂向联测待核。",
+  "forecast_origin": "北京时间目标日 00:00。采动日报按 D−2 及更早可用处理。",
+  "sources": {
+    "events_local.csv": "aeaa5d9d962f367938c7c49fcae5623129eff16f12cde7d6a192e6a63c4f1166",
+    "daily_catalog.csv": "92737ea99c0f528dee2fe5ada9c5a8a705ac50debf57ef170965d001cf878626",
+    "k47_section_layers.csv": "28306681611336d4e5f0cfcd3e8dba47c054fa7311282d79e636c52776edb555"
+  },
+  "grid": {
+    "bounds_xyz_m": [[-5, 3460], [-145, 600], [410, 1155]],
+    "cell_m": 5.0,
+    "array_order": "ZYX",
+    "mask": "full_rectangle",
+    "vertical_reference": "SOS 原始 Z，单位 m",
+    "expected_catalog_abcd": [4129, 3010, 295, 3]
+  },
+  "splits": {
+    "train": ["2022-01-16", "2023-02-28"],
+    "validation": ["2023-03-01", "2023-03-31"],
+    "evaluation": ["2023-04-01", "2023-07-31"]
+  },
+  "cohort": {
+    "target": "目录 C+D 次数非空且与同日 SOS 日报相符，包括已核实零日。",
+    "history": "D−9 至 D−1 的目录存在事件或全日报道核实为零，空白待核日不作为零。",
+    "history_lags_days": [9, 8, 7, 6, 5, 4, 3, 2, 1],
+    "normalization": "各视图分别计算 AB/CD 的 log1p 均值和方差，合并纳入训练目标日前窗的唯一日期，包含全部矩形格。",
+    "advance": "优先取同日日报日进尺。否则使用早期进尺表中非负且未标为步长矛盾的日进尺。",
+    "advance_lags_days": [8, 7, 6, 5, 4, 3, 2],
+    "expected": {
+      "train": {"days": 241, "cd_events": 83, "positive_days": 52},
+      "validation": {"days": 31, "cd_events": 56, "positive_days": 24},
+      "evaluation": {"days": 120, "cd_events": 105, "positive_days": 65}
+    }
+  },
+  "geology": {
+    "role": "K47 B–B′ 单孔层序代理。按原图标高与 Z 格求实际厚度交叠。空段、未定岩性和剖面外厚度计入 unknown。",
+    "vertical_offset_m": 0,
+    "slots": ["泥岩", "砂质泥岩", "粉砂岩", "细砂岩", "细粒砂岩", "中砂岩", "中粒砂岩", "2-2上", "2-2中", null, null, null, null, null, null, "unknown"]
+  }
+}

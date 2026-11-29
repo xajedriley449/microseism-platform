@@ -1,0 +1,15 @@
+{
+  "task_id": "supervision_bandwidth_pilot_v1",
+  "rho": 0.25,
+  "sigma_xy_m": [5, 10, 20, 80],
+  "sigma_z_m": [2.5, 10],
+  "seeds": [42, 43, 44],
+  "max_epochs": 50,
+  "patience": 8,
+  "effective_batch": 32,
+  "microbatch": 4,
+  "learning_rate": 0.001,
+  "gradient_clip": 5,
+  "selection": "2022 C+D raw-event XYZ NLL/event, three-seed arithmetic mean",
+  "tie_tolerance": 1e-6
+}

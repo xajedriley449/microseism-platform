@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/raw/**
+data/reference/**
+outputs/**
+!data/raw/README.md
+!data/reference/README.md
+!outputs/README.md

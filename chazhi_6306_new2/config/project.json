@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "project": "chazhi_6306_new2",
+  "stage": "01_geometry_audit",
+  "catalog": {
+    "path": "data/raw/6306_all.csv",
+    "sheet": 0,
+    "timezone": "Asia/Shanghai",
+    "columns": {},
+    "expected_reference_sha256": "d66087968f9104f975a218d1417b2a485ec8702f9f3852c8a0631df8d620db06"
+  },
+  "transform": {
+    "origin_world_xy_m": [39489249.8160, 3921105.0496],
+    "clockwise_degrees": 10.28178,
+    "source": "旧项目 data/data_trans copy-6306.py；待CAD控制点复核",
+    "survey_verified": false,
+    "x_positive_advance_verified": false,
+    "z_datum_verified": false,
+    "z_datum": "原始目录Z，暂不声称是绝对高程或深度"
+  },
+  "geometry": {
+    "control_points": "data/geometry/control_points.csv",
+    "control_tolerance_m": 2.0,
+    "face_polygon": "data/geometry/face_polygon_world.csv",
+    "face_survey_verified": false,
+    "background_path": "data/reference/GongZuoMian6306.png",
+    "background_local_extent_m": [-7.816, 1463.184, -7.0496, 270.9504],
+    "background_origin": "upper",
+    "background_registration_verified": false,
+    "old_rotated_path": "data/reference/6306_xyzet_rotated.csv",
+    "old_rotated_tolerance_m": 0.000061
+  },
+  "grid": {
+    "status": "DRAFT",
+    "bounds_mode": "history_proposal",
+    "proposal_before": "2022-01-01T00:00:00+08:00",
+    "proposal_note": "仅沿用旧实验训练截止日生成草案，新实验分期仍需确定",
+    "buffer_m": [150.0, 150.0, 50.0],
+    "cell_size_m": [50.0, 50.0, 25.0],
+    "fixed_bounds_local_m": null,
+    "fixed_bounds_source": "",
+    "max_voxels": 2000000
+  },
+  "geology": {
+    "boreholes": "data/geology/boreholes.csv",
+    "intervals": "data/geology/intervals.csv",
+    "voxel_fractions": "data/geology/voxel_fractions.csv"
+  },
+  "energy_band_edges_j": [1000.0, 10000.0, 100000.0]
+}

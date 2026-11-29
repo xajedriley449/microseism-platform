@@ -1,0 +1,267 @@
+{
+  "models": {
+    "fixed_gaussian": {
+      "mode": "daily",
+      "gaussian": "fixed",
+      "residual": false,
+      "epochs": [
+        0
+      ],
+      "validation_nll": 12.737159524282621,
+      "trainable_parameters": 0
+    },
+    "refit_gaussian": {
+      "mode": "daily",
+      "gaussian": "refit",
+      "residual": false,
+      "epochs": [
+        40,
+        45
+      ],
+      "validation_nll": 12.644052076128773,
+      "trainable_parameters": 6
+    },
+    "adaptive_gaussian": {
+      "mode": "daily",
+      "gaussian": "adaptive",
+      "residual": false,
+      "epochs": [
+        4,
+        1
+      ],
+      "validation_nll": 12.694156439046468,
+      "trainable_parameters": 258
+    },
+    "fixed_residual": {
+      "mode": "daily",
+      "gaussian": "fixed",
+      "residual": true,
+      "epochs": [
+        7,
+        15
+      ],
+      "validation_nll": 12.483053458574714,
+      "trainable_parameters": 833
+    },
+    "refit_residual": {
+      "mode": "daily",
+      "gaussian": "refit",
+      "residual": true,
+      "epochs": [
+        7,
+        12
+      ],
+      "validation_nll": 12.489589354868912,
+      "trainable_parameters": 839
+    },
+    "adaptive_residual": {
+      "mode": "daily",
+      "gaussian": "adaptive",
+      "residual": true,
+      "epochs": [
+        4,
+        4
+      ],
+      "validation_nll": 12.596417637146514,
+      "trainable_parameters": 1091
+    },
+    "gru_mean": {
+      "mode": "gru_mean",
+      "gaussian": "fixed",
+      "residual": true,
+      "epochs": [
+        2,
+        0
+      ],
+      "validation_nll": 12.48596319854752,
+      "trainable_parameters": 1817
+    },
+    "gru": {
+      "mode": "gru",
+      "gaussian": "fixed",
+      "residual": true,
+      "epochs": [
+        2,
+        0
+      ],
+      "validation_nll": 12.48549623108883,
+      "trainable_parameters": 1817
+    },
+    "tcn": {
+      "mode": "tcn",
+      "gaussian": "fixed",
+      "residual": true,
+      "epochs": [
+        2,
+        0
+      ],
+      "validation_nll": 12.484227985218505,
+      "trainable_parameters": 1769
+    }
+  },
+  "seeds": [
+    42,
+    137
+  ],
+  "temporal_parent": "fixed_residual",
+  "declared_choice": "fixed_residual",
+  "base_mean_x_relative_y_z": [
+    -1.9980782744232086,
+    205.60319333110067,
+    -595.9164320388352
+  ],
+  "base_sd_xyz": [
+    174.5923866141224,
+    130.21546887028552,
+    66.40281215633605
+  ],
+  "training_events_with_front": 412,
+  "geometry": "35 m XY residual knots with bilinear interpolation in multiplier space and all original Z bins; normalization exactly matches the fine scoring grid within FP32 precision",
+  "clock": "latest observation D-2; only archived mining and static covariates are passed at inference",
+  "covariate_source": {
+    "engineering": {
+      "sequence_lags_oldest_to_newest": [
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "sequence_scaling_source_range": [
+        "2020-02-06",
+        "2021-12-29"
+      ],
+      "sequence_scaling": {
+        "names": [
+          "face_x_m",
+          "advance_m",
+          "face_width_proxy_m",
+          "reported_active",
+          "face_x_m_missing",
+          "advance_m_missing",
+          "face_width_proxy_m_missing",
+          "reported_active_missing"
+        ],
+        "means": [
+          552.4779005527367,
+          1.1515350877192962,
+          260.89431116578737,
+          0.5670731707317073
+        ],
+        "stds": [
+          224.07432435878766,
+          1.1341551703903778,
+          0.3272205200654864,
+          0.4954807662947131
+        ],
+        "training_observed": [
+          666,
+          684,
+          666,
+          656
+        ]
+      },
+      "day_scaling": {
+        "names": [
+          "d2_face_x_m",
+          "d2_advance_m",
+          "d4_d2_advance_m",
+          "d8_d2_advance_m",
+          "d2_face_width_proxy_m",
+          "d2_reported_active",
+          "d8_d2_active_fraction",
+          "d2_face_x_m_missing",
+          "d2_advance_m_missing",
+          "d4_d2_advance_m_missing",
+          "d8_d2_advance_m_missing",
+          "d2_face_width_proxy_m_missing",
+          "d2_reported_active_missing",
+          "d8_d2_active_fraction_missing"
+        ],
+        "means": [
+          552.4779005527367,
+          1.1488286969253274,
+          3.450221893491126,
+          8.025681818181823,
+          260.89431116578737,
+          0.566412213740458,
+          0.5567359855334537
+        ],
+        "stds": [
+          224.07432435878766,
+          1.1327759169943135,
+          3.256454382157207,
+          7.1669150883493,
+          0.3272205200654864,
+          0.49556979111532923,
+          0.4491127218588591
+        ],
+        "training_observed": [
+          666,
+          683,
+          676,
+          660,
+          666,
+          655,
+          632
+        ]
+      },
+      "availability": "Archived retrospective D-2 cutoff; exact daily report dates, no forward fill, no contemporaneous actual mining or seismic inputs. Publication timestamps unverified.",
+      "missing_policy": "Include a missingness flag for each raw feature; fill its standardized value with zero.",
+      "face_parity": "Exact archived v3 center. The canonical D-2 centers agree within 1 mm wherever v3 has a position. Preserve v3's missing pre-anchor dates.",
+      "face_overlap_max_difference_m": 6.56891302242002e-05,
+      "canonical_position_only_days": 15,
+      "archived_face_source_sha256": {
+        "chazhi_6306_new6/data/reference/production_daily.csv": "ef00172cbac60729a412769ccefbaef575a1343914f85abe9a041c88154aca00",
+        "chazhi_6306_new4/data/reference/mining_monthly_calibration.csv": "1ec1fa6f81c34c59c0adcd8f3add16f877c737447ec4712dad214d64a6cf5944",
+        "chazhi_6306_new6/data/reference/mining_calibration.json": "0eab4d5108adf7790016d74097e33c338137ac0c4392ea92294423a95a67b43d"
+      }
+    },
+    "geology": "Static 170 borehole L06-L20 + unknown overlap fractions. Horizontally broadcast, not validated three-dimensional geology; absolute catalogue Z alignment is unresolved.",
+    "labels": {
+      "train": {
+        "days": 433,
+        "events": 415
+      },
+      "validation": {
+        "days": 119,
+        "events": 33
+      },
+      "evaluation": {
+        "days": 254,
+        "events": 137
+      }
+    },
+    "cohort_policy": "Frozen strict causal sample keys; availability inferred from catalogue activity only for cohort definition, never supplied as a model feature.",
+    "frozen_evaluation_event_key_parity": true,
+    "input_sha256": {
+      "chazhi_6306_new6/config/domain.json": "2ee4b4252339f87f291125aef018c40db66bbea930879e355d75dc838ff1d252",
+      "chazhi_6306_new6/data/source/events_local.csv": "5318666420a577d67e58c3525f3fd8043fdd03efd5570e8711600d04ce763108",
+      "chazhi_6306_new6/data/reference/production_daily.csv": "ef00172cbac60729a412769ccefbaef575a1343914f85abe9a041c88154aca00",
+      "chazhi_6306_new6/data/reference/mining_positions_calibrated.csv": "97d58e033aa3d0a82a1fd7d9dc41ae28ee8e0aee387193dcd17caf0c92ca9456",
+      "chazhi_6306_new6/data/reference/mining_calibration.json": "0eab4d5108adf7790016d74097e33c338137ac0c4392ea92294423a95a67b43d",
+      "chazhi_6306_new6/data/source/manifest.json": "d65a1b6f21da25aa9916ac2f25bd88fe9ab25718524a9bee5009e85dc92de6d8",
+      "chazhi_6306_new6/stratified_count_reconstruction/profile_excerpt.csv": "cccb3b3f9d4fdf28541c4118ddb06c1ef63dbef1eef976129d693e28059328c0",
+      "chazhi_6306_new6/src/vertical_mining_ablation.py": "98e7d614202a1a446a313041c050a999bfc1d5a6979f760290638aee3a63b797",
+      "chazhi_st_event_process/results/v3_marked_process/6306/run_audit.json": "9c9f8f3499881c83db2a195c295c925e73f98f382cda86f305bc901ab0675070",
+      "chazhi_st_etas_challenge/trained_optimization/6306/extended/evaluation_events.csv": "c59428d2b22b4fcbd54224648bf4c86683edf586b6c51f4dd3f7eaea8c602658"
+    }
+  },
+  "cohort_strict": {
+    "train": {
+      "positive_days": 125,
+      "events": 412
+    },
+    "validation": {
+      "positive_days": 26,
+      "events": 33
+    },
+    "evaluation": {
+      "positive_days": 105,
+      "events": 137
+    }
+  },
+  "heldout_note": "Same-face historical development replay, dates previously seen in prior experiments"
+}

@@ -1,0 +1,49 @@
+{
+  "min_xyz_m": [
+    -300.0,
+    -500.0,
+    -1050.0
+  ],
+  "max_xyz_m": [
+    1800.0,
+    800.0,
+    -50.0
+  ],
+  "history_events_used": 3725,
+  "before_exclusive": "2022-01-01T00:00:00+08:00",
+  "buffer_xyz_m": [
+    150,
+    150,
+    50
+  ],
+  "rounding_xyz_m": [
+    100,
+    100,
+    50
+  ],
+  "is_final_engineering_domain": false,
+  "face_polygon_used": false,
+  "later_events_used_to_choose_bounds": false,
+  "version": "observation_domain_v1",
+  "status": "固定区域预测观测域；工程因果边界未核实",
+  "research_object": "6306及邻近区域微震活动",
+  "role": "固定计算与候选评价外框",
+  "coordinate_frame": "工作面轴向局部u/v；原始微震Z保持不变",
+  "z_datum_verified": false,
+  "monitoring_coverage_verified": false,
+  "cell_xyz_m": [
+    50,
+    50,
+    50
+  ],
+  "shape_xyz": [
+    42,
+    26,
+    20
+  ],
+  "is_mining_influence_boundary": false,
+  "boundary_revision_rule": "需要独立工程/监测依据；不得因看到测试事件或预测成绩而扩缩域。",
+  "evaluation_rule": "第一版保留整个外框，地质未知不剔除；若之后新增有效监测掩膜，所有模型统一使用并重新报告有效体积。",
+  "out_of_domain_rule": "全量保留并独立报告事件与高能事件；域内指标不声称覆盖全空间。",
+  "source_geometry_as_of": "2024-04 CAD用于回顾性空间核查；未作为2022年前已知几何证明。"
+}

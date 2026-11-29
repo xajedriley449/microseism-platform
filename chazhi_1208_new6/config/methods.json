@@ -1,0 +1,13 @@
+{
+  "status": "source_preparation_and_exploratory_daily_count_baseline",
+  "daily_count_baseline": {
+    "scope": "全目录记录，续表及其已核对重叠段每天均有事件记录的连续窗口",
+    "target": "C+D，事件能量大于等于10000 J",
+    "calendar": ["2023-03-01", "2023-07-31"],
+    "reference_end": "2023-05-31",
+    "validation_end": "2023-06-30",
+    "methods": ["constant", "history9"],
+    "probability_rate_epsilon": 0.000001,
+    "status": "historical_catalog_sanity_check"
+  }
+}

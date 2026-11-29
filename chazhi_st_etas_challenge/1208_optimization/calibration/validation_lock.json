@@ -1,0 +1,23 @@
+{
+  "selection": {
+    "overall": [
+      0.25,
+      1.0
+    ],
+    "calibration": [
+      0.0,
+      1.25
+    ],
+    "threeview": [
+      0.25,
+      1.0
+    ]
+  },
+  "validation_sha256": "9a7af017296e05e7d6b7b2aaf28d844556c083976da1ead5b67b0d70d48486d9",
+  "protocol_sha256": "2565473c4a575c8d9c859e1e89558e835b0375fb14959e9537020487640f8208",
+  "validation_max_replay_error": {
+    "route3": 5.0189110645249e-07,
+    "XYZ": 0.0,
+    "XYZ_MS": 1.1372061639036701e-06
+  }
+}

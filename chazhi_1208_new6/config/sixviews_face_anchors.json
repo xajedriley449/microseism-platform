@@ -1,0 +1,72 @@
+{
+  "description": "在已匹配到 SOS 目录坐标的日报图上，读取连通两侧巷道的采空区填充北缘。像素从左上角起算。",
+  "registration_evidence": "data/raw/geometry/monitoring_coordinate_evidence.json",
+  "anchors": [
+    {
+      "date": "2022-03-07",
+      "cumulative_m": 2543.4,
+      "report": "日报/最新综合日报表/2022/3月/3.7/石拉乌素煤矿防冲监测日分析报告3.7.docx",
+      "image_member": "word/media/image4.png",
+      "image_sha256": "2cba32e495114484b34ba31bb390fc323ba07e315460b0b8a12cb764659538b4",
+      "front_pixels": [[164, 282], [337, 285]],
+      "sos_x_from_u": [1.69311509832698, 5210.34985620528],
+      "sos_y_from_v": [-1.67147394056526, 5783.43015238749],
+      "fit": "横向沿用 CAD 巷道控制。纵向用图上纵尺度，以当天已匹配的源行 144 约束原点。"
+    },
+    {
+      "date": "2022-08-06",
+      "cumulative_m": 2629.6,
+      "report": "日报/最新综合日报表/2022/8月/8.7/石拉乌素煤矿防冲监测日分析报告8.6.docx",
+      "image_member": "word/media/image5.png",
+      "image_sha256": "995f4bd5e4d87fbd2069d7e9503f447bd68008326c13eb5aa20eccb77402d015",
+      "front_pixels": [[290, 619], [590, 619]],
+      "sos_x_from_u": [0.9643791299231987, 5212.1961637980485],
+      "sos_y_from_v": [-0.9640498410351264, 5984.69587258949],
+      "fit": "用同图四个已匹配事件标记分别拟合横、纵轴，纵向最大残差 0.15 m。"
+    },
+    {
+      "date": "2023-02-18",
+      "cumulative_m": 2819.5,
+      "report": "日报/最新综合日报表/2023/2月/2.19/石拉乌素煤矿防冲监测日分析报告2.18.pdf",
+      "image_member": "第 8 页 IM65.jpg",
+      "image_sha256": "e7942fdc47ec4acacf7f2aade6d5d2f201f5db0cdb8bb78ecc8fab200d5c0bee",
+      "front_pixels": [[231, 275], [439, 279]],
+      "sos_x_from_u": [1.39014028568288, 5170.2267308795],
+      "sos_y_from_v": [-1.38926662800704, 5956.54871758372],
+      "fit": "用同日报告图上的 24 个匹配事件标记拟合横、纵轴，图上误差 RMSE 0.363 px。"
+    },
+    {
+      "date": "2023-04-30",
+      "cumulative_m": 2983.1,
+      "report": "日报/最新综合日报表/2023/5月/5.1/石拉乌素煤矿防冲监测日分析报告4.30.docx",
+      "image_member": "word/media/image4.png",
+      "image_sha256": "2b8c5ad22e03778f3194761e2a2801a865ab97d7be929a1dc7282c3bd5a9a3b1",
+      "front_pixels": [[96, 328], [349, 328]],
+      "sos_x_from_u": [1.142788693879, 5381.370077402499],
+      "sos_y_from_v": [-1.142791187161, 6123.264968137974],
+      "fit": "在图中匹配 104 条目录事件中的 87 个独立标记，像素残差 RMSE 0.659 px。"
+    },
+    {
+      "date": "2023-06-30",
+      "cumulative_m": 3001.8,
+      "report": "日报/最新综合日报表/2023/7月/7.1/石拉乌素煤矿防冲监测日分析报告6.30.docx",
+      "image_member": "word/media/image6.png",
+      "image_sha256": "d4e366ff2b2c76c5c525870e1a2ced701f1b000d9dca625d0477eb8c2f3b7a78",
+      "front_pixels": [[107, 421], [450, 424]],
+      "sos_x_from_u": [0.84011724315458, 5402.521338631425],
+      "sos_y_from_v": [-0.8405315700138658, 6112.180368962244],
+      "fit": "图中匹配 49 条目录事件中的 37 个独立标记，像素残差 RMSE 0.237 px。端点宽度按两侧巷道裁取。"
+    },
+    {
+      "date": "2023-07-31",
+      "cumulative_m": 3039.8,
+      "report": "日报/最新综合日报表/2023/8月/8.1/石拉乌素煤矿防冲监测日分析报告7.31.docx",
+      "image_member": "word/media/image5.png",
+      "image_sha256": "f35d997720b30f34f31bc5ca14dacbd276d01dd334935576d66146db04f1ad82",
+      "front_pixels": [[137, 179], [315, 179]],
+      "sos_x_from_u": [1.6120086838879926, 5269.848970859549],
+      "sos_y_from_v": [-1.6176753316765722, 6098.235233369978],
+      "fit": "图中匹配全部 5 条目录事件，像素残差 RMSE 0.371 px。"
+    }
+  ]
+}

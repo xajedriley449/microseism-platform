@@ -1,0 +1,9 @@
+stage,cohort,model,days,events,hit_5,event_weighted_hit_5_fraction
+cold,all_eligible,stat_static_layout,2393,1764,166,0.09410430839002268
+cold,all_eligible,stat_plan_nominal,2393,1764,255,0.1445578231292517
+cold,all_eligible,stat_plan_mix,2393,1764,379,0.21485260770975056
+cold,all_eligible,cnn_plan_mix,2393,1764,319,0.18083900226757368
+rolling,full,stat_engineering,1914,1593,436,0.27369742623979915
+rolling,full,stat_7days,1914,1593,764,0.4795982423101067
+rolling,full,stat_4plus3,1914,1593,751,0.4714375392341494
+rolling,full,cnn_7days,1914,1593,658,0.4130571249215317

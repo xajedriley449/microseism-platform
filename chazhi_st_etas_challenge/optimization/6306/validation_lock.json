@@ -1,0 +1,23 @@
+{
+  "selected_three_view_weight": 1.0,
+  "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "endpoint_tiebreak": "prefer smaller weight",
+  "objective": "validation event mean mass NLL",
+  "validation_events": 33,
+  "input_event_archive_sha256": "be4a2c89f64007dbf1de5d695d52b46d9bb96767dd1c453d357eda0628f63576",
+  "checkpoint_sha256": {
+    "42": "13255c23f79c695281ac5d00c9a533f7d5165eb885e6d2a88c82a8289a1ea34b",
+    "43": "d5dc27d106117829bca623944d9c4a337915a6d3304cad3aa428bfbaf0a93301",
+    "44": "f8191912c71f884ca8a940fa9908085fcf12fa1ddbabbc17a023d14632cfd046"
+  },
+  "validation_mass_nll_parity_max": {
+    "raw_dynamic": 9.485269281128694e-08,
+    "T_D2_refit": 1.7763568394002505e-15
+  }
+}

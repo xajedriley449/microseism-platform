@@ -1,0 +1,7 @@
+# Use existing env2. Do not blindly replace its CUDA PyTorch build.
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+torch

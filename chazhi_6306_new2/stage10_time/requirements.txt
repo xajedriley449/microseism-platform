@@ -1,0 +1,6 @@
+# 现有env2一般已具备。不要用本文件更换已可用的CUDA版PyTorch。
+numpy>=1.24,<3
+pandas>=1.5,<3
+scikit-learn>=1.2,<2
+matplotlib>=3.6,<4
+# torch>=2.1 由现有env2提供（用户当前2.1.1+cu118）。

@@ -1,0 +1,6 @@
+# Existing env2 already has these. Do not automatically replace the CUDA torch build.
+numpy
+pandas
+scipy
+matplotlib
+torch

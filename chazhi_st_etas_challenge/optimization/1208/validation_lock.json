@@ -1,0 +1,42 @@
+{
+  "winner": "geometric_0.25",
+  "source_lock": {
+    "code_sha256": "7e89db3175c104b75905a613b5d7325d43322a5b6674979c3c2d35d26f5b1ba1",
+    "weights": {
+      "XYZ/42": "697cff30419453155e92a27d698d0cb4f1b1e6b230fbcfecb7bc79b635ed01bb",
+      "XYZ/43": "58b44862de51959b315956e4c4879413d8c81910fa88097866635dc8ceb1d7df",
+      "XYZ/44": "db97dcb558f1734f59f50494fd281d060f7dbf3f7408d7cbe1fdda72fb0786e3",
+      "XYZ_MS/42": "8cd54139ad44e19d0c1344fc818298b48ecbfc32a5ddeb44315fd85d7373e3ad",
+      "XYZ_MS/43": "539b09b86037e22262d119073f7d576d3ee8acb5aed81367cd78347e94f0b3b1",
+      "XYZ_MS/44": "e5cbc75e6e4fa9393d52fb50d4cd9ef19d0df58304a71e64b815b84c6001d5c8"
+    },
+    "route3_event_scores_sha256": "0fb908df8dfea62861d645e834ceaf606956b9081e5f953b9be9a7127f53159c",
+    "neural_event_scores_sha256": "550cf78644b835ac8e7dd7eae7f1021da21a2abf66eb8c89c2ae1e3bbcd48e81",
+    "neural_protocol_sha256": "a89e43150c548bcd553a364bfe20490574f086a281e7019673ee6409b57716cd",
+    "catalog": {
+      "chazhi_1208_new6/config/domain.json": "c56afc98c7876523442c1a236d749661cc01887d023bb08e2118fc71895259c0",
+      "chazhi_1208_new6/data/source/events_local.csv": "aeaa5d9d962f367938c7c49fcae5623129eff16f12cde7d6a192e6a63c4f1166",
+      "chazhi_1208_new6/data/source/daily_catalog.csv": "92737ea99c0f528dee2fe5ada9c5a8a705ac50debf57ef170965d001cf878626",
+      "chazhi_1208_new6/data/raw/monitoring/sos_observation_calendar.csv": "9a2ac90ecb719844292074faa5617d3e50b5413cf3061c512bc57f39c0aefa63",
+      "chazhi_1208_new6/config/spatial_pilot.json": "c129c8939fa7ad4ea055aa56376b2493e2b66d8c889e43e81b338ade8fd8b142",
+      "chazhi_1208_new6/results/new6_spatial_pilot_v1/cohort.csv": "ef0f90d0791ac94a311356409cc64755f88534b2a625d79a3c21e58755832c61"
+    }
+  },
+  "candidates": [
+    "route3",
+    "xyz",
+    "xyz_ms",
+    "geometric_0.1",
+    "geometric_0.25",
+    "geometric_0.5",
+    "static_residual_0.1",
+    "static_residual_0.25",
+    "static_residual_0.5",
+    "static_residual_1",
+    "environment_residual_0.1",
+    "environment_residual_0.25",
+    "environment_residual_0.5",
+    "environment_residual_1"
+  ],
+  "validation_sha256": "8103449d5d4e3a573f4815f2e3bb0c0757cc897bd4d26a8a4f5d43918b7bec8b"
+}

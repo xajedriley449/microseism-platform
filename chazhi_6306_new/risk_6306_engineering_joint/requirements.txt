@@ -1,0 +1,7 @@
+# Use the existing env2. Do not upgrade a working PyTorch installation for this package.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch

@@ -1,0 +1,191 @@
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# Virtual environments
+.conda/
+.venv/
+BasicTS/
+myenv/
+.venv*/
+
+# ==================== IDEs ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vs/
+*.code-workspace
+
+# ==================== Environment variables ====================
+.env
+*.env
+.env.local
+.env.development
+.env.production
+backend/.env
+frontend/.env
+
+# ==================== Database ====================
+*.db
+*.sqlite3
+*.sql
+*.dump
+*.pgdata
+
+# ==================== Logs ====================
+*.log
+logs/
+*.out
+*.err
+
+# ==================== Node.js ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-debug.log*
+lerna-debug.log*
+
+# ==================== Frontend build ====================
+frontend/dist/
+frontend/.vite/
+frontend/.nuxt/
+frontend/.output/
+frontend/build/
+
+# ==================== Docker ====================
+docker-compose.override.yml
+*.pid
+
+# ==================== OS ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.bak
+
+# ==================== Test coverage ====================
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+coverage.xml
+*.cover
+.hypothesis/
+.nyc_output
+
+# ==================== Jupyter Notebook ====================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==================== Model files (太大，不提交) ====================
+*.pth
+*.pt
+*.h5
+*.pkl
+*.joblib
+*.ckpt
+checkpoints/
+saved_models/
+backend/app/ml/models/*.pth
+backend/app/ml/models/*.pt
+backend/app/ml/models/*.h5
+
+# ==================== Data files (太大，不提交) ====================
+*.csv
+*.parquet
+*.feather
+*.hdf5
+*.xlsx
+*.xls
+data/raw/
+data/processed/
+data/interim/
+data/external/
+!data/.gitkeep
+!data/README.md
+
+# ==================== Temporary files ====================
+tmp/
+temp/
+*.tmp
+*.swp
+.cache/
+
+# ==================== Redis dump ====================
+dump.rdb
+
+# ==================== PostgreSQL ====================
+*.pgdata
+
+# ==================== Alembic ====================
+alembic/versions/*.pyc
+
+# ==================== macOS ====================
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# ==================== Windows ====================
+ehthumbs.db
+Thumbs.db:encryptable
+
+# ==================== Linux ====================
+*~
+.fuse_hidden*
+.nfs*
+
+# ==================== Celery ====================
+celerybeat-schedule
+celerybeat.pid
+
+# ==================== MyPy ====================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ==================== Pyre ====================
+.pyre/
+
+# ==================== Pytype ====================
+.pytype/
+
+# ==================== Backup files ====================
+*.bak
+*.backup
+*~
+
+# ==================== Sensitive files ====================
+secrets.yaml
+credentials.json
+*.key
+*.pem
+*.crt
+
+# ==================== 项目特定 ====================
+# 如果有备份目录
+backups/
+archives/
+
+# 如果有上传文件目录
+uploads/
+media/
+
+# 如果有配置文件
+config/local.py
+config/secret.py

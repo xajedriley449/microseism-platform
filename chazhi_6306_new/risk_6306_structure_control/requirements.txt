@@ -1,0 +1,8 @@
+# Reuse the same env2 and PyTorch build as the original 15-epoch experiment.
+# Do not upgrade packages for this comparison. Versions are recorded in outputs.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch

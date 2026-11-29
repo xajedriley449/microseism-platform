@@ -1,0 +1,8 @@
+{
+  "epoch": 20,
+  "strength": 1.0,
+  "checkpoint_sha256": "9a2ce90907fae9b2209a7620779180829da654a131dee0375c49a4ef4c9130d4",
+  "validation_profile_sha256": "104f0e722828df2be54041fb1b5270fabe14232e73efdaf46f1433b20407e0f4",
+  "validation_score": 13.006143015492366,
+  "criterion": "within 33 validation events, exact mean mass NLL"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "completed_and_stopped",
+  "output": "results/rect5m_mining_fusion",
+  "models": ["mining_mask_control", "mining_history"],
+  "seeds": [42, 43, 44],
+  "availability": "D-8..D-2 at target D 00:00 Asia/Shanghai; assumed_available when release time absent",
+  "features": ["a1", "S3", "S7", "L", "R", "a1_valid", "S3_valid", "S7_valid", "L_valid", "R_valid"],
+  "training": {"lr": 0.001, "max_epochs": 50, "patience": 8, "effective_batch": 32, "microbatch": 4, "gradient_clip": 5, "amp": true},
+  "fusion": {"mlp": "10-16-28 SiLU", "feature_modulation": 0.5, "count_modulation": 0.75, "last_layer_zero_init": true},
+  "count_baselines": {"models": ["poisson_mask_control", "poisson_history"], "l2": 0.01, "optimizer": "L-BFGS-B", "maxiter": 500},
+  "static_only": true,
+  "pending_data": "report release timestamps, monitoring completeness, location accuracy and absolute Z datum unresolved"
+}

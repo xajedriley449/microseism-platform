@@ -1,0 +1,267 @@
+{
+  "winner": {
+    "method": "lead_d28_cap0.55_k1.5",
+    "expert": "lead",
+    "cap": 0.55,
+    "half_life": 28,
+    "response": 1.5,
+    "fixed": false
+  },
+  "candidates": [
+    {
+      "method": "route3",
+      "expert": "mean3",
+      "cap": 0.0,
+      "half_life": 14,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "lead_d7_cap0.25_k0.75",
+      "expert": "lead",
+      "cap": 0.25,
+      "half_life": 7,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "lead_d7_cap0.25_k1.5",
+      "expert": "lead",
+      "cap": 0.25,
+      "half_life": 7,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "lead_d7_cap0.55_k0.75",
+      "expert": "lead",
+      "cap": 0.55,
+      "half_life": 7,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "lead_d7_cap0.55_k1.5",
+      "expert": "lead",
+      "cap": 0.55,
+      "half_life": 7,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "lead_d14_cap0.25_k0.75",
+      "expert": "lead",
+      "cap": 0.25,
+      "half_life": 14,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "lead_d14_cap0.25_k1.5",
+      "expert": "lead",
+      "cap": 0.25,
+      "half_life": 14,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "lead_d14_cap0.55_k0.75",
+      "expert": "lead",
+      "cap": 0.55,
+      "half_life": 14,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "lead_d14_cap0.55_k1.5",
+      "expert": "lead",
+      "cap": 0.55,
+      "half_life": 14,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "lead_d28_cap0.25_k0.75",
+      "expert": "lead",
+      "cap": 0.25,
+      "half_life": 28,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "lead_d28_cap0.25_k1.5",
+      "expert": "lead",
+      "cap": 0.25,
+      "half_life": 28,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "lead_d28_cap0.55_k0.75",
+      "expert": "lead",
+      "cap": 0.55,
+      "half_life": 28,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "lead_d28_cap0.55_k1.5",
+      "expert": "lead",
+      "cap": 0.55,
+      "half_life": 28,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d7_cap0.25_k0.75",
+      "expert": "mean3",
+      "cap": 0.25,
+      "half_life": 7,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d7_cap0.25_k1.5",
+      "expert": "mean3",
+      "cap": 0.25,
+      "half_life": 7,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d7_cap0.55_k0.75",
+      "expert": "mean3",
+      "cap": 0.55,
+      "half_life": 7,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d7_cap0.55_k1.5",
+      "expert": "mean3",
+      "cap": 0.55,
+      "half_life": 7,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d14_cap0.25_k0.75",
+      "expert": "mean3",
+      "cap": 0.25,
+      "half_life": 14,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d14_cap0.25_k1.5",
+      "expert": "mean3",
+      "cap": 0.25,
+      "half_life": 14,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d14_cap0.55_k0.75",
+      "expert": "mean3",
+      "cap": 0.55,
+      "half_life": 14,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d14_cap0.55_k1.5",
+      "expert": "mean3",
+      "cap": 0.55,
+      "half_life": 14,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d28_cap0.25_k0.75",
+      "expert": "mean3",
+      "cap": 0.25,
+      "half_life": 28,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d28_cap0.25_k1.5",
+      "expert": "mean3",
+      "cap": 0.25,
+      "half_life": 28,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d28_cap0.55_k0.75",
+      "expert": "mean3",
+      "cap": 0.55,
+      "half_life": 28,
+      "response": 0.75,
+      "fixed": false
+    },
+    {
+      "method": "mean3_d28_cap0.55_k1.5",
+      "expert": "mean3",
+      "cap": 0.55,
+      "half_life": 28,
+      "response": 1.5,
+      "fixed": false
+    },
+    {
+      "method": "fixed_lead_0.15",
+      "expert": "lead",
+      "cap": 0.15,
+      "half_life": 14,
+      "response": 0.75,
+      "fixed": true
+    },
+    {
+      "method": "fixed_lead_0.3",
+      "expert": "lead",
+      "cap": 0.3,
+      "half_life": 14,
+      "response": 0.75,
+      "fixed": true
+    },
+    {
+      "method": "fixed_mean3_0.15",
+      "expert": "mean3",
+      "cap": 0.15,
+      "half_life": 14,
+      "response": 0.75,
+      "fixed": true
+    },
+    {
+      "method": "fixed_mean3_0.3",
+      "expert": "mean3",
+      "cap": 0.3,
+      "half_life": 14,
+      "response": 0.75,
+      "fixed": true
+    }
+  ],
+  "source_lock": {
+    "code_sha256": "f8ff22338c4e96fd8243bc6aba6aa3499257c97b6521d1aaa692c8f1eacf3bd2",
+    "train_module_sha256": "57a8b02bd807cd3fbfb0696d5b77ccb4dc3a5f73bf06807ca4af9367ff706672",
+    "learned_weights": {
+      "0.01": "1a6a09516fcbebccce77dbf5e05773db3d91e7f4f79a34b6b076ef7dfc9676fd",
+      "0.075": "131324d477d783253744b604e706709711d390baf291aee4f61f2a5182f982c7"
+    },
+    "catalogue": {
+      "chazhi_1208_new6/config/domain.json": "c56afc98c7876523442c1a236d749661cc01887d023bb08e2118fc71895259c0",
+      "chazhi_1208_new6/data/source/events_local.csv": "aeaa5d9d962f367938c7c49fcae5623129eff16f12cde7d6a192e6a63c4f1166",
+      "chazhi_1208_new6/data/source/daily_catalog.csv": "92737ea99c0f528dee2fe5ada9c5a8a705ac50debf57ef170965d001cf878626",
+      "chazhi_1208_new6/data/raw/monitoring/sos_observation_calendar.csv": "9a2ac90ecb719844292074faa5617d3e50b5413cf3061c512bc57f39c0aefa63",
+      "chazhi_1208_new6/config/spatial_pilot.json": "c129c8939fa7ad4ea055aa56376b2493e2b66d8c889e43e81b338ade8fd8b142",
+      "chazhi_1208_new6/results/new6_spatial_pilot_v1/cohort.csv": "ef0f90d0791ac94a311356409cc64755f88534b2a625d79a3c21e58755832c61"
+    },
+    "route3_archive": "0fb908df8dfea62861d645e834ceaf606956b9081e5f953b9be9a7127f53159c",
+    "train_receipt": "c755c72c6321392b204260312538a101d4ce6fc66f903cba865267b2d2b7011d",
+    "expert_validation_archive": "82ba852e9a31ac06c71eecb5b6a2cf387bb0c3239d457560abbe34f04df6e546"
+  },
+  "validation_sha256": "563f72c7483cdaef0f07d9dfb6e72e1085956b76540bda01f7794ee140fb6d0e",
+  "feedback_sha256": "15e05b37e4a288d6b1319830fc67a83cfaed9bae9ca349b6bee6d36c39b3532b",
+  "validation_scope": "24 dates and 56 events",
+  "min_receipt_days": 2
+}

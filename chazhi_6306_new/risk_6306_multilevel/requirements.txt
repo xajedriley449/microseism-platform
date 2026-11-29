@@ -1,0 +1,6 @@
+# Use the existing env2 with its working CUDA PyTorch. Do NOT reinstall/upgrade it here.
+numpy
+pandas
+scipy
+matplotlib
+# torch >= 2.1 is required; use the already installed version.
