@@ -1,0 +1,9 @@
+split,base_model,prior,alpha,events,density_nll,hits_1pct,hits_5pct
+evaluation,full,none,0.0,139,16.420950818803007,93,121
+evaluation,full,D,0.5,139,16.366091583892995,95,121
+evaluation,no_front,none,0.0,139,16.870686082487886,76,117
+evaluation,no_front,D,0.25,139,16.845543428503845,78,116
+extension,full,none,0.0,10,17.080629491021774,5,9
+extension,full,D,0.5,10,17.07438094164246,5,9
+extension,no_front,none,0.0,10,17.330912499766406,5,8
+extension,no_front,D,0.25,10,17.351334761032355,5,8

@@ -1,0 +1,16 @@
+{
+  "threshold": 5,
+  "calibration_events": 36,
+  "hit1_calibration": {
+    "fixed_kde": 8,
+    "fixed_triview": 10,
+    "support_gate": 8
+  },
+  "selected": "fixed_triview",
+  "tie_break_order": [
+    "fixed_kde",
+    "fixed_triview",
+    "support_gate"
+  ],
+  "criterion": "maximize number of 2022 target events inside fixed 1% physical volume"
+}

@@ -1,0 +1,13 @@
+split,arm,events,nll,hit1,hit5
+evaluation,baseline,139,16.420950818803007,93,121
+evaluation,conditional_sections,139,16.19497346230471,97,125
+evaluation,local_views,139,15.932268940749587,97,128
+evaluation,source_and_conditional_sections,139,16.1401142273947,98,125
+evaluation,source_and_local_views,139,15.907331638620224,98,127
+evaluation,source_only,139,16.366091583893,95,121
+extension,baseline,10,17.080629491021774,5,9
+extension,conditional_sections,10,16.94174375620704,5,9
+extension,local_views,10,17.080713251863948,5,9
+extension,source_and_conditional_sections,10,16.93549520682772,5,9
+extension,source_and_local_views,10,17.085835127918617,5,9
+extension,source_only,10,17.074380941642456,5,9

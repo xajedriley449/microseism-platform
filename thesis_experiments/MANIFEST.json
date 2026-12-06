@@ -1,0 +1,1892 @@
+[
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/archived_reference.py",
+    "bytes": 8596,
+    "sha256": "21ab923560c251ca6d19d27a4635d9f8571fed521fc31a43ebb09e0813e84226",
+    "git_blob": "c8b312d0301cdd9ee83979032441aa1b66278d40"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/d_mark_joint.py",
+    "bytes": 7107,
+    "sha256": "4a34ad246b4a5d047fc7708bd4751fa1c8d1997280f7aa8c7869fc2a23428398",
+    "git_blob": "13d5ef0017472bf610f886dc561e1cc515f12408"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/d_mark_temporal.py",
+    "bytes": 15206,
+    "sha256": "0a5d1f1cb87435cc4226dd70ff887a303d473e0ac476e91e69e3ce17fcd1b021",
+    "git_blob": "c2b24ccf78861980d8d5d1832ade8181454fcf1c"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/data.py",
+    "bytes": 16351,
+    "sha256": "1f194a71649a45fc42259f175750615342f0e54d19e4b7bbc3bebe8f3982ad6f",
+    "git_blob": "c0ea9ddba6e9075f95b1c1e85f3a3ebcb04704a3"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/geology.py",
+    "bytes": 14526,
+    "sha256": "a666c71e4d181e3cef3ee7e5fa9b69513ae82d28848f484c808ca2275c90ee97",
+    "git_blob": "1d51d3e04b97d6d56bfec817023a696a11932daf"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/joint.py",
+    "bytes": 9109,
+    "sha256": "6fe999e218f3be5fdbfe20bab8ce8c925554024ec135fbb005e65ff70be59f75",
+    "git_blob": "6605fe460dd0f2943596ac1ed777e7a162e1b038"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/phase.py",
+    "bytes": 5837,
+    "sha256": "b7a7f7a427c29d415c92a0bb6d21984a789a05460bd8a6dd364ab24de4c89b9e",
+    "git_blob": "61cf814fdb6cd3a3205688fb88dfbc8e8b28e118"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/report.py",
+    "bytes": 20991,
+    "sha256": "cdd889807ce24809db9ec8a1df5a42654e11158c7e092d9174b1275d29494951",
+    "git_blob": "0f50e63b55bea4b90cf2a4d36fa53f98d2d91d1b"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/rolling_prior_ablation.py",
+    "bytes": 6673,
+    "sha256": "76f76637d5925d70703efbef24d9ef15309844f4acd25a2780db04dd6978a848",
+    "git_blob": "60fb118d1cd272106beaea7f9fe8878eaf2927f8"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/run.py",
+    "bytes": 6118,
+    "sha256": "dc37bb3411bb1362736ffb2b666af11c17853752b8be09d0a41fad794c47c87f",
+    "git_blob": "107e33cf5174d71f9de96c303b66d1b846fd3b79"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/sector_prior.py",
+    "bytes": 12996,
+    "sha256": "de5cb5ebff13609ac3e73e4341127aa1b82775d9deca482612bdcf507df22332",
+    "git_blob": "9a3fecd49f7008472bb48e74082522598539d9ce"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/spatial.py",
+    "bytes": 30219,
+    "sha256": "1aad1ef512571237ad34bdaa417024c894cea22bc69e6652e2064a074cdc6dd3",
+    "git_blob": "6bcace81bea19dd16bb08d784b4dcd24a3f1265e"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/temporal.py",
+    "bytes": 20778,
+    "sha256": "fbfdf4eaaa501aafa1639b3bcf1fbec42d75f957906e8e4f4701b2d066ab4205",
+    "git_blob": "dc5d69c19852183e375b93aa137306787281a5b0"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/temporal_extension.py",
+    "bytes": 18502,
+    "sha256": "ba982c8cb04491c86a1044a7df9fd8c1534deee66e3fcf42183e38f556122c53",
+    "git_blob": "40ec8bc7250267de77a20fdf65a0c18da7ee915e"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/thesis_scale_sensitivity.py",
+    "bytes": 14377,
+    "sha256": "4dcda5cd38a9bb70d2d8a4ca4d0a791dc9a92d00183001f2bb1fdf230da379cf",
+    "git_blob": "ac427ce22fc6c1bee10881c39f37a83d5d02e093"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/transfer/d_initial_phase_sensitivity.py",
+    "bytes": 4983,
+    "sha256": "f1c733878fb1a14a692115f42921b2847a10ba44b4aad0d616e5bec92962959a",
+    "git_blob": "15394e36074d2537f8f81e43e4443d1c85f8eb14"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/transfer/d_initial_replay.py",
+    "bytes": 17465,
+    "sha256": "55206f61c6f28575ccd49efc198ec54bbe6bb0dee8ac159e659fbc15ed24720c",
+    "git_blob": "c5f5f42b22e43516e22d82ffa2722b66ac9d9100"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/transfer/d_map_6307.py",
+    "bytes": 19038,
+    "sha256": "211f2a0cf6829003f9719a2865d92ad55d0737dab9d1390ed0f222d649c773af",
+    "git_blob": "01791b9699e404b3f19a2e6258416f91acda687f"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/transfer/donor_only_transfer.py",
+    "bytes": 15615,
+    "sha256": "33076c2ca7fe7fbcff3bee2a9431238d1061ed8a7d28817039540c6b32c16d4c",
+    "git_blob": "23ab7bebb7aae33b7ad806a189b604c9d15466e9"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/transfer/four_fold_model.py",
+    "bytes": 8525,
+    "sha256": "fd26ecce4d0449bea0f36857a0624c0dc346d213ca2617f0e1a387e486a69788",
+    "git_blob": "0f997e4f03dd860afef3f15198c74c0e9d9b78ce"
+  },
+  {
+    "path": "chazhi_6306_new6/dongtan_prior_experiment/transfer/four_fold_replay.py",
+    "bytes": 14827,
+    "sha256": "e6fbac33013142d91c04496bf4683428b62c3ed3ca1081a10557340afbef102f",
+    "git_blob": "636244edfb1b8f8664d3fc583dbc82c61d14122c"
+  },
+  {
+    "path": "chazhi_6306_new6/experiments/gnss_increment_6306.py",
+    "bytes": 24004,
+    "sha256": "61f17d6df9e8aaf4a72fbd8d511c9b94ab26534aef793c521662a2e22db45077",
+    "git_blob": "ca671eae1cb62002be4ca78eea400b6f365715e8"
+  },
+  {
+    "path": "chazhi_6306_new6/requirements.txt",
+    "bytes": 43,
+    "sha256": "5a5ded93f7e201d94c7192ec6947e610024535cfbfe652dc9c6d8dbff1860c84",
+    "git_blob": "1b1b6072af55873037afa72e20c76d822e28c7c2"
+  },
+  {
+    "path": "chazhi_6306_new6/results/new6_baseline_stable_improvement_v1/finalize_outputs.py",
+    "bytes": 4183,
+    "sha256": "4b74d2a997521c146214092eae6632c9daf3eed00cde6255415977d2c2a05af9",
+    "git_blob": "070672a4f8c928a8a4fce13bd1c4557defd12759"
+  },
+  {
+    "path": "chazhi_6306_new6/results/new6_ppt_figures_only_v1/render_figures.py",
+    "bytes": 6243,
+    "sha256": "15c6d0f2c4046e7f39c1b3d104db87ee868a7bd9a88fea2dca2ccfac995720e3",
+    "git_blob": "69ef4847fa97f83c95e052af1fb54c81574231a8"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/audit_shilawusu_1208_grid_frame.py",
+    "bytes": 6192,
+    "sha256": "2a66952c0df3272642789cf13c5c3961398e08e12124adc1186e57a2dd78d58c",
+    "git_blob": "c2a2d50924d333c3c5c842d10cf83df65f6934a0"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/check_shilawusu_1208_registration.py",
+    "bytes": 7618,
+    "sha256": "8a6271b59255c5f1790a7afc7ffc1bf488e96bef36fedbc41616850dfbc3982d",
+    "git_blob": "7aafd0ce085a9796b52780576b7d97297671002e"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/extract_shilawusu_1208_k47_profile.py",
+    "bytes": 15869,
+    "sha256": "8b3401d0b29b8c256e79e66ef0f18ca0c8ad11689088831fcf72a63f775c99a9",
+    "git_blob": "02a307bb115dcdbb69227fde944ead065f4cd41c"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/inspect_registry.py",
+    "bytes": 196,
+    "sha256": "0199457fc548b1ba998e66e709bab033bd032960ae346cd27f80de87430e8d7f",
+    "git_blob": "6301cda0d47015661d72a0e7e8e996a50423daa0"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/plot_aligned_budget_coverage.py",
+    "bytes": 9283,
+    "sha256": "185bd6ec7ad2c0b03d4b4aa32dfed974c0b09159edad9e61c73e632a41a8574d",
+    "git_blob": "d96d08b12d7afa5906745f09595b2f325154f5a6"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/plot_fixed_case_budget_regions.py",
+    "bytes": 7152,
+    "sha256": "79b301af85450d6dffe8efedfeca326b554d22b6c6b9df66fa85bdca2de2e9e7",
+    "git_blob": "136b00f8fdd79498721c3477e4ef2dce4c87857e"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/plot_new6_history_100j.py",
+    "bytes": 2886,
+    "sha256": "a5f13f75da2582f3e70fdb2e730ef1578eacd3ace43231ad6330e657806accd0",
+    "git_blob": "03a88fbb0b11d17a74f307ce1ca0b36266db11b1"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/plot_shilawusu_1208_overlay.py",
+    "bytes": 19003,
+    "sha256": "08e9bc2c560b267a1e26ee1d680370dc1a3626a35c074200346dd9d088d32999",
+    "git_blob": "a7bd022c6e8667c58da6f409f50a67016b132fbc"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/plot_thesis_cad_event_registration.py",
+    "bytes": 11749,
+    "sha256": "3907e9f355dd8a62b978baae78cb0c2d56181ecd4cbd1d185c01cc1cc1a59f58",
+    "git_blob": "59618d8371e740fb7ac8e157a739aae44081c237"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/plot_thesis_workflows.py",
+    "bytes": 6506,
+    "sha256": "ef6ece7e7b610f670ce7b32dc294367fa53e46d0ffc370ee2286a33b3461a0a7",
+    "git_blob": "0cb01e7fbd841dc59ee7e82c4dc402a2c195c896"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/prepare_shilawusu_1208_intake.py",
+    "bytes": 8333,
+    "sha256": "78a73fca1c047e6b8fc56a4e8bcbe5b00e1ab3ad6d2a2d31e283b3454af6d232",
+    "git_blob": "773decdf150e11c3b30abbcdc3b42e837f89a22e"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/register_shilawusu_1208.py",
+    "bytes": 14694,
+    "sha256": "5da5c9fae9b91d240d166668d0ea208f42cf05244cb2bcf4fa691c448d394273",
+    "git_blob": "7fb48af82803a8e047f6026ce5d7a8ac5b99f3fa"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/render_T_ensemble_2023_06_05.py",
+    "bytes": 2508,
+    "sha256": "e9735a75de90d3cc688b952dbbd88165909fc60e4b086019a235f9340d3ee885",
+    "git_blob": "d3225bbdf232bc30f9a2add2a12aa8bc48176719"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/render_all_cd_event_days.py",
+    "bytes": 3315,
+    "sha256": "8ec4d0847761308c8735b9e4467d7c7cc71b7096b0fd40adf7043fb35ea54a1f",
+    "git_blob": "5d24423c5cb1b3bc55b0719b04d4bb0d516a4125"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/replay_new6_strict_d2_spatial.py",
+    "bytes": 581,
+    "sha256": "051a18b81c37677c93c09618e24346ef3cd53b31495b681de813b8754179a898",
+    "git_blob": "9e2e3ba78b3c3824b1c5c1facc16c673c810dfbd"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/report_new6_count_field_correction.py",
+    "bytes": 21711,
+    "sha256": "959e57d9f036079752f11c0efaa163ddcc010b6171ae5d4871901dcc5003f476",
+    "git_blob": "e6e95c1408133a5d2bf50b1d99f121591974da65"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_baseline_stable_correction.py",
+    "bytes": 18333,
+    "sha256": "046ca71490ede26bdd7fb3d09d37f3d13e74e8d36af4995ad69392970e66138f",
+    "git_blob": "11ebe7e2c6dded4435a94816e44a160ae242a141"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_baseline_stable_improvement.py",
+    "bytes": 11319,
+    "sha256": "1303f20c64228fdb6cd8db1490736c42d567f73d5e543b40adeafac6dc526b5f",
+    "git_blob": "d2ddb8105f5e160861a18e57c806ec4efcca86db"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_history_sixview_increment.py",
+    "bytes": 13308,
+    "sha256": "28019540e8f64c74f7507fc7ee1cf4bea0094fccfdcb82eddb5c15e0af453dde",
+    "git_blob": "520c912b39461e020f087c6f5d523b786ebd7b72"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_hm_validation_scale.py",
+    "bytes": 5990,
+    "sha256": "630f26bfc5c102c41665b5b14255ddc474131d342b6ee5a46f41dc8fa7e932ff",
+    "git_blob": "e5d1d7813dbef6cafd226aa7cbe38a6c79b31a7c"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_count_field_integration.py",
+    "bytes": 14036,
+    "sha256": "e1ee2257d3cff73aec82134dc4021713911f2860dfa6db86b5613d2574ddad4e",
+    "git_blob": "7513f9ba1a8d57e7f7500be5f3f9e66245e96ffc"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_d2_encoder_ablation.py",
+    "bytes": 15082,
+    "sha256": "7b05e0efa8005c958c6472f93095df0b9b65bd936d77ede9fc992eb494b07c13",
+    "git_blob": "3e0b8a373a314dd0caef0a534c46004227d9cdff"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_d2_encoder_extension.py",
+    "bytes": 4555,
+    "sha256": "b9911582ea3cf538a9d1a9f303a5136c1163db37556d2f443d6c0a3c5fd8259b",
+    "git_blob": "dc812e6c70ddad7e8a276dd97499667479b86573"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_daily_energy_pilot.py",
+    "bytes": 15640,
+    "sha256": "1f5ba01f5ff95034b4fdefbf45b486b1255883063385ca234b17bfa6739f290f",
+    "git_blob": "f2acc5ddd7535031ce63b3c1ff06f23918c4955e"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_energy_height_pilot.py",
+    "bytes": 15588,
+    "sha256": "481e755f34dd6200469d9220fd664ccfde87b47ed597995683768184e367eafe",
+    "git_blob": "1ec51f6a82bc639818d7eb0fa45a947c6c986555"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_face_relative_kde.py",
+    "bytes": 13177,
+    "sha256": "6931845c119ef06d705fe60dcb81ba02cbc353d596dc09c5fec0996742241791",
+    "git_blob": "91590ad07cef06f9e690d03d1011f0860e5acd61"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_fixed_energy_spatial.py",
+    "bytes": 11138,
+    "sha256": "6e63835b1ce3ee1214a8760abea44c21cddd52a5431344eac8c74b053e83b931",
+    "git_blob": "82985c9eb0e15b6d6d2f8373f9c7b3b91e973e3f"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_frequency_robustness_review.py",
+    "bytes": 20124,
+    "sha256": "b9447cefb9d707152423ceb964847beff234e94640f6bac21c28398da1f0f745",
+    "git_blob": "fd5ad223883ea5b4b721b8a909fe9607427fdba7"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_joint_count_field.py",
+    "bytes": 27601,
+    "sha256": "116709701c65b68f11a3addbe7b2202fe136461cd047dc47757c1b63c4533d47",
+    "git_blob": "1b70c548c4a368a799beee45cce2be862a23a2f1"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_kde_matched_ablation.py",
+    "bytes": 22486,
+    "sha256": "b5d85bf840b0e1d9a8bf421b8d6154f902a3e179e9728e86c52a45e5dfc9faa1",
+    "git_blob": "ebe44435da8e0231338dfcfc2ec226040c7d28fe"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_long_term_kde_priors.py",
+    "bytes": 12080,
+    "sha256": "561f5fb626882f50ec4711434190e88bc149399abb78876d465b9e5c25f53865",
+    "git_blob": "99f85f0fc63bbb559838469ceca8f9422c411dd4"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_spatial_evidence_synthesis.py",
+    "bytes": 32349,
+    "sha256": "e841a04a193bc2ae2de858f1948a0741c04479b8f5628905732feeb553299d12",
+    "git_blob": "d43d390e133d2f8def5c38b6b3abcef1e98b5e61"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_strict_d2_extension.py",
+    "bytes": 8434,
+    "sha256": "0729d79042d6d3bf5f7e099544d7e91342faec31e12ddc773c02f3f65ac2d6ff",
+    "git_blob": "adfda2e1ba2d3d23cffb8276cc98f0caff783714"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_strict_d2_spatial.py",
+    "bytes": 23595,
+    "sha256": "1a50cae70c89cd9454274a14c878dfbeed8e3afe1b1597e2028c378a7e1c035a",
+    "git_blob": "70c5e42960e30db7415bcaa0d7c1a9c00143e790"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_strict_d2_threshold_100j.py",
+    "bytes": 6492,
+    "sha256": "65005f4810ed36bc297fcc78d2400f10f8d797a3c39773018067e19065bb9537",
+    "git_blob": "7f1df67bd97e7cccc8780d1061c584412495ddc1"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_t_gap_evaluation.py",
+    "bytes": 22736,
+    "sha256": "a98acffbea5b9f3b04c363dc9def8859841871578a6e1e2949bf657c83907f92",
+    "git_blob": "1ef9d9e9490177bf65d68d635e6b0617dc16cae2"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_t_gap_training.py",
+    "bytes": 22863,
+    "sha256": "05407dc1ee10b9a62a7dfe065c767bbe988a593b24f9e0d950938c786575954e",
+    "git_blob": "8415018e2b6e800aae93e4c14d4849d519a812bd"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_t_lagged_mining_replay.py",
+    "bytes": 12934,
+    "sha256": "042511d1e28821d75573d0f0b095fe733dd3f60cc78a4e4e538060f9537fe9ed",
+    "git_blob": "897d72d481c2a517fe6e72f4a1a0db9af61d3501"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_new6_threshold_100j_extension.py",
+    "bytes": 459,
+    "sha256": "43740e29939912221471e14bdb67ec21d14cc572d1074aba231724281a236853",
+    "git_blob": "86dde2c291339d01b2810e499eacd2c9d9cff9d6"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_spatial_aligned_final.py",
+    "bytes": 14323,
+    "sha256": "c803bdfd10b36c691b6bfd8d86d74235bc6ac69f3fc4ebbd2f7ac2305aa546a4",
+    "git_blob": "aec650ecaf99b0a31120785301c0b402394d6c76"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_spatial_index_alignment_check.py",
+    "bytes": 7492,
+    "sha256": "ca872b40ac0129869031290b0296469a46b3166a8fe03d1fc7736f045acf86e5",
+    "git_blob": "b8f2f1835f7292f1d3886cccbd3b868c17f46109"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/run_spatial_metric_repair.py",
+    "bytes": 14853,
+    "sha256": "19f9a568358caef656b60c203d35f28f2cd72b7a23ec8dfdb0e5e388abfe4278",
+    "git_blob": "334ae561b801f13dab77bab57d52686c5194711a"
+  },
+  {
+    "path": "chazhi_6306_new6/scripts/verify_migration.py",
+    "bytes": 3370,
+    "sha256": "d8d3ddb0e1d154c14b9fea29e4b4c1366564e0c180d0f2927efa1256a3d7c3e2",
+    "git_blob": "a095f69959e7f6f399936a5ff12c5f196d6336b2"
+  },
+  {
+    "path": "chazhi_6306_new6/src/baseline_stable_improvement.py",
+    "bytes": 1911,
+    "sha256": "bdec5209c117129844aeba7a5c073bb27b0c94503e8e65df9abdacfd89444e88",
+    "git_blob": "ca4b680f0d7ab97d2c4309f0248705e103c81316"
+  },
+  {
+    "path": "chazhi_6306_new6/src/count_field_runtime.py",
+    "bytes": 1760,
+    "sha256": "8738e0a9bab65b2ddafde411ed59ee606e43f3f01f58602350e8be8c3e0a0c03",
+    "git_blob": "d9a6d35ac29c28cdba2888277a7ffdcde501e406"
+  },
+  {
+    "path": "chazhi_6306_new6/src/joint_count_field.py",
+    "bytes": 3467,
+    "sha256": "42f3bc0d6e402dc03988a27248c6d88c9147e1ee5eb2ea14ebea1a13f4226c4d",
+    "git_blob": "f59e9f588343189e1cad9b34a7e11e2f8610e33c"
+  },
+  {
+    "path": "chazhi_6306_new6/src/migrated_runtime.py",
+    "bytes": 3569,
+    "sha256": "853bbdc412c53053dafa2deef4be9a46078adf27eb8b45d1581b30ff93090ec1",
+    "git_blob": "fba522f78c717343d11429f6734e7fdd0dc275d8"
+  },
+  {
+    "path": "chazhi_6306_new6/src/mining_features.py",
+    "bytes": 2769,
+    "sha256": "1a4652d641c9ae5eee70f4d42e49bf2b9ed20a7f1673b5dc764012ee4d81a100",
+    "git_blob": "ba7e08b97301caff08888b36b7a20d2af3b35e61"
+  },
+  {
+    "path": "chazhi_6306_new6/src/spatial_metric_repair.py",
+    "bytes": 2929,
+    "sha256": "e0fac9923d9976d89a8456b0dc8d2c3ad4822af15d77efb8336a288d29e8644d",
+    "git_blob": "6c58a7f7815f0fef2503a142715cbc5a78699a3b"
+  },
+  {
+    "path": "chazhi_6306_new6/src/triview_joint_field.py",
+    "bytes": 7381,
+    "sha256": "51e91dc3f820eb8674b1f08fef4842afb987c0bdce52cc2abcf82df47f4f9c7b",
+    "git_blob": "e7cdfb66ce4fc2fa7a132e836e1cef424bf1b057"
+  },
+  {
+    "path": "chazhi_6306_new6/src/vertical_mining_ablation.py",
+    "bytes": 2344,
+    "sha256": "bb16aa86d70e8e024b583d28076b493f5191d588865563756e3d56441c471e0d",
+    "git_blob": "3f0d8e026f7cb784165bd47f889205277ac2b6f5"
+  },
+  {
+    "path": "chazhi_6306_new6/src/vertical_projection_baseline.py",
+    "bytes": 10607,
+    "sha256": "00ccb64015ee1a5ffc45fa57ca1cf98d8b1cc2bdc71eacbd811baae6edfa2492",
+    "git_blob": "dc60a1f4c934d0370cfa7af3d4f4371a76cecf9e"
+  },
+  {
+    "path": "chazhi_6306_new6/src/xy_clean_legacy_protocol.py",
+    "bytes": 7751,
+    "sha256": "c6df6eb981978f300d585239b6bc1639cd0c9ff14cd2ab1997b5965ae96ee0e6",
+    "git_blob": "fc3e51f02a69676475f34d8bcf1bccbd3a21937b"
+  },
+  {
+    "path": "chazhi_6306_new6/tests/test_baseline_stable_correction.py",
+    "bytes": 840,
+    "sha256": "a50bb9acdf35d1a4c6a57a8e4453f527f7b941ef95d74eb6d9ddd2028e2ba947",
+    "git_blob": "0ae90f74a092f008a8c735fd36c6a9f114ae6519"
+  },
+  {
+    "path": "chazhi_6306_new6/tests/test_baseline_stable_improvement.py",
+    "bytes": 587,
+    "sha256": "573f3f6f42df87279b2b3bdc544bbddfe1bdfa309ac7d4e11a071c02cb0bd2ee",
+    "git_blob": "446d429336723c5d1c52b464c1da4aafd9424f72"
+  },
+  {
+    "path": "chazhi_6306_new6/tests/test_joint_count_field.py",
+    "bytes": 2410,
+    "sha256": "f4a135d272144f9d282230878090758f9d0ef67bd85c6f5d294af535163d6bc8",
+    "git_blob": "26e125a17b52eaa34c328efac86199246b63bda6"
+  },
+  {
+    "path": "chazhi_6306_new6/tests/test_spatial_metric_repair.py",
+    "bytes": 1437,
+    "sha256": "e8d428cb7effeb64c401c765e7b8e61cd7ae66185d3e3a5261e8d38df2fdab2a",
+    "git_blob": "4518c2750acfe383d4030cd77e532384bbbf8228"
+  },
+  {
+    "path": "chazhi_6306_new6/tests/test_triview_joint_field.py",
+    "bytes": 3178,
+    "sha256": "c3f45492509d3468aca0caea3d2fda45424e16a44d8c200acad5bbfa7ace803f",
+    "git_blob": "cb34a00252d965134f54958185328e8b3ad19e4d"
+  },
+  {
+    "path": "chazhi_st_geology_graph/cad_audit.py",
+    "bytes": 14633,
+    "sha256": "0f605b9ef5cc3496d680324d2b7bb3b7447b3f59371ed44555f195d21fdc6fd3",
+    "git_blob": "94cf6a941b433bfefc2a68ead362b48bf9b5cb53"
+  },
+  {
+    "path": "chazhi_st_geology_graph/geology_features.py",
+    "bytes": 5527,
+    "sha256": "75f7c70a944dcab697c8f44637763874ac73877f8ad93c68bc89d3d6f716da92",
+    "git_blob": "50e655ffc88f10b9b2788efff19597f296d4cc55"
+  },
+  {
+    "path": "chazhi_st_geology_graph/graph_audit.py",
+    "bytes": 3406,
+    "sha256": "ca689963befdb15b4335897795a1c8cd87b845216ff8f8e3aee29b1de808aa1e",
+    "git_blob": "6cf9235a830a65accde06e51cbc9ddb38636f105"
+  },
+  {
+    "path": "chazhi_st_geology_graph/graph_features.py",
+    "bytes": 11828,
+    "sha256": "bb5f198eb72a5427a51f0d14ae27b9e89c0a9358a0ab53c1355102eaab4d7973",
+    "git_blob": "734609bce74d1bd7d4fcf3f0fa570ca9d2fd3dee"
+  },
+  {
+    "path": "chazhi_st_geology_graph/graph_smoke.py",
+    "bytes": 3049,
+    "sha256": "a4093e938e50755efd510f599716fa492bf598c11974bf3a5842e20d826db472",
+    "git_blob": "33b70e5d2f26d24596bc25006b302d294e04e41d"
+  },
+  {
+    "path": "chazhi_st_geology_graph/run_experiment.py",
+    "bytes": 18217,
+    "sha256": "37a0d70ee6f2c7307437e09009dd294141250de4aaaa4002859128a9c6091b27",
+    "git_blob": "067be2f534157a861383c4a8d2d73741d8cbed3d"
+  },
+  {
+    "path": "chazhi_st_geology_graph/strata_audit.py",
+    "bytes": 12291,
+    "sha256": "74e0f22fbbeec3e278555a70e7fcdf54f0613c33fa59ae3b5992da2bbb1845e5",
+    "git_blob": "68ec6453cae2724be546a917cffbcf35e35b3bdd"
+  },
+  {
+    "path": "chazhi_st_geology_graph/strata_sensitivity.py",
+    "bytes": 9278,
+    "sha256": "510fdcde8cb6e49732339854c6dbf63de9083e53d092df69318c1dab19401c6e",
+    "git_blob": "78d70ea3629e3f000164ed034472a495b73f153a"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v2_dated_geometry/cad_native_extract.py",
+    "bytes": 5837,
+    "sha256": "acff80dad058f1737d6c91976690cc3461ef374cccdd4a1b0733fcacfcf53d65",
+    "git_blob": "ffcbbb8f62a74e2367d375a94c9f6c5241d5bfbc"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v2_dated_geometry/catalog_cutoff.py",
+    "bytes": 2447,
+    "sha256": "c0790b20308762eac3bcc4f0bff30dbc3de0340d4df92019f43dd70031e49227",
+    "git_blob": "f65e2b55e61509a07c123bcdb36f121c770f13cb"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v2_dated_geometry/geo_chronology.py",
+    "bytes": 9843,
+    "sha256": "95a5e2e4d7234bc76530a2e5a8b2bdfbaae36821cd7997116104b994aeea6736",
+    "git_blob": "01ec292a06b96097d4cbadcdc105c3d8590320e2"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v2_dated_geometry/proximity_diagnostic.py",
+    "bytes": 12030,
+    "sha256": "68064c1f822ae26c4f9cd644d516285da1c6110515a24aba8a2b4280cba33db1",
+    "git_blob": "d6bf283302002fc567c05a6b50c5c51978e73211"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v2_dated_geometry/route_document_audit.py",
+    "bytes": 9200,
+    "sha256": "921a1560c8cb3e6aa074b0cf2178002de237fb7ae8ac0ecadf22ad02ce019f8f",
+    "git_blob": "ed431c64c7ca37b7f9f2a01205c8b4f73c56889f"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v2_dated_geometry/station_ledger_audit.py",
+    "bytes": 5677,
+    "sha256": "e2451360aa73ee2b911894e382fbecd0c0b40f5802d552ebb42ebc2b54ba2989",
+    "git_blob": "dbf74b87642be10bc5b3362880b4a321a51d9010"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v3_history_points/encoder_audit.py",
+    "bytes": 3669,
+    "sha256": "eb25b65dbb59d8aff63dea3c5c7ea15a014cb68444dfe9fffd6d440ce911c366",
+    "git_blob": "cf6609734b3c2287936d217d1dcbc73c122e9fc9"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v3_history_points/event_data.py",
+    "bytes": 17342,
+    "sha256": "db8a2a29cb05ef34e0ae3646b1d4c1909165911c17fe3192af3382380fce0677",
+    "git_blob": "ef65a00a1af72ee29f5e2a7f6f7d7615adfd1414"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v3_history_points/history_encoders.py",
+    "bytes": 11515,
+    "sha256": "aeaea864d625caec77f736258bdd5c0b54b68c0475a6b7cd5341269328c7d1d3",
+    "git_blob": "0e796bef6a3ac98b8fe4e9e3725af3b07b50ce25"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v3_history_points/materialize_forecast.py",
+    "bytes": 3219,
+    "sha256": "b1169731217023cc63e423f02008ca43a99314bc9b9808e39f828dd2e7d821c9",
+    "git_blob": "56c3bafbc3b3554f6e053ab70287c0d1b0dbb6ef"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v3_history_points/readout.py",
+    "bytes": 3535,
+    "sha256": "dc89d788cdcd355b8f7a870f4174f704b8e1a86236c4867fbe633ed070fa1693",
+    "git_blob": "3675e23590e934d54f46fb19ff023fdace9dfff5"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v3_history_points/run_history.py",
+    "bytes": 16125,
+    "sha256": "510f3aa309578547d96a6a02f731572a93cbbc9dd62034b1ecd114e2a3420f30",
+    "git_blob": "9b1cb257d7135db9d274ee19776c042378d1d10e"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v3_history_points/spatial_score.py",
+    "bytes": 13769,
+    "sha256": "894c2548d47b48b952e37518b5dbcdfb898473ddfb9b2d8e85d79ed881bec7e2",
+    "git_blob": "9c9ae8487c32736a61e32daf84ca86e3b53ddc46"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v3_history_points/summarize_scores.py",
+    "bytes": 14887,
+    "sha256": "f61ceb86ab5197c2116429495ae5b7d4f1e8ec6a600a0ee05e31743c390718ea",
+    "git_blob": "fe0a3b8374ba4809f8a7ff637084acf37ce1b894"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v4_sparse_convolution/occupancy_audit.py",
+    "bytes": 13756,
+    "sha256": "05dcd59b2798f76c06c6b9cda655d1e15ef3ca636632d775c7882b843c12eeee",
+    "git_blob": "221ea033954f769d1562d1c0fcdd68ce0392ec7c"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v4_sparse_convolution/occupied_encoder.py",
+    "bytes": 9755,
+    "sha256": "b568ea27998647e32614d4a0d5925f374bc79462c116f1c3e535a222c9dd80eb",
+    "git_blob": "cc6bcd06f9209c68e9fcae497d7bc0f4cb7da646"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v4_sparse_convolution/run_convolution.py",
+    "bytes": 13514,
+    "sha256": "04c31f84a749eb9075cd55e518a65709176f4b9b469db3f2c3002ef5458a1ba7",
+    "git_blob": "727bad2e095672556b05723b51d0b968d830d1fc"
+  },
+  {
+    "path": "chazhi_st_geology_graph/v4_sparse_convolution/summarize_conv.py",
+    "bytes": 16295,
+    "sha256": "d0c04ef30f3ae16dc319b5c402f7bf58a3ad5322434fb8ca35bd09b661ef110e",
+    "git_blob": "89b7ae9e48f39de14ea033a476402c3e29605ecf"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/catalog_data.py",
+    "bytes": 9289,
+    "sha256": "f8ed2eaff1709c22962fcc34bbaf71cda9c52a7c40c4f4ce0f0a16105c7640f0",
+    "git_blob": "a8c96c5f252aa50e893897edfcf3968a8d71ec76"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/evaluation.py",
+    "bytes": 10383,
+    "sha256": "218be0e994137ca75d54d19fcb2dfcb8631ec2209629069e4d19567ab9fa9e14",
+    "git_blob": "6249ac7d8e883bf73952a499e502d9582da073ef"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/extract_daily.py",
+    "bytes": 11864,
+    "sha256": "529f266e5f0bcab09c8cd02b910b31c1a53feb61682b6ae3f69429d3f9b1f648",
+    "git_blob": "a6182a60c56d043179a1ce483cbcd3131c011833"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/run_experiment.py",
+    "bytes": 20472,
+    "sha256": "89f3011d3f80bf2b846bdfa9e0bf332b9f6d6a1a76f498d3cde37ae7c4151cb9",
+    "git_blob": "5e2a33f7b5cdd8570c9b72959839416ec1ad7a25"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/v2_d2_occurrence/run.py",
+    "bytes": 12474,
+    "sha256": "0f50ea0d6e812a2e3b5c71ff1d9b2dc5344c31ab0a917908459ddfb2ce050623",
+    "git_blob": "d812045017ace1cf64902a0f4f9b131bbaa28a75"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/v3_loading_assimilation/audit_1208.py",
+    "bytes": 7588,
+    "sha256": "9ca26224dbb158b6c51ce7db95a113b07bce6c1506bbf55e1fc92942d4720d6c",
+    "git_blob": "0869bef05201f7d057361a4d019bffa89e1a82da"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/v3_loading_assimilation/pressure_scores.py",
+    "bytes": 7569,
+    "sha256": "69b3c1691e2841eb743603e9d9b72aeb495ebd65868a4b884ae036c3ab7a6918",
+    "git_blob": "4108cb0e3934bfa348c9a0aadc4c79773dd353b1"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/v3_loading_assimilation/run.py",
+    "bytes": 17620,
+    "sha256": "6bba2f4ce9db0e28a5bba331ff266b625e93fb6dde077427be8568508fddadf0",
+    "git_blob": "416b214f35fd1baa1dff7e9e5ced1ec6aa113232"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/v3_loading_assimilation/state_model.py",
+    "bytes": 3119,
+    "sha256": "fc90c3511e71ae8f0cfa0942d5320ce0832baf17d1003161ddf0214a138019fb",
+    "git_blob": "ea47d0e6c6325ec7348f04e754792fe7f306ce44"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/v4_1208_sensor_assimilation/extract_sensor_rows.py",
+    "bytes": 8475,
+    "sha256": "8db4d0f13cbabe7967d08e14d1acf445c93b3329083d640c56502db901d96469",
+    "git_blob": "92e9a78c9ac06b5d9bdef44fb2d51e110c46306f"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/v4_1208_sensor_assimilation/pressure_scores_v4.py",
+    "bytes": 6783,
+    "sha256": "92b289d80fe1047c7ad7eb24008d066518b342e3d42f5309a8a7806660128a24",
+    "git_blob": "b5c05d8e03cfd2f3d2623c4ce04a6cb8ec296df1"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/v4_1208_sensor_assimilation/run.py",
+    "bytes": 18615,
+    "sha256": "9a152569ffea5bb97c61ccd2707b8bb17af151f00225323e2de9be1e91bee2d7",
+    "git_blob": "e602d248daddb602534fdc50d8e37763b398504a"
+  },
+  {
+    "path": "chazhi_st_mining_pressure/v4_1208_sensor_assimilation/sensor_state.py",
+    "bytes": 3136,
+    "sha256": "b955f5d264fbc5f8af030288f8d613daeaa8c20f7250bc103b4a0540e4dee4aa",
+    "git_blob": "cd20f382a2951deba178756820427b1ef1eae36d"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/baselines/compare_kde.py",
+    "bytes": 5535,
+    "sha256": "21ccb5169f88ec766662de7c6b2396e391a557334375b857d98aa9ca3d865d05",
+    "git_blob": "1da11954b5dfb26243c035c30f06d44b3936ae95"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/baselines/component_comparison.csv",
+    "bytes": 1657,
+    "sha256": "4982def285a65c186eb1ec0756b21bd742a547033789c552ba7591e2b34650e4",
+    "git_blob": "e700cf911e1f377c3774fae7139443a748222ada"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/baselines/plot_likelihood_and_regional.py",
+    "bytes": 7072,
+    "sha256": "b4c3ab6e113ec1db2777bcabef1ca6f804f427c3367836c15643351c25784cdc",
+    "git_blob": "3926ebeb2b4893e49b328cc9edd0bd5d557153d3"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/baselines/summary.csv",
+    "bytes": 728,
+    "sha256": "0b964407ef923aa4de1dd77578f9731acc139531bc2f8b9f6fb40b5baadf8a5f",
+    "git_blob": "1f0d760fa5e8549c65a215e73690d7cd3755b1c0"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/core/audit_frozen.py",
+    "bytes": 16731,
+    "sha256": "e648c1a43e3924af89d1d64d174bed592794b98f73c16572715d64e0b5d63f76",
+    "git_blob": "01cc7eb861e8fe8d224badda06ca16c492837c78"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/core/paired_reassessment.csv",
+    "bytes": 22796,
+    "sha256": "414d614f8e874397c8e1dd01c0288b523a04ac0ffc1a09b759eb7526155b8794",
+    "git_blob": "7a3d1f9a1534859314e75e128a187f62fca97f1c"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/data/reaggregate_environment.py",
+    "bytes": 2682,
+    "sha256": "ba2808dbbd0af17bb6df6b7f9dcb3cc818ec601f759b9bb9df8bbd0fd63d35c4",
+    "git_blob": "6826b38d7ca17dfbf0c18210f0dc0a9867876012"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/data/reconcile_sources.py",
+    "bytes": 14557,
+    "sha256": "c07e1d1d922ceea98e62d27e6a3cfca951076b3666de2106c0634577f566d632",
+    "git_blob": "2e91fa9a3fcb6115a213122658c23da39c7decd4"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/extensions/association_frozen_replay/paired.csv",
+    "bytes": 4590,
+    "sha256": "46ac94684216a96c5d3e2acbe7d677b095ce77fd6bb5425091a7b84cf276a25f",
+    "git_blob": "67a02d63dff36dd1658848efecc624151dc16ec5"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/extensions/check_replay_agreement.py",
+    "bytes": 6105,
+    "sha256": "4b67d51c021e5548cd8119357020d7c77f692cd317afa25aa80c1d367d58ad3b",
+    "git_blob": "985c297ac21b5eb4fc461c2a8ca51e3d6ade9404"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/extensions/gnss_convgru_raw_replay/summary.csv",
+    "bytes": 1525,
+    "sha256": "f408d458ab7383408eac401046ea6d972b9481aab63b382125c95af3ef46161a",
+    "git_blob": "f35db1edff533126227f9f224fd1c3cc9899817a"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/extensions/postdated_faults_raw_replay/summary.csv",
+    "bytes": 3743,
+    "sha256": "23f9cf728dddccd1664acf6c561f82dc55f2df4796e8ed407ed8378b4ba44f08",
+    "git_blob": "7ddf1e05d19be47ad852b511343e2e5702f79cac"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/extensions/replay_gnss.py",
+    "bytes": 1004,
+    "sha256": "4a71bec91a486a0d47766b33b5e4ddca47467aa610a6ffbbaabcb5d728f72845",
+    "git_blob": "6cd8e31ec3a9fc1d83f22a80d087152dc1a9aad4"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/extensions/sparse_switch_independent_summary.csv",
+    "bytes": 395,
+    "sha256": "e415cb26d0b88ca5008ef8f894bb8a9b5fae3510a8ed1f007738fb6f639bf548",
+    "git_blob": "cac8411f6d8dcb3003f9cc24a500c64496e1126d"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/extensions/verify_archives.py",
+    "bytes": 2798,
+    "sha256": "af6e1b199cf5aabc07b9f3f315363a88eccb307a49923638ae3551321843254f",
+    "git_blob": "783956dbe15eda968a48602d932fd0279ca4dbaf"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/regional/replay.py",
+    "bytes": 5568,
+    "sha256": "9f2bf668f56fd178305b66e07ac1138876ac7659f26ec93907eff5868f133305",
+    "git_blob": "8f1fcccd85b7612217f94965dc86185a4a38e8f0"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/regional/simplified_region_summary.csv",
+    "bytes": 1078,
+    "sha256": "6e56944818ffdb5e7545356e2b4b9ef017fd5c84a669e58748670a5ac334e484",
+    "git_blob": "95655ffaee32ec288d184b6ebf42ac37e8ca082d"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/transfer/audit_forward.py",
+    "bytes": 14975,
+    "sha256": "2048110a3eebd958e47f48779921da1f26dae41d3f8b991b3facd1495a4386d0",
+    "git_blob": "949e6c8b8da738aa171485e320fdb539cbc73b72"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/transfer/results/6307_chronological_sensitivity.csv",
+    "bytes": 10674,
+    "sha256": "bd61eb22f2701a1f6cfe471d5293d0817cdc04d81fa3473c8731a6133d0a51fd",
+    "git_blob": "16aca43d6aaec2cb51e2cf32cb91886ff9717d6d"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/transfer/results/strict_6306_summary.csv",
+    "bytes": 6190,
+    "sha256": "60c751bbff5deeb817c95db1c2547cc7fc0247882cd352be468fc972fc8ec195",
+    "git_blob": "c83eb55c82fb3b27d99a65986affa3e9655e1fd8"
+  },
+  {
+    "path": "dongtan_astra_review_20261205/verify_release.py",
+    "bytes": 3198,
+    "sha256": "d531a9f703c7db13fc2cafb44c12be02e6f591b195ba80d40662e91f06af94d6",
+    "git_blob": "22c1b5712fa0db5feb1f246227c2293900580ef1"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/counts/compare_count_likelihoods.py",
+    "bytes": 5657,
+    "sha256": "5fbf0dc6078c68810fe3bcfacfd3b15d477f81b7ca7a46ffe4ca87798da4a664",
+    "git_blob": "2b83ca88e95a588781b38fe52d88cbe9cdd902b9"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/counts/results/summary.csv",
+    "bytes": 2177,
+    "sha256": "527e5e5ff07fb8f849d84a322724cac22a1cce10bc100f722d02617c9658bc85",
+    "git_blob": "0d79441a58f6886e4320c49d728157cd3ea61201"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/donor_plus_views/paired.csv",
+    "bytes": 9164,
+    "sha256": "3ba95bf5ea9c5a870c9e9d69bbf2c951c1a01551aa56cd19dac7b30283f4c93b",
+    "git_blob": "142606c8d6ec10efa3246039035b8c56c1e71e06"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/donor_plus_views/summary.csv",
+    "bytes": 703,
+    "sha256": "edfad1d5363bd2db0f13d4ad56b3dc2e78712d7d20e28fa7b8463a9696a60f59",
+    "git_blob": "3e6e10ab893acec3293a424f567f4f2b4f581774"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/paired_effects.py",
+    "bytes": 2188,
+    "sha256": "39a5a952b206e30e8eb8fd7dfd78a4d7c5b9cdd8e86a7110c5b7d297e029c0b2",
+    "git_blob": "5f7adea55e4d5bbba66119e0548d21b243b7bf87"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/period_stability.py",
+    "bytes": 1139,
+    "sha256": "3b239cf6d3bf24d14aa875318a087a7939eb08f3c09a1bb8dbf6eef7f089d6cc",
+    "git_blob": "4ea824264391473355c199823402936d1b712f98"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/results/joint_daily_summary.csv",
+    "bytes": 1425,
+    "sha256": "a162bff7bacb600a4a2821d96e3ea83475e8eb9d1b50dfd7d8beb9a72d9ebbb9",
+    "git_blob": "8605f1d40c5b8e9c5b5e2b545bdb9dceb372bfc0"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/results/paired_month_blocks.csv",
+    "bytes": 22347,
+    "sha256": "211b63e9f8c270ac165aac5719c6834a511a6b025b8500a594c6f11fa0ac321e",
+    "git_blob": "76c9733e531e8ebba0e7beb08cccb9f27a7a99f0"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/results/summary.csv",
+    "bytes": 4350,
+    "sha256": "4789b8c369f281ab083ea9f687a723bcff8f681cb1cc63f423085b75e1656708",
+    "git_blob": "5e46ec938fb86d0d662bf31cbd5e7bbf4e264ace"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/run_causal_fusion.py",
+    "bytes": 11216,
+    "sha256": "77e1c0166a4f3d047c07f826907c4b742542253565408e06ce779d49432c5dcb",
+    "git_blob": "03d933f5e96b4b4f3666056c2e6026a551787db9"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/run_donor_plus_views.py",
+    "bytes": 4373,
+    "sha256": "827a058024f85ba0bb96d8364f4a3e1f48572d74b94e65b71febb03bbf1e46d5",
+    "git_blob": "7d9a6dd47b1d241d0342b97b1976b00539d7825c"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/cross_view/run_matched_controls.py",
+    "bytes": 4140,
+    "sha256": "1a70f1cf2c30fc08d2f94ef1b0ddad2d3f98fc83c2e6f4044eee3df2400ebad8",
+    "git_blob": "2b43d7c2c3e3697ee317e7909704cce3325a9ddd"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/daily/plot_daily_results.py",
+    "bytes": 3494,
+    "sha256": "af47faa783dc475b8aa87c8d23b5e63b9d27beb9cc17e980406b62d463a740c1",
+    "git_blob": "d1cc142e37c7fda4059a2172bc793030c43c2d22"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/daily/production/summary.csv",
+    "bytes": 2743,
+    "sha256": "a84446151f1e961b577cedae875fd67c49f9ae65da2a1fb1c52f029e6a60cbe9",
+    "git_blob": "247d0c318698a0558e87bb090b907d4371fa8e54"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/daily/run_coverage_sensitivity.py",
+    "bytes": 4233,
+    "sha256": "8867e566a60709c544d32361548214832392df630d49416baf427cd1b202df00",
+    "git_blob": "a98a12851431707df6a2b6dca032156b6d6eeae3"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/daily/run_monitoring_audit.py",
+    "bytes": 9992,
+    "sha256": "95ca13353e3fcf1b4b6353cf7c2c7c76f271badc63124294ba1aa37e3dff983f",
+    "git_blob": "171dcc9aecebb684edb855dbc43ef23300c4d084"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/daily/run_pressure_factorial.py",
+    "bytes": 6343,
+    "sha256": "3952d0c8f3318d8e1d46a2d3121469c57eb0b6deae9d21fe1591d2c91993c2ed",
+    "git_blob": "354e06748418d9353bb3f3558bcc35d53dbeadfe"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/daily/run_production_blocks.py",
+    "bytes": 9022,
+    "sha256": "bcc52724e9f3245dd19b56881e9bc17028273208a43d048707f27449a910617e",
+    "git_blob": "ee5e4c65f6a8d4a4330ede12e4cd4f42fd66dfae"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/daily/summarize_production_subsets.py",
+    "bytes": 3189,
+    "sha256": "31921f37617eb6b26599bd5a35fa599cbcd4038890e6649d83ce64b56a157a80",
+    "git_blob": "e0410f156bb6c142c82afa9c67be7643a955c3d7"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/local_geology/run_dated_goaf.py",
+    "bytes": 15225,
+    "sha256": "8c61bed4cff04bcb499b31624817f5862d8f2f92aade76000914c13953e5d279",
+    "git_blob": "df851272aa6408073b5c56e90767006af7f5e232"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/local_geology/run_local_roof.py",
+    "bytes": 15798,
+    "sha256": "2b687f5338891e1ea51b4255796216a8bbb6331cf3112cdfdc9a526e3b6b6d47",
+    "git_blob": "094077752b5e047127f01f4ff06eef90e19d54e5"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/local_geology/run_roof_donor.py",
+    "bytes": 6149,
+    "sha256": "1256f22375ecb036ae56a58ab3433795ee26a1e174c3747b85080061b07e0ca2",
+    "git_blob": "7c8192cc44d0ed3694f85c0851d3b8aebf6c7a9d"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/local_geology/run_soft_roof.py",
+    "bytes": 7581,
+    "sha256": "b17c0f601009ff9bd87f80420ad935e884269a5fdef83e9932cdd6bf5b4f3af5",
+    "git_blob": "e29a9b2b7445536a2860d31299b7b2b8fab42046"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/plot_review.py",
+    "bytes": 2390,
+    "sha256": "8c89f93cebd9ffb73721951d61662cba215397449346777225bb05c7c872fed0",
+    "git_blob": "61fe5d719e1e641dcfef29cd1bfcf76e616a1b47"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/transfer/compact_unet/summary.csv",
+    "bytes": 13384,
+    "sha256": "0e1b19950a597c5b72e5d666584c9ec04d5e9a9d97467c32f9b5aaa5072de38f",
+    "git_blob": "309ace328261f0497715c60e5fed28e38adca75e"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/transfer/relative_z/summary.csv",
+    "bytes": 1388,
+    "sha256": "a76873cd3d7f3127ac39c11b02883ca2d7fa48e5c7530a867cfcd5473479fd0a",
+    "git_blob": "94b96d3d000e2021f32457b20394e30f11b39914"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/transfer/run_compact_unet.py",
+    "bytes": 9124,
+    "sha256": "aa2e8ce1e06c2b9ae856419c35dfed748639d965f3f64408f688a9fa742861ac",
+    "git_blob": "866162e9a16d4e641e682e29b6ae51f8b8f04eaa"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/transfer/run_relative_height.py",
+    "bytes": 7631,
+    "sha256": "cb38f1cb932de5a5e7e0c7fc2e32ca03601695b4a2c0d2bab889b78795d5640d",
+    "git_blob": "268920a06b6c10104a83c476d2579addca1c97cf"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/transfer/run_rolling_transfer.py",
+    "bytes": 13647,
+    "sha256": "0442b37bcfc27e190c6df562f0f2ce109a306d99248fe1ced3e17928dcbbaecd",
+    "git_blob": "0a2db10d0bf01e1923cde0d5debf275cefb5b581"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/verify_review.py",
+    "bytes": 5290,
+    "sha256": "18a1c12712eaff63290cb1b4f387c7a02450f1a859ad9f50ea674ec97f14066f",
+    "git_blob": "d450faaabdbf6bd58df1009205165e285fc4e4cb"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/vertical/cache_no_strata.py",
+    "bytes": 2921,
+    "sha256": "5fc25a79c55898ff8906bd981c012ab80775157aa594d0d2c221a86a0bbe87ad",
+    "git_blob": "21dcd2cb4279710522a12105f79db0982abf954e"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/vertical/finalize_projected_memory.py",
+    "bytes": 6399,
+    "sha256": "ebe6a039f575a6d8868474423d217bf3eb23587abd5e8079c09ef242eec2c5f1",
+    "git_blob": "85aa5989e5b176e5ab16a0c320481909665e0976"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/vertical/height_history.py",
+    "bytes": 4280,
+    "sha256": "35a5cb7980a4a85d1d10495887cd95ff071097e025e46a303ff8cea9109ca72d",
+    "git_blob": "ee3885f4d0bd0b9f344d96a3624694d731bdbf37"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/vertical/results/summary.csv",
+    "bytes": 5717,
+    "sha256": "0dd75e4d21d4140ec7cdef10c2799942f6d7672929c6e2ae45c66d75dc682de8",
+    "git_blob": "6c204e64fc72fc9f2b0acca9300620e417614de3"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/vertical/run_height.py",
+    "bytes": 15464,
+    "sha256": "77f23f35bd5d1e59e6272fc161f784704716c38e2736e6296efae8c551e56eab",
+    "git_blob": "942d7ff6a90855689093eaf3979cd412706c7fb8"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/vertical/run_projected_memory.py",
+    "bytes": 10177,
+    "sha256": "e9a7f626831b609dfdff76e952ff1035f87786be34c975a6a6ceba43307def16",
+    "git_blob": "ca18a8f256af04ff31fa6179dd62f094413ec1d4"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/vertical/run_timing_transfer.py",
+    "bytes": 7965,
+    "sha256": "77b53abab8c6e6ec0c1d21766378dc568a465b70a702cb19f36fa4d64a8cab11",
+    "git_blob": "1347a07757ff8cde3be0086bb85872850c50e38c"
+  },
+  {
+    "path": "dongtan_deep_experiments_20261205/vertical/verify_height_inputs.py",
+    "bytes": 2118,
+    "sha256": "8de11d8a39a2696b179cc92f308adb0b102e3f5dc846d014608d1144aa254ac2",
+    "git_blob": "87a18e921153c5167af4550fe35614f6a3f0e10b"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/ablation/audit_and_plot.py",
+    "bytes": 6875,
+    "sha256": "8aa46d7752656c0eae6628fc9c75a1097ec9742777bcbb40ae59a8cd9e64e46d",
+    "git_blob": "288a28c5addaa0b73fedeffeaf8ff713c2e6fc38"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/ablation/front_prior_interaction/summary.csv",
+    "bytes": 493,
+    "sha256": "6b825d4750047ca4e6ed539cb99ff8af556ff9414db11f9de4aca6f38a4ea761",
+    "git_blob": "a1ce839d5e648e189c279125a64ae66191d45912"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/ablation/run_ablation.py",
+    "bytes": 10469,
+    "sha256": "3c020ec9268ccd61a54afd9a9ceec6f983495df5b809212b9888f8e6e86c62ed",
+    "git_blob": "f2d472c071839c1ce88dd994142a882ab41f45e1"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/ablation/run_front_prior_interaction.py",
+    "bytes": 6556,
+    "sha256": "4e288a1f569a74d4ee83845a5795d6af59082d5e82eb3c042c925bc884d270b9",
+    "git_blob": "96a497979237dc36aed7e47cad4ae86f87b23de0"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/ablation/run_production_prior_followup.py",
+    "bytes": 397,
+    "sha256": "a43e8fc9f642768b49224a0317bd89ffb9cb3ed7b5f22af9ce37b556741d0f64",
+    "git_blob": "dd9586d11e2dad54c7e020bebeddbedb721078f2"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/geology/run_dated_faults.py",
+    "bytes": 10405,
+    "sha256": "5e068d547041ca8e57aa5f52d760324270caa605578dbc500899e3d7428949ef",
+    "git_blob": "1f80be4bdac2355902bfe2cef7c6dd2fa79eb0e0"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/geology/run_geology.py",
+    "bytes": 19314,
+    "sha256": "27aa7d54e0697bdbd48320e868d186a597422a37d5f4b30b47a2a038a4981985",
+    "git_blob": "5bf968122efef75ceaa8be9722b370fd3c204596"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/geology/verify_and_plot.py",
+    "bytes": 8230,
+    "sha256": "3f48dc676aef542f753765be5ecb588b4cc5293ad04e67b9e560cadb40a91708",
+    "git_blob": "4cead4ea0ac732a233e68ece33efd0dc2d9b2c8e"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/gnss/evaluate_spatial_diagnostics.py",
+    "bytes": 3552,
+    "sha256": "17b85bf63698ac8f9e1ee069b9b66b2310d8221433656fab57aa26f4b59ae758",
+    "git_blob": "a491fbc710187bd9ed031706e084c89109e80a6c"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/gnss/read_station_archive.py",
+    "bytes": 2968,
+    "sha256": "8f78ae54089144a057e34de977246b8818dd6898a0f975d95b06714cc043dd6b",
+    "git_blob": "0847804bfbedf2ef01c648cb2589f9bccf7d1c49"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/gnss/register_stations.py",
+    "bytes": 5132,
+    "sha256": "9e278543577f9e40d95f7bf3c87f4dfe7e9f3b19a1099416e8598c1e2861b116",
+    "git_blob": "0d046e7f447077fca52bbe454765303a787dd369"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/gnss/run_spatial_gnss.py",
+    "bytes": 14302,
+    "sha256": "abbf346cf7f1b95b0e3fe105266d85a74b9785c5b0eacf317d0685bda7199ce0",
+    "git_blob": "d1966eb5ad03f79a1ee7ea7657ec6eef742704cc"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/gnss/summarize_gnss.py",
+    "bytes": 4348,
+    "sha256": "ef600c0cbc3955aa1347b1e66a8c701d816d2fd75ada7d51d0cf1cf4c7434ccd",
+    "git_blob": "a08d176159d02d66caeebcb670240ed2c7b91de6"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/network/plot_attention.py",
+    "bytes": 3572,
+    "sha256": "cf702e010346c7c26c39b1a42892e188df749ceeaf034984b9434026f79b438b",
+    "git_blob": "3bf626335e178a2eae9e76b5c984684a97c51e0c"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/network/results/summary.csv",
+    "bytes": 2166,
+    "sha256": "284d0e585cc08f6bc214158c55e9081c6d74d93c092e3be8afb8a0a6e9bdac47",
+    "git_blob": "7db893ee55d3332d6cc6e2e5068e5ff0aa570e5e"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/network/run_attention.py",
+    "bytes": 12072,
+    "sha256": "f5b8b1eb4b4bc0e55a8d34b28eea948fff11c6da920809f61ba7abfd00b38e2d",
+    "git_blob": "820ad9cd0f6b29c4ee530700faacaf0fa83caf73"
+  },
+  {
+    "path": "dongtan_environment_extension_20261205/verify_derivatives.py",
+    "bytes": 6933,
+    "sha256": "fbfc10ca9bfba81b6c7a1d2ccf4a1859ca991d8206be5864cc717ddcdacc0ad5",
+    "git_blob": "c23d60e671ae5a87b2dc28f87ce5dfd1b662a587"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/alerts/describe_delayed_restart.py",
+    "bytes": 1942,
+    "sha256": "358ee4d81f9d2836371cf44cc9129d46298c91e3d72e5462318034fc8adb3233",
+    "git_blob": "fbeb4736e5c9fff5fb35d939db0f2f043b8b3130"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/alerts/results/restart_coverage.csv",
+    "bytes": 714,
+    "sha256": "ba5cccaf2cc5311429af19df4c176db382c0e2cb1d32b13d5c14afc2c7fed010",
+    "git_blob": "311c7833dcc9481a18fc3987c14d23f4bdfcbe33"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/alerts/run_restart_test.py",
+    "bytes": 13406,
+    "sha256": "5a07bbe0270c2bd7983a2195a63248c39dd4265e8f116b819f4a6ba27b023003",
+    "git_blob": "45a7eabcb2922c29a154acd1749371bf3bd040b4"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/catalogue/results/count_joint_summary.csv",
+    "bytes": 3382,
+    "sha256": "bcb94d8d1bd2e4186fa99900d2af9d82414b7fbd91c3b3951cf80118b8a3a84b",
+    "git_blob": "7630390f7d2881549157bc04f39cdd2da18a1bc8"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/catalogue/results/summary.csv",
+    "bytes": 3413,
+    "sha256": "826064ec780fc185c297f3684507ee4ef0bb5d264c8fa018aa9489ce3c9d970c",
+    "git_blob": "d036f21a5f4d8ac9359a4aab88941a0f5c3879b3"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/catalogue/run_catalogue_latency.py",
+    "bytes": 9059,
+    "sha256": "7ad738b7004b134abbd1ecadde092f243e6d2790eabefee9c363cb32caf89075",
+    "git_blob": "5fc0deb807c9d6592c3c2ff6dda2e79425c2633d"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/energy/check_energy_stability.py",
+    "bytes": 6030,
+    "sha256": "55f9c9c57d0b0b0a640a87a0a5d42d03b8489d35cc8bd6cbfbb9e2f1ff64f173",
+    "git_blob": "68a93f9d51db362bb272d2ddd589e46ff9e8b92e"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/energy/plot_stability.py",
+    "bytes": 2031,
+    "sha256": "9e9c85da0cc07cd584abf2ca9bb6baa49e9beddde23ec19c96721dfd815dff76",
+    "git_blob": "3804be85d5df4ad326a727b4d2af02b408ae8aaf"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/energy/results/threshold_and_weight_summary.csv",
+    "bytes": 10530,
+    "sha256": "d0029515019f49a208febac97d50ac999608579526f73a55af67f03e3417afbe",
+    "git_blob": "79a05799bd55eefad1abfce7929772d7441c37fa"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/transfer/plot_closeout.py",
+    "bytes": 3110,
+    "sha256": "9227b34829de12fee2671a7ee286d411ae8e2ab65a919b7ae333073038e7f31e",
+    "git_blob": "e761ad1b0849326f32029423ffb19ba4200e74b5"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/transfer/run_donor_and_stage_audit.py",
+    "bytes": 8502,
+    "sha256": "4d99de4e0d01481b1cf190a6b19dc56c9a5f4218cd45d67e5ba0f7e17c2f2fdb",
+    "git_blob": "67b72e8f2b55282d431f5ac474dbb979cf4bf232"
+  },
+  {
+    "path": "dongtan_experiment_closeout_20261205/verify_closeout.py",
+    "bytes": 3251,
+    "sha256": "818f76e6e46ec504cbd3a8909db0c5acdf4eff6bd5a0d94de4a483af4add4d90",
+    "git_blob": "e61c74e308d921acff4202fb17381fd0e17e16ee"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/early/summary.csv",
+    "bytes": 3818,
+    "sha256": "57124ce81e3fc11dd6be22c94ff5d7029502fb19ccf0220a11a1b04ca14e2a4a",
+    "git_blob": "57646eb6b7cf99608d684a6acf6acf2ec2461bde"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/joint/early/summary.csv",
+    "bytes": 12646,
+    "sha256": "8dc2b79115f5f8e7805be51d3370f4e540a6c34b3960fc5946cb2a6b82d323aa",
+    "git_blob": "525feb7f62aef8358fd2f01955a21588fc72ae33"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/joint/later/summary.csv",
+    "bytes": 7128,
+    "sha256": "255ff3fdaf95920d757da87d143b825705b899f9cb02ccc18e9fd6520244b845",
+    "git_blob": "42d107494b1b3b9d77987747c5bfc5edb6521e2d"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/joint/实验小结.md",
+    "bytes": 2089,
+    "sha256": "4137ba3b93485d7df83ac23246eaafd533fd7d3d0b0e12f6c92030eaf03a9952",
+    "git_blob": "efc2f502342c607e99a52e1c804ab7d728afba17"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/joint/评价方案.md",
+    "bytes": 1330,
+    "sha256": "0829ae23dd039e9db5e4f1f40f67cba17146137f5e958910b81f9d40a4c74d7e",
+    "git_blob": "c71ac0cdd7bd4acc109f0d69a8d54045e4e75c1e"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/later/summary.csv",
+    "bytes": 2229,
+    "sha256": "434fe6af55a62b564a08b31267a77da9ca24b24750d91badedabf1b39eb16892",
+    "git_blob": "a917b188e862aa23a17aacd4ff536937e95e2aec"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/later_fields.py",
+    "bytes": 2739,
+    "sha256": "f39f28d49d2f853f77ccae573d7d6a3e056db42a3aeb9372c745bd830d16bdd2",
+    "git_blob": "d4e2ba99f2e9c099863d110681d760018d46364d"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/run_coordinate_uncertainty.py",
+    "bytes": 6797,
+    "sha256": "0c682c2ef3ffd38f2f564ad2a96aab4e8b5e01cfa14b226f07d7d93a2f06bb1d",
+    "git_blob": "3e03239dbc8d896937920345b9299ad1160ef811"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/run_joint_control.py",
+    "bytes": 6018,
+    "sha256": "05c35bd164f2a5651e9b530dfc4a800910e3c5b18fbcddff56cfbc1e99981fd3",
+    "git_blob": "a6745ff532bd1c86480ea31e3741c58d96842243"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coordinate_uncertainty/评价方案.md",
+    "bytes": 857,
+    "sha256": "a358593c1223172ee84fcc9db7a21231cb438e40a2ea3fb5948a859b32f7fb45",
+    "git_blob": "4d2e3a3f70028d6a12fa3ba7dfb3a54bc7c371e4"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coverage_inverse/inverse_coverage.csv",
+    "bytes": 1593,
+    "sha256": "af7089e30a581d3d4b03fb9450d50b3e83b9aa48bb5923afc77dd7c0a1a9bd93",
+    "git_blob": "b43bdbbcc106640a8b48d16a94a9fb9abb6dfd6e"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coverage_inverse/inverse_coverage.py",
+    "bytes": 4243,
+    "sha256": "179d70cb9e80e939c55b52a731946acf1b60474bb628d5a15ccd38549ad12d45",
+    "git_blob": "88784932253542f0b5e835864c74e22c0f7c5c41"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/coverage_inverse/体积覆盖反查.md",
+    "bytes": 2239,
+    "sha256": "e96ef0e75e7ceaabd2d77224295ee4b5e6c511907f4da91334e3f2142ab23620",
+    "git_blob": "5248405eef2628cd95e1d5758e240066e3427233"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/dependence/historical_paired.csv",
+    "bytes": 2770,
+    "sha256": "f7291d564747fc75df2a8a8b8525320d72b2a6a787d4cc588c8bedc51e33cad5",
+    "git_blob": "500c00098a3d5ed985a9cf3021d85df2c633fd68"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/dependence/later_paired.csv",
+    "bytes": 1666,
+    "sha256": "ac9febf19b89e527bd596c28b8147e132b63fe5f9135f42a8a8da9520ebd44d7",
+    "git_blob": "e3cd8f45432dc8872483dfc3c6cba7b16469f94c"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/dependence/plot_results.py",
+    "bytes": 2360,
+    "sha256": "7f3ddee2ef98ebc1c42338372afa3894da8105f2ee37363eeb2a1620c0a984bf",
+    "git_blob": "8e92c4511289269d9789a97f443c433600d6f7cb"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/dependence/run_marginal_control.py",
+    "bytes": 9261,
+    "sha256": "765d63f766c3f292c29452b31e820bc9c325de0262b88cf479114bdacc41dc52",
+    "git_blob": "97146f73172b7f94c1c070c08e7e21d3d64a9e52"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/dependence/评价方案.md",
+    "bytes": 1141,
+    "sha256": "4ac1c7a42fd3b447dd3202fb94e8d2097a50f097d1270ededb9454ec8794fadc",
+    "git_blob": "c344ec0a979e8cb444b25b27aef3b5445488dfee"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/selective_core/frozen_selection.json",
+    "bytes": 348,
+    "sha256": "da160819210c65b6a52d47fecdfc6a2c01928c047d5ba166d5ced29b56859745",
+    "git_blob": "49ccdf7f3220621c94707e22384b141f04df4424"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/selective_core/paired_coverage.csv",
+    "bytes": 2396,
+    "sha256": "009b6f0ac134409ade194f9c91a65f79f54a987e37aec6256f8c5d86e570b47a",
+    "git_blob": "8dbcc3cc61f3dfa95a4b4a504de1429cf742e4fc"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/selective_core/run_core.py",
+    "bytes": 5096,
+    "sha256": "e2e8530f1410ae440a4af30693c7ae1183586b58debe1d2773092e7935889ace",
+    "git_blob": "c44a1a6a23289a0801425eaaa962b69e74439096"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/selective_core/summary.csv",
+    "bytes": 1348,
+    "sha256": "44fb69bc45e7cb7b040e11c6be2b27507bae25e853f126a3b35bb5d9962508b0",
+    "git_blob": "7f477601a4b609bfa59c65261212dab78c109166"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/selective_core/评价方案.md",
+    "bytes": 962,
+    "sha256": "4bf5d7fa943525194f007028d18708623433236635fd1392c89b8b8b22156d9f",
+    "git_blob": "466fc75339e2caee632332ba52ed041bda55c134"
+  },
+  {
+    "path": "dongtan_followthrough_20261207/后续实验小结.md",
+    "bytes": 6723,
+    "sha256": "56afee424c0250c23f57942067ad248e915a2f246bf5f919821bfb12e0474244",
+    "git_blob": "50c3d2bcb3cf190c790ad971ad212836ceb8b9f8"
+  },
+  {
+    "path": "dongtan_followup_20261204/late_6306/results/summary.csv",
+    "bytes": 1718,
+    "sha256": "9c1203363be9a25d38f10ee7acc8fc4898242b29423279e0cd0ec0780f6c8359",
+    "git_blob": "f92755d977ac1a354f052c7039ebcf4853170480"
+  },
+  {
+    "path": "dongtan_followup_20261204/late_6306/run_late_6306.py",
+    "bytes": 15815,
+    "sha256": "a652238f842012d4c935c87554fa520eb01b20271007916f80328c00e17d490f",
+    "git_blob": "8f4d4e2f2ef5edac21fdc2b7ebbda04e82a81029"
+  },
+  {
+    "path": "dongtan_followup_20261204/lower_seam/results/summary.csv",
+    "bytes": 13773,
+    "sha256": "8c484a472be167141f79fbb69941d68220946e40a8a4ede6e8664da309996834",
+    "git_blob": "d89805e3f2343067f18d739201e63c0e4e9b023e"
+  },
+  {
+    "path": "dongtan_followup_20261204/lower_seam/run_lower03.py",
+    "bytes": 17702,
+    "sha256": "2dbd2dc16c951a4b229ce8bc8f6613e294e58217347409706d2f116915c8b724",
+    "git_blob": "e6f9df6b4d40b3ab36959bd3552a8ad7c9c69767"
+  },
+  {
+    "path": "dongtan_followup_20261204/threshold_audit/verify_cutoff.py",
+    "bytes": 13045,
+    "sha256": "a70a92fda76aa78044cb5c03fa96d11b4e243496582a0440a6d0a9434fdd704f",
+    "git_blob": "ffab163675b86d07c5af460a04248b1946476b87"
+  },
+  {
+    "path": "dongtan_followup_20261204/transfer/intake.py",
+    "bytes": 7352,
+    "sha256": "b33a4710138bfdb5b284fd283685fb87300151cb82cd76cd97bcbf1c744e801b",
+    "git_blob": "14fb71b0076db2429c5d41d613d28dbdc6dbe6f8"
+  },
+  {
+    "path": "dongtan_followup_20261204/transfer/results/6306_summary.csv",
+    "bytes": 7711,
+    "sha256": "5e4ac802f89342589c6428ac7b56177de4015d6e16a31c4c989b86a1d17ae6d5",
+    "git_blob": "b9f05647fbcb6a9bd8e47a164f3ab64a8b7c4b25"
+  },
+  {
+    "path": "dongtan_followup_20261204/transfer/results/four_fold_equal_face_summary.csv",
+    "bytes": 888,
+    "sha256": "0e4b97750cf74c9c61cd429cd60922d2a896790279128023f72e44c6c3a78cb5",
+    "git_blob": "aef7243cc0f50bbb83647d5f8b194ccff9f3b657"
+  },
+  {
+    "path": "dongtan_followup_20261204/transfer/run_transfer.py",
+    "bytes": 21942,
+    "sha256": "5b11ce57778a14bf10080935888670eba8e4961ab56b8ae565715bcda7f02691",
+    "git_blob": "17b0ef470e9471d8c3aa9e08483f40d74488e048"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/alerts/replay_daily_regions.py",
+    "bytes": 6321,
+    "sha256": "28b6748f7a4309277ff3ee62f4f22e8f4e85d24c0ea2d1a9fbe9e0ae3dd65e63",
+    "git_blob": "9c97a537349195014b07edef5ad8c0c109583470"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/calibration/check_map_calibration.py",
+    "bytes": 6103,
+    "sha256": "fa42689139745ce309531d42171d9a90a91e9102cb26335b1db4ae2689c7d544",
+    "git_blob": "cc7b0908a1e9b1c5486d40a78b5f2abae0bada23"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/core/cache_factorial.py",
+    "bytes": 5259,
+    "sha256": "86ad5fcfe3d0f9e772954382508b008c75dea93f68968fbf0fce2c9c3308decd",
+    "git_blob": "638fb5e46b6220cc9168e7030cd08fa0fd90d8b8"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/core/evaluate_factorial.py",
+    "bytes": 10231,
+    "sha256": "d1929d0451ace90433ad4c10360242781b1c293af6b872bfc7b216eaf05929ed",
+    "git_blob": "dab62abe89da64643466b81b853e09058f764aff"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/core/results/summary.csv",
+    "bytes": 11212,
+    "sha256": "5c1b4f3786ce36794f7449ec550243ea18048ab5c445f248ce86ae9e807a1ee1",
+    "git_blob": "49e45a057ee643f7c970fd87c385f29941883581"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/forward/results/summary.csv",
+    "bytes": 28497,
+    "sha256": "a3141a90c0d3d20b3286bf79e47cc81409b6434d4d7edae0aa2d396d842ae0cf",
+    "git_blob": "7ce0d26b7c7018eb0325e7109a6d7323440ce46b"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/forward/run_forward_calibration.py",
+    "bytes": 14444,
+    "sha256": "f1017cacfe28a233fdd6c6f411b19dbfcd8b0e6660eea16ac2359f0ffc0bd047",
+    "git_blob": "434676924780a6b52ed99fd85d4d1bfaa6503792"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/forward/run_history_support.py",
+    "bytes": 4484,
+    "sha256": "67b0199ffa4c1dc5378d92114cad14055ac9e758411d68c2e1f2b230bb3110a6",
+    "git_blob": "9df4e4a6abfb23492d1ca21c4744871afe32f47f"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/forward/run_selection_sensitivity.py",
+    "bytes": 2787,
+    "sha256": "26c7dddd7eda68633a2224c2fbd88258d3d26392619db6155ddf601078a5afb9",
+    "git_blob": "35b0d57bfb7e7b7956fdc9638bc6b36570d8c8b1"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/transfer/results/summary.csv",
+    "bytes": 31732,
+    "sha256": "b002f718c924b3e1d4b369a68aea8668ac58c4944cdf31a7918c4d322d3630bf",
+    "git_blob": "8999b9b6188db6094e1fbf1cee57b01c811797bd"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/transfer/run_adaptive_transfer.py",
+    "bytes": 17610,
+    "sha256": "6c298117cb5600617d9b5da20ef882b91d924959517962439e3deac6df62f69c",
+    "git_blob": "3852d65583da1fb5f19598bbd7075d5c97ceb162"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/transfer/verify_and_plot.py",
+    "bytes": 8523,
+    "sha256": "79b170493c6c91f0b974344c39a47e432f3ad0645b2c35f2d876ff1be66a0074",
+    "git_blob": "a52ebd78dcc44bac5d5299204420e23df4bb0e17"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/verify_all.py",
+    "bytes": 3209,
+    "sha256": "a1329422328c3014597f4b0d00545c1deebcfaff3c4acee90d8dbc54db0bcfe1",
+    "git_blob": "f257193cef6a797428b62d0d24042bff064f1b98"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/views/axis_pair/summary.csv",
+    "bytes": 3962,
+    "sha256": "89dee285970ca1d589e24d1573a4bf63becc1c5724b550d5a60b75c0d35d9888",
+    "git_blob": "4ef61ed93c178c8549c77fa3dd05b883a81d12f9"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/views/run_association_sensitivity.py",
+    "bytes": 3813,
+    "sha256": "bc33b987e551caa3ed5b8f43c74246166f6cad4faa8897dec75ff59eda88c85e",
+    "git_blob": "8eb4a7b75b1276170d31868f72c7e1c1d656610a"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/views/run_axis_pair_decomposition.py",
+    "bytes": 7300,
+    "sha256": "34718149177b9acc0247c08af8280fad25b79704804e619ae7e8a3277871fafe",
+    "git_blob": "bd190fbfbf56763c8735df39818f5620aab88025"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/views/run_projection_reliability.py",
+    "bytes": 12735,
+    "sha256": "6ab463819d5c8d809e8eb3b4d18a9502874ecd64389b40431880c1a0a5dec4e9",
+    "git_blob": "eec51db3b9c30a01987c444ce53cf8ec8c4c37ca"
+  },
+  {
+    "path": "dongtan_multilevel_coupling_20261205/coupling/plot_results.py",
+    "bytes": 3520,
+    "sha256": "d819d1497965e41906489108c87a2be10d1788ca938d043ccc07911bc6c59dd0",
+    "git_blob": "1a15f152ec92f1d2fe0e7249d57e8b386d0f8250"
+  },
+  {
+    "path": "dongtan_multilevel_coupling_20261205/coupling/results_convgru/summary.csv",
+    "bytes": 1881,
+    "sha256": "0daceb3046a6aaaf5210f3fea713b738d3e57cfb8c8e8c56fe4af97e12db569e",
+    "git_blob": "087e3273ee347ce9e9c2b7fdd745c8320535bad3"
+  },
+  {
+    "path": "dongtan_multilevel_coupling_20261205/coupling/results_selected/summary.csv",
+    "bytes": 1873,
+    "sha256": "71c2104652b66c58d99c0d8b1e230c82428218c41854bbea9d6ce2faa62e05ef",
+    "git_blob": "ee0fa7bdba1a6b5f834d646cbfb5f716278b960d"
+  },
+  {
+    "path": "dongtan_multilevel_coupling_20261205/coupling/run_coupling.py",
+    "bytes": 20255,
+    "sha256": "785a4388f56346094082f3977934bd3166786fec68c2e3232a6ad974f742fd36",
+    "git_blob": "b986d14e243e8fa089da4f0ba79841280df36986"
+  },
+  {
+    "path": "dongtan_multilevel_coupling_20261205/donor/matched_weight.py",
+    "bytes": 2994,
+    "sha256": "ed058b08fa943a6488e511510c4009f3f74859020b0713b9a29118be5b5c7a9c",
+    "git_blob": "c56c80526af954f2c4ec796e803a111a968a133b"
+  },
+  {
+    "path": "dongtan_multilevel_coupling_20261205/donor/run_donor.py",
+    "bytes": 18668,
+    "sha256": "52e93136d6dcabc6b83adab17a7f2717061626ed8368e7d5ab2f97a19c18db24",
+    "git_blob": "2acb0d183f5e755bee50aab6c2709efded0b8e2c"
+  },
+  {
+    "path": "dongtan_multilevel_coupling_20261205/verify_inputs.py",
+    "bytes": 5005,
+    "sha256": "154ea9fcdb1e79aaf08b5d935b23a012f248143ff7f47bd761e492d46fba8166",
+    "git_blob": "df7f1f0c7b1c793ed8ceb89e7cb82e98232b5581"
+  },
+  {
+    "path": "dongtan_multilevel_coupling_20261205/verify_results.py",
+    "bytes": 6415,
+    "sha256": "a47e243d5314d115e54113911ebd0c8e0217fc928f1f6de6a1828e80c08b94c7",
+    "git_blob": "82380cb1059948c7b65ac7bd4262be274e57b0fd"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/budget/paired_intervals.csv",
+    "bytes": 7809,
+    "sha256": "4eea03709c76f4ff89f38749f4a9d5ac3d13a1a4d864b94683747ebaac587750",
+    "git_blob": "f9404d9a9da2585f6f3c0188e97d17d14e375447"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/budget/run_budget.py",
+    "bytes": 10255,
+    "sha256": "9bfd067504c133539696e4299947cebba878caa33a519a871686709257037048",
+    "git_blob": "934233ac87b48923d216f92ebc3a4b8799ce6802"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/budget/summary.csv",
+    "bytes": 3055,
+    "sha256": "d1ca55ac0d8917c3e289eec83479bac7b741881e03be463080d157eb68c3a5e0",
+    "git_blob": "e471fd9b39923cabf9614cdb24d7534972cbb9bf"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/budget/评价方案.md",
+    "bytes": 1376,
+    "sha256": "f0d67eb11f038aaac2bf64bfa67e2fb7393d3f8ed9d5c8d63e54b72273caece3",
+    "git_blob": "137389e011c8bbbe34aaa456fa7876194c47062a"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/hybrid/results/paired.csv",
+    "bytes": 5024,
+    "sha256": "c6e48a7400a3c81a3367d6fec7c5b45ebf840888bd67b8b572d41002dc8dd84c",
+    "git_blob": "8efaa636f426619b0bb61c07d4d3ce01897e6edc"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/hybrid/results/summary.csv",
+    "bytes": 3256,
+    "sha256": "2de3bc5dd1bf050afd980b9d1cd78e21627242b6eb3fe2869ffc314342b2c854",
+    "git_blob": "b634464c95ff8f42903eff1b3a08e36d66b6da36"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/hybrid/run_kde_xy_conditional_height.py",
+    "bytes": 13653,
+    "sha256": "a9818a5cee70f8f4ec880bc0f4ddbab78074cef99a3b24e031e58b38df5ec80b",
+    "git_blob": "f4b1fc490590fe410125319662c886362414c101"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/hybrid/评价方案.md",
+    "bytes": 2250,
+    "sha256": "ee499cab7e1cbecc50dc78d7512a63b8cdd4c63323c75f3208288b60d1686baf",
+    "git_blob": "63a3cb2625a45b0c44b04cd50a8380141db15420"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/nested/paired_intervals.csv",
+    "bytes": 1147,
+    "sha256": "abeed23de772a6fdfcb59cd9b3368e6335490e5881082f70cdc43ca9cdfab6d3",
+    "git_blob": "7c559d15c6c6ed978fd5fd6e2d38a1eb534825ce"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/nested/run_nested.py",
+    "bytes": 3310,
+    "sha256": "5f223790584e48264a694f96a0b51afb1c133275ca7494aeb544429d7f33020e",
+    "git_blob": "38265e7486af154508ef87f9fc21d77f7d6aa075"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/nested/summary.csv",
+    "bytes": 369,
+    "sha256": "ac172f3856bbcc190e187051578b26e93ee548c6bf0f2235f765aa47dd114c6e",
+    "git_blob": "d76298ae9a42281e0bf80c3efcf656594b594ebb"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/nested/评价方案.md",
+    "bytes": 653,
+    "sha256": "45e16af14db44b50949850e0b922d4e659c9d95212b53093838203f7f66cc932",
+    "git_blob": "e4ac6cbe854bb8d8f9e22d1944e9baea71f48591"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/replication/replay.py",
+    "bytes": 12721,
+    "sha256": "c70c07ea8ce3b711f34e8710da1f85f863638c433e272affc0e3888de5db5447",
+    "git_blob": "3f1d7123db62f614bce2537a38c654d3070779ae"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/replication/results/paired.csv",
+    "bytes": 6875,
+    "sha256": "5ed08e2342adb62fbcecaedffdd4435d6fe31c2c84577c224cfb1f9798440dd1",
+    "git_blob": "1ac910e08e3b6856e494b4a19a1011b8d2867ad4"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/replication/results/summary.csv",
+    "bytes": 4462,
+    "sha256": "753deccd590613f68ad834a2950cded31c5416f3cfd9534072fe93d4f3e8699b",
+    "git_blob": "50317653ab6f09943213b241f8dd1aecd9390363"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/transfer/compare_policies.py",
+    "bytes": 1124,
+    "sha256": "fc2e578fe6766c40ea8b9b79c5ab13af7e1c2e7ceb019643dd148931e934421d",
+    "git_blob": "74b82581834bbf7fc5998b15fe0715da7bbe0e41"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/transfer/results/early_lagged_donor_comparison.csv",
+    "bytes": 8313,
+    "sha256": "1dd0a5916527d9f4e582e95b1de6ac8396b4debc16d3cb93a7a788d2a6e746f7",
+    "git_blob": "f5a51a39ad1ef6972d2f0ec8440c4a2609099ca0"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/transfer/results/early_lagged_scenario_envelope.csv",
+    "bytes": 809,
+    "sha256": "c8f57822de300bb27347dd7adc5291d3f55a8f48daef8af478f178393183c175",
+    "git_blob": "d18be257c6dfac03f6c1ac5ba8852e432678230c"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/transfer/results/summary.csv",
+    "bytes": 66859,
+    "sha256": "a4062ca6a31dae5287b753016cc3308d031cbf53774c8974d2d45b497df630d1",
+    "git_blob": "f2e1aca4f38ec16477fa9df32a123338fb323e5c"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/transfer/run_bounded_transfer.py",
+    "bytes": 10504,
+    "sha256": "8a31751177fabaed30245f2838f7f1e89eed2fac38300d7658eb076e476f4094",
+    "git_blob": "954615e7e3026da3abf0460c7bbf1be035a0b505"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/transfer/实验小结.md",
+    "bytes": 4120,
+    "sha256": "5c1d6ef6a77731727d7bd6d62016977fa45984369eea060b898987ea3fb58c55",
+    "git_blob": "7f7d0497928685397b02c831545d564f31495f02"
+  },
+  {
+    "path": "dongtan_reinforcement_20261207/补充实验总览.md",
+    "bytes": 4373,
+    "sha256": "c21e14db866829643b0eb69c8522f1002ff4604e77b5c5210ead0c18bd01f57d",
+    "git_blob": "a3e14af1b64ec7b704788fd89489e8aef105b256"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/cross/compare_core_conditioned.py",
+    "bytes": 5914,
+    "sha256": "b6bd8cada91eb8d5ed1783b5970d4aa34bd59f5c63a9024efd596936586ea7cb",
+    "git_blob": "542a65dbc9bc1f2411a7e81f99dce94f9dc3226c"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/cross/results/core_conditioned_summary.csv",
+    "bytes": 4551,
+    "sha256": "a20e1deb30f843591b520d78cbd08970920ce8ed32559ab739764eb070d4016a",
+    "git_blob": "dfbfc45e9b858c4bb656c6df5e35d3afd5fe0484"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/cross/run_fixed_cohort_transfer.py",
+    "bytes": 17462,
+    "sha256": "35ce343efc60644782fb05b2e6451a8e6a9d7fc60d6e6703fc0dd75f10bca2a0",
+    "git_blob": "6054e30e9c28b212c5aa5a6c3ee0169f1b545267"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/cross/verify_and_plot.py",
+    "bytes": 5084,
+    "sha256": "930f7031414164259c6134a13e5e74916ef24a587d16ea8da512ca97e8beb392",
+    "git_blob": "cca59d39534900f4a35fe6a0b7ce6cda06828774"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/domain/run_lower_boundary.py",
+    "bytes": 6349,
+    "sha256": "beff32cc94ab91c135b74b3b6b20572aa225f14101076edd2b03722e2d5151d0",
+    "git_blob": "2bef642baa25d104ee50e17014f0f15a4fd7b5cc"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/front/results/summary.csv",
+    "bytes": 8403,
+    "sha256": "cf73ec8e5bd0c41f091b500412cf428824529cee12228531e7dac6dd89edfaba",
+    "git_blob": "06a43aa595651d3613d57510f82df2422a773ff9"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/front/run_report_latency.py",
+    "bytes": 6940,
+    "sha256": "56510bd321c892a136178642e0c871cd332deccc8110ad036be97384f257772b",
+    "git_blob": "cc1617d68e61e3135775b12f66e8559527e6bc17"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/history/check_lock_on_later.py",
+    "bytes": 2858,
+    "sha256": "9113a99c01e4f046e211fa2eaf5fc45d14510d8a334e585f235c20e539ee702d",
+    "git_blob": "a597efc002008970b952a28f5ab722d0af381848"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/history/run_exact_support_selection.py",
+    "bytes": 5647,
+    "sha256": "21fe5777fce07380efd83ff7885ec0e169c4182bc7f5f55839296756b28a42c7",
+    "git_blob": "1eb065a57405e67f30d5b835b3e3bce961f92d36"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/history/run_prequential_gate.py",
+    "bytes": 9965,
+    "sha256": "08e2f0ed41a08230c83c0b81a897cd4286639689bdd2f49695c9087c95888d32",
+    "git_blob": "8f472ac5b63d51eaa3d478d640aee828028ecbe6"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/independent/replay_archive.py",
+    "bytes": 17018,
+    "sha256": "282cee56abca41da42ee367966c6e7a82ad865fd835229d4930c648a7bef54e4",
+    "git_blob": "a1ffc0c6607426d162cc339c0ef2081e2e69b9eb"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/independent/results/summary.csv",
+    "bytes": 7536,
+    "sha256": "4c3a205137db7dd380f90ef9b3c23fd940933759b402ccec15eb02229831c39a",
+    "git_blob": "b6ea6b54ab1453b018468bee991bc1b540f73b6b"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/independent/stress_pairs.py",
+    "bytes": 3555,
+    "sha256": "1c658f477d894c4ab1458786ed67e9d1895618efea3a82e7c2ebe02e5c05e875",
+    "git_blob": "614fb51aaa712c41378f34da880225629c468547"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/risk/calibrate_region_risk.py",
+    "bytes": 15884,
+    "sha256": "b35a4f94518caeb85246f315483bab1a89511836f4776aab32ffed936ddbc4d6",
+    "git_blob": "2b466a4bbe7c96b881981b8a7fec0bb4d41b6b4f"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/risk/check_sparse_guard.py",
+    "bytes": 3730,
+    "sha256": "ea97fbd4d053dcef46b096461c1a8b1b1e6d0cc7015394a62e4e0e5fce3eadd5",
+    "git_blob": "2f8f9aafd680b38a5522e7611ee344a395370790"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/risk/recheck_history_domain.py",
+    "bytes": 1618,
+    "sha256": "ed7567f39c1e810154bcbbb3b22b4f7f064ff5aeb72b101208bbf755cb22e95c",
+    "git_blob": "862c7f49c55c2d437b59ebc094554989012f8a71"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/risk/replay_2022.py",
+    "bytes": 4764,
+    "sha256": "55d5f03e05d42c08223e61f385df5a137612e04fdbd1fcf8bd449a39bb682df4",
+    "git_blob": "742f13db05fde008eaee234cef9040e42529ab94"
+  },
+  {
+    "path": "dongtan_validation_optimization_20261205/verify_all.py",
+    "bytes": 3273,
+    "sha256": "5a73798182eeff124451628c034a0100ea1a5e6bc26914a5a0328337214acfe4",
+    "git_blob": "b492573ca88c2e008877118d4749973ecfc54698"
+  },
+  {
+    "path": "microseism-platform/frontend/public/thesis-replay/index.html",
+    "bytes": 4323,
+    "sha256": "dbe3dc5c2216b7e2af967d4eb3046e41054eb7f8fec10711b92305fdd8cd0848",
+    "git_blob": "2a2c7ffdec795a40c07339428f379d0dfbf21c90"
+  },
+  {
+    "path": "microseism-platform/frontend/public/thesis-replay/replay.css",
+    "bytes": 5656,
+    "sha256": "4645f9a793d99e348d12cdcde62036aa15023ea2dda8dc3cf57b8c515580a775",
+    "git_blob": "a2dcab03bbf33aa907268db209966b175082516d"
+  },
+  {
+    "path": "microseism-platform/frontend/public/thesis-replay/replay.js",
+    "bytes": 12472,
+    "sha256": "f82328926be5de7e5ed235573090dc567be80c6f57455188b502e8ff50a433d0",
+    "git_blob": "ef54184c27fb16164e97521b7606779b4be300d1"
+  },
+  {
+    "path": "microseism-platform/scripts/export_thesis_replay.py",
+    "bytes": 22006,
+    "sha256": "946b3e51bc25016f59d4791ff681a6dd90bacf94fe1a8d75d9ce9a698fa0a9d4",
+    "git_blob": "c3fbb12402b24cf16124cec31515c542dd1a7e6c"
+  },
+  {
+    "path": "README.md",
+    "bytes": 3291,
+    "sha256": "515d2e206c76d2e7e0c3f9f7d3fe289be05bc4620e38a25d8a2c5fe7babef6a7",
+    "git_blob": "297ed8d1e9e150a99ebb22920d9476a0d7387dd0"
+  },
+  {
+    "path": "实验与章节索引.md",
+    "bytes": 8593,
+    "sha256": "de0c9ad244471b0c9766cf2cd84f30a54bea43a30d05c6eef6dc9baeee5199dc",
+    "git_blob": "2b437d76cd55b37b37930643e47efe128ce88b9a"
+  },
+  {
+    "path": "verify_reported_results.py",
+    "bytes": 2502,
+    "sha256": "3ee9081481e423d3f1f2b7a0e2a33354a52974d43f7b2b2e2a0c6eb6427a8e9b",
+    "git_blob": "f3aca338795fe9fbbad860d537c61c999cac70ea"
+  }
+]

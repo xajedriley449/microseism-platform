@@ -1,0 +1,9 @@
+scope,family,arm,variant,baseline_nll,candidate_nll,delta_nll
+four_workface_holdouts,matched_front,D,full,9.424927425626928,9.53973701684565,0.11480959121872224
+four_workface_holdouts,matched_front,D,selected,9.424927425626928,9.466338492459478,0.04141106683255119
+four_workface_holdouts,matched_front,D_plus_C,full,9.424927425626928,9.593354890466157,0.16842746483923077
+four_workface_holdouts,matched_front,D_plus_C,selected,9.424927425626928,9.46232322385002,0.03739579822309359
+four_workface_holdouts,static,D,full,10.221669988056304,10.139040076384221,-0.08262991167208336
+four_workface_holdouts,static,D,selected,10.221669988056304,10.211977908399469,-0.009692079656835455
+four_workface_holdouts,static,D_plus_C,full,10.221669988056304,10.183647387870375,-0.03802260018592962
+four_workface_holdouts,static,D_plus_C,selected,10.221669988056304,10.260386205533248,0.03871621747694424

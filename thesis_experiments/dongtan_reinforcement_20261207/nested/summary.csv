@@ -1,0 +1,7 @@
+split,model,n,hit1,hit5,average_hit_0_to_5
+evaluation,kde_core_then_triview,139,102,129,0.7903514810392822
+evaluation,paper_triview,139,99,129,0.7887089032228526
+evaluation,recent_59,139,102,124,0.7813702776741502
+extension,kde_core_then_triview,10,2,8,0.5448351360081636
+extension,paper_triview,10,5,8,0.6113000665733378
+extension,recent_59,10,2,7,0.41040090813336877

@@ -1,0 +1,10 @@
+split,scope,days_exposed,episodes,positive_episodes_5pct,positive_days_5pct,expected_days_5pct,full_domain_positive_days,illustrative_episode_rate_lo,illustrative_episode_rate_hi
+validation,restart,0,0,0,0,0.0,0,,
+validation,explicit,0,0,0,0,0.0,0,,
+validation,advance_not_restart,71,0,0,15,13.803826161331683,22,,
+evaluation,restart,7,3,1,2,1.5080563319276774,2,0.008403758659612636,0.9057006759497539
+evaluation,explicit,4,2,0,0,0.6615619103651229,0,0.0,0.841886116991581
+evaluation,advance_not_restart,145,0,0,61,63.9782722092248,67,,
+extension,restart,3,1,0,0,0.1239041838515407,0,0.0,0.975
+extension,explicit,3,1,0,0,0.1239041838515407,0,0.0,0.975
+extension,advance_not_restart,6,0,0,3,0.3464413934759262,4,,
