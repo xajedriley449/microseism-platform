@@ -1219,9 +1219,9 @@
   },
   {
     "path": "dongtan_experiment_closeout_20261205/catalogue/run_catalogue_latency.py",
-    "bytes": 9059,
-    "sha256": "7ad738b7004b134abbd1ecadde092f243e6d2790eabefee9c363cb32caf89075",
-    "git_blob": "5fc0deb807c9d6592c3c2ff6dda2e79425c2633d"
+    "bytes": 9803,
+    "sha256": "a362032c39c2c3fc5634ff6024edd417308cfd5c5d59704c9a7e1c6c02d6a96b",
+    "git_blob": "210d294b0995213fa0ede1c430d0fcf36c6a4252"
   },
   {
     "path": "dongtan_experiment_closeout_20261205/energy/check_energy_stability.py",
@@ -1303,15 +1303,15 @@
   },
   {
     "path": "dongtan_followthrough_20261207/coordinate_uncertainty/run_coordinate_uncertainty.py",
-    "bytes": 6797,
-    "sha256": "0c682c2ef3ffd38f2f564ad2a96aab4e8b5e01cfa14b226f07d7d93a2f06bb1d",
-    "git_blob": "3e03239dbc8d896937920345b9299ad1160ef811"
+    "bytes": 7744,
+    "sha256": "407f86e3e040f283b572638460d4741416531e16e0f597600213ca9810bb2ac8",
+    "git_blob": "889ba31b42a02adb8ebaf4e55ca7e9f36f187eb6"
   },
   {
     "path": "dongtan_followthrough_20261207/coordinate_uncertainty/run_joint_control.py",
-    "bytes": 6018,
-    "sha256": "05c35bd164f2a5651e9b530dfc4a800910e3c5b18fbcddff56cfbc1e99981fd3",
-    "git_blob": "a6745ff532bd1c86480ea31e3741c58d96842243"
+    "bytes": 6539,
+    "sha256": "e6f5a305fde523113191f3378eb908da2b081a6ed69abad8755f5a5bd2ebdf88",
+    "git_blob": "7d705990c5940ea3de2b0fcfd273e0fa6b47c7b5"
   },
   {
     "path": "dongtan_followthrough_20261207/coordinate_uncertainty/评价方案.md",
@@ -1327,9 +1327,9 @@
   },
   {
     "path": "dongtan_followthrough_20261207/coverage_inverse/inverse_coverage.py",
-    "bytes": 4243,
-    "sha256": "179d70cb9e80e939c55b52a731946acf1b60474bb628d5a15ccd38549ad12d45",
-    "git_blob": "88784932253542f0b5e835864c74e22c0f7c5c41"
+    "bytes": 4659,
+    "sha256": "dd1a8252e1f1fe361c4b97a8e841c1d964d8a5d053ce770e2c84c520bc807d08",
+    "git_blob": "5b0c38dffbe6812344ae7a6d1701f8aeadc7097a"
   },
   {
     "path": "dongtan_followthrough_20261207/coverage_inverse/体积覆盖反查.md",
@@ -1357,9 +1357,9 @@
   },
   {
     "path": "dongtan_followthrough_20261207/dependence/run_marginal_control.py",
-    "bytes": 9261,
-    "sha256": "765d63f766c3f292c29452b31e820bc9c325de0262b88cf479114bdacc41dc52",
-    "git_blob": "97146f73172b7f94c1c070c08e7e21d3d64a9e52"
+    "bytes": 8161,
+    "sha256": "cce47c91ee0447fe86ab77b7616c9716d62f54e090e864f6765b0d94ba990af9",
+    "git_blob": "ab98f901170157df52e630c06776b4968a3628c6"
   },
   {
     "path": "dongtan_followthrough_20261207/dependence/评价方案.md",
@@ -1435,9 +1435,9 @@
   },
   {
     "path": "dongtan_followup_20261204/transfer/intake.py",
-    "bytes": 7352,
-    "sha256": "b33a4710138bfdb5b284fd283685fb87300151cb82cd76cd97bcbf1c744e801b",
-    "git_blob": "14fb71b0076db2429c5d41d613d28dbdc6dbe6f8"
+    "bytes": 7968,
+    "sha256": "f6a9436dc6b2154cd9548b470739b7014a4c6b741dc394c989f0b1812f9cad2b",
+    "git_blob": "1175dadad5d6b86d01fae083990fab5f7990c174"
   },
   {
     "path": "dongtan_followup_20261204/transfer/results/6306_summary.csv",
@@ -1471,9 +1471,9 @@
   },
   {
     "path": "dongtan_mainline_review_20261205/core/cache_factorial.py",
-    "bytes": 5259,
-    "sha256": "86ad5fcfe3d0f9e772954382508b008c75dea93f68968fbf0fce2c9c3308decd",
-    "git_blob": "638fb5e46b6220cc9168e7030cd08fa0fd90d8b8"
+    "bytes": 5486,
+    "sha256": "03bbd52645962c2e77a1e136e06d31359afece509428c588525dcfc1ef5f0f2f",
+    "git_blob": "cd97abf73eab1dbee34d8c48fdb151eb0135a3a9"
   },
   {
     "path": "dongtan_mainline_review_20261205/core/evaluate_factorial.py",
@@ -1519,15 +1519,15 @@
   },
   {
     "path": "dongtan_mainline_review_20261205/transfer/run_adaptive_transfer.py",
-    "bytes": 17610,
-    "sha256": "6c298117cb5600617d9b5da20ef882b91d924959517962439e3deac6df62f69c",
-    "git_blob": "3852d65583da1fb5f19598bbd7075d5c97ceb162"
+    "bytes": 19947,
+    "sha256": "4ce83053070c00e72ce07679682c87cd1a53157c09a2f5d957941af44e942abe",
+    "git_blob": "1708a640f613140e7510c0a865eac9914ee07d7f"
   },
   {
     "path": "dongtan_mainline_review_20261205/transfer/verify_and_plot.py",
-    "bytes": 8523,
-    "sha256": "79b170493c6c91f0b974344c39a47e432f3ad0645b2c35f2d876ff1be66a0074",
-    "git_blob": "a52ebd78dcc44bac5d5299204420e23df4bb0e17"
+    "bytes": 8888,
+    "sha256": "5b02eaff73b2c3210dea3e042c7b0181545a0c282fa7f61858d1113bfb0c918e",
+    "git_blob": "46beae079b777df9ba2968fc8eb323a652885853"
   },
   {
     "path": "dongtan_mainline_review_20261205/verify_all.py",
@@ -1579,9 +1579,9 @@
   },
   {
     "path": "dongtan_multilevel_coupling_20261205/coupling/run_coupling.py",
-    "bytes": 20255,
-    "sha256": "785a4388f56346094082f3977934bd3166786fec68c2e3232a6ad974f742fd36",
-    "git_blob": "b986d14e243e8fa089da4f0ba79841280df36986"
+    "bytes": 22119,
+    "sha256": "98edcbca512175fac915b38c3b100707012d7c9d9b1414f53d6cc61654de7a73",
+    "git_blob": "38a4015c1569f3398b1e77d4fed36a58516ccd04"
   },
   {
     "path": "dongtan_multilevel_coupling_20261205/donor/matched_weight.py",
@@ -1615,9 +1615,9 @@
   },
   {
     "path": "dongtan_reinforcement_20261207/budget/run_budget.py",
-    "bytes": 10255,
-    "sha256": "9bfd067504c133539696e4299947cebba878caa33a519a871686709257037048",
-    "git_blob": "934233ac87b48923d216f92ebc3a4b8799ce6802"
+    "bytes": 13342,
+    "sha256": "56940a1367c5637fc11c2d51291fb8904e54b597c868985b305a30f666a05943",
+    "git_blob": "7c0feafbb8af1a5ad06560c1db830175b2615275"
   },
   {
     "path": "dongtan_reinforcement_20261207/budget/summary.csv",
@@ -1819,9 +1819,9 @@
   },
   {
     "path": "dongtan_validation_optimization_20261205/risk/calibrate_region_risk.py",
-    "bytes": 15884,
-    "sha256": "b35a4f94518caeb85246f315483bab1a89511836f4776aab32ffed936ddbc4d6",
-    "git_blob": "2b466a4bbe7c96b881981b8a7fec0bb4d41b6b4f"
+    "bytes": 16372,
+    "sha256": "390ba9c71e7d1669a2513136450c018769eddb6ae4820112b73a250fe3654659",
+    "git_blob": "43bc4b3d232a04593cc815a93cb8c408833bfae6"
   },
   {
     "path": "dongtan_validation_optimization_20261205/risk/check_sparse_guard.py",
@@ -1849,33 +1849,33 @@
   },
   {
     "path": "microseism-platform/frontend/public/thesis-replay/index.html",
-    "bytes": 4323,
-    "sha256": "dbe3dc5c2216b7e2af967d4eb3046e41054eb7f8fec10711b92305fdd8cd0848",
-    "git_blob": "2a2c7ffdec795a40c07339428f379d0dfbf21c90"
+    "bytes": 4354,
+    "sha256": "26ba58cbe9c2e12a0a69559a9235347e222fca0386b593b9779cb2a33593a2d7",
+    "git_blob": "7c707b3df3fc081c62e5a41a712019a017833a22"
   },
   {
     "path": "microseism-platform/frontend/public/thesis-replay/replay.css",
-    "bytes": 5656,
-    "sha256": "4645f9a793d99e348d12cdcde62036aa15023ea2dda8dc3cf57b8c515580a775",
-    "git_blob": "a2dcab03bbf33aa907268db209966b175082516d"
+    "bytes": 5740,
+    "sha256": "8bfdbae8871d587caf191e1d4c9ddf371c6243c14b958dd6b8d037caa794d3cd",
+    "git_blob": "fed2a5b0b1c3707dad74d96abae521554442875f"
   },
   {
     "path": "microseism-platform/frontend/public/thesis-replay/replay.js",
-    "bytes": 12472,
-    "sha256": "f82328926be5de7e5ed235573090dc567be80c6f57455188b502e8ff50a433d0",
-    "git_blob": "ef54184c27fb16164e97521b7606779b4be300d1"
+    "bytes": 12907,
+    "sha256": "982569ef7f068edc1667fb37a2bb472f3eda3b112a55396f8aefe45c5d0d9dbc",
+    "git_blob": "6c53e53e7028cd0c4e0c4c2e5aeb0e7623f39c5a"
   },
   {
     "path": "microseism-platform/scripts/export_thesis_replay.py",
-    "bytes": 22006,
-    "sha256": "946b3e51bc25016f59d4791ff681a6dd90bacf94fe1a8d75d9ce9a698fa0a9d4",
-    "git_blob": "c3fbb12402b24cf16124cec31515c542dd1a7e6c"
+    "bytes": 24299,
+    "sha256": "32207c40ee82ea528b534b8f75c94f802e4d6751e621f9abcb0611480bc68e28",
+    "git_blob": "6afedc3a291c2a4dc3d8db76d1ae7b909f9502f5"
   },
   {
     "path": "实验与章节索引.md",
-    "bytes": 8593,
-    "sha256": "de0c9ad244471b0c9766cf2cd84f30a54bea43a30d05c6eef6dc9baeee5199dc",
-    "git_blob": "2b437d76cd55b37b37930643e47efe128ce88b9a"
+    "bytes": 8819,
+    "sha256": "737114492cf005abee99f1d077f800ec1327dccfcefcceb66137a0c9fa39cd6e",
+    "git_blob": "f3e150787f9201abd965374a0aa82692f9dbaf04"
   },
   {
     "path": "verify_reported_results.py",
@@ -1885,14 +1885,272 @@
   },
   {
     "path": "README.md",
-    "bytes": 3693,
-    "sha256": "039c5944d035a074093c3053f1b366da66ae11532c15e72839b40c6a18bc53f1",
-    "git_blob": "2a6abf0032a183840e7215ccf5a305c5254bb392"
+    "bytes": 3966,
+    "sha256": "23f74952968e41eb9918942be6b64f441a0f44b1e1d680eb559d04d88112e93f",
+    "git_blob": "b6621ca76bcf5432e92c0342bd13430a87a49f9a"
   },
   {
     "path": "lunwen/6306论文修订/东滩六采区整合工作稿/学术复核写作/export_final_replay.py",
-    "bytes": 6682,
-    "sha256": "76ca6fbceb9e7c6f0974dd4c2505711324f13208c6b9d3f554d3ad1125a17522",
-    "git_blob": "54f6d21d53df250408aea187d8cdbc094b08e645"
+    "bytes": 9702,
+    "sha256": "1414ad57f79456a68b8bb08d587323fcf0fba2209cc76ea199cc84c0a2c64a6c",
+    "git_blob": "55da893149f0adf02fdcbaeb9033859f7ead4e61"
+  },
+  {
+    "path": "microseism-platform/scripts/test_export_thesis_replay.py",
+    "bytes": 2197,
+    "sha256": "8421f25592f2c5d211fd44b54c3c316d882a9f6d5d5dcb3e3d8b1635a251a769",
+    "git_blob": "6fe8131e6db6fd73405a903a30f8ff60c6e22144"
+  },
+  {
+    "path": "dongtan_mainline_review_20261205/transfer/test_adaptive_transfer.py",
+    "bytes": 2921,
+    "sha256": "80167a604c3be8ac48e7805a2a705fb9977deeffc0573df732dbb4d2544c188f",
+    "git_blob": "fe459149a5894ec8df7ff8d4c0211c136fbfceb9"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/run_forecasts.py",
+    "bytes": 18880,
+    "sha256": "f7fd02adb2024b3af321c23578526bcd9aac6e64a6a90758240b94aea899c973",
+    "git_blob": "cc63edf5585b20cd66b3e007979e9e20c0452e2d"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/run_sensitivity.py",
+    "bytes": 4381,
+    "sha256": "5fd30f5824e4c4c7fea81e8dc55fa4eb123e5fc5faa3eb8fe007761e6f565c41",
+    "git_blob": "4a61cb60f0b0bba0d4574554d24127cbc3d7b3d3"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/run_text_conditioning.py",
+    "bytes": 6975,
+    "sha256": "85622750d1aa4d88ece1ed4e8383a116d964e2bd44c47ec8e608911f9e52eb91",
+    "git_blob": "4f5054b29f6a6282821190b0359437d1d0193d78"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/check_native_distribution.py",
+    "bytes": 2864,
+    "sha256": "db0baee57573716622f154ada1ce90296417006fae9ece8a9cc4685e4ca9a126",
+    "git_blob": "ffea5c12b410f13203c0083315403a2470dbdbf3"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/verify_no_cross_date_context.py",
+    "bytes": 3208,
+    "sha256": "24c48038022fc3ab17f8d47ed89acc29bc1e2239c1817bd3e098ea0ad8db7364",
+    "git_blob": "00e0ef4d8eb40269ff854d0caad9c4a36263f9c2"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/protocol.md",
+    "bytes": 1670,
+    "sha256": "4f9b0cdcf38fd02dc575a17e8cc07ce9eff0896a9f34f942ff894906421d4f61",
+    "git_blob": "9ffbee60bb29bc6fc6b59ede6d22afc5b1376616"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/text_protocol.md",
+    "bytes": 826,
+    "sha256": "76d9890feb71b8c5853016001de9107454af05b5809c0bfc7ddf5529ddd90d60",
+    "git_blob": "8fe7a599317afbafa8d773a2d7c33e8f791853bc"
+  },
+  {
+    "path": "dongtan_foundation_20261208/tabular/run_tabular.py",
+    "bytes": 12535,
+    "sha256": "88379f48661941dae094495216a671cf4f9e14ad9ec77f13b7d4fbe06e549d15",
+    "git_blob": "947b835bd970d709ca2e0ef476cd783c861d19f0"
+  },
+  {
+    "path": "dongtan_foundation_20261208/text/run_qwen_trials.py",
+    "bytes": 21477,
+    "sha256": "487a77d5e300c8003623c0adedfab888ae646a96d76d3f968edd10e2e7e22fbb",
+    "git_blob": "3bc3c66c829c5d94592bce147fd764e0b7fc32a1"
+  },
+  {
+    "path": "dongtan_foundation_20261208/text/run_qwen_operations.py",
+    "bytes": 6020,
+    "sha256": "e344277e1f497329c65b6a95f4c3edb402cc10237a68cf779773cc08f9930c18",
+    "git_blob": "a1c8a1f5a3bf068784152336cf6df957233bd425"
+  },
+  {
+    "path": "dongtan_foundation_20261208/text/analyze_forecast.py",
+    "bytes": 6990,
+    "sha256": "42a854493edd91b5330d3a43e98792cbcaabae084eca109534698b8ba7ef0675",
+    "git_blob": "59749cdcc7ed47c8dbdac9caf1e103bdd32ebe64"
+  },
+  {
+    "path": "dongtan_foundation_20261208/text/check_selection_cutoff.py",
+    "bytes": 2137,
+    "sha256": "4def7ee094fc9cc8a405dfa39be8fa4eb06b21bf49d999617d5c4d0d39b2437c",
+    "git_blob": "5cfb20959a141edb9a6f8b081fc00636f09533ac"
+  },
+  {
+    "path": "dongtan_foundation_20261208/verify_and_plot.py",
+    "bytes": 5870,
+    "sha256": "ae4a1ec702caa43d7cd4c52fccb03884057915f16279222e93de604ef192912c",
+    "git_blob": "f5961a22593eae7f43d5fee34657d0aeb7eb632b"
+  },
+  {
+    "path": "dongtan_foundation_20261208/thesis_revision/plot_count_intervals.py",
+    "bytes": 2972,
+    "sha256": "e65c40df942bd55117b19231b4f21bee5ef2c7eb87e77220b6a457daa44d1853",
+    "git_blob": "7b32f76bd361c06273bac56b2d9b087f8f6aca9b"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/已核验结果/count_summary.csv",
+    "bytes": 10934,
+    "sha256": "749f04f4b58c26039afbbf0dd395511e55b4c3369c05dc546aae7069b0ba6823",
+    "git_blob": "3daea9dd1d8b0be0410d108f93a7832ffb2f3868"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/已核验结果/native_distribution_summary.csv",
+    "bytes": 10699,
+    "sha256": "8efcaa1935690470b1c0827b9f9aeac741c2d198bb32363d9767e95185e9a2d1",
+    "git_blob": "b12a829e9e7cd40500dd569853d05ef40a9bd3a0"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/已核验结果/regional_summary.csv",
+    "bytes": 27154,
+    "sha256": "2077b45c84dc502f3b778c18522dde48dcfbe03d81c1747b8b4375b299d7c68d",
+    "git_blob": "6e4fb6973b9682dd5b53f4277a315572de1311d2"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/已核验结果/validation_weights.csv",
+    "bytes": 1998,
+    "sha256": "7f0542c08f99b57d4eb5c4f082d688a42d38090b99819d2831e474f4a282229b",
+    "git_blob": "5caecd41119a2a4baf56066227160b5976e99fbf"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/敏感性结果/context_count_summary.csv",
+    "bytes": 5148,
+    "sha256": "228d0abbc9f739d51434c00451069726b7d905d947411f5a26a189529353a1ff",
+    "git_blob": "b78f08bb19646041b8d41dc17a08aa160bd4d252"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/敏感性结果/context_regional_summary.csv",
+    "bytes": 13534,
+    "sha256": "e866cd5607004bde550cb3de6acb5a7f43647e93ba909c11642e3af4f65ebc58",
+    "git_blob": "423b00800e6f8b829601ce0f1965e86b3ac2a739"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/敏感性结果/context_validation_weights.csv",
+    "bytes": 963,
+    "sha256": "81d3fb1a47bd6946bd89e97e88b2f81deb31497dee284babd34822265253bf4e",
+    "git_blob": "fd398f350c7b436814b010be4196bfd4ee78dc3a"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/敏感性结果/d_count_summary.csv",
+    "bytes": 6354,
+    "sha256": "778a6fa36bf563c4bd0520d68b1fa14093df566e42bca11f1ba4572b5d5bcafe",
+    "git_blob": "4d38026bb7be031562f589b8ea65fad77f25e03a"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/敏感性结果/d_validation_weights.csv",
+    "bytes": 1306,
+    "sha256": "e9906dddb11f977396132dd3362be1b617903deae8a5134d23c68db50ea0bede",
+    "git_blob": "e13f4187257e027aa1b3405aeda92b59f032f06c"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/文本复核结果/count_summary.csv",
+    "bytes": 3948,
+    "sha256": "80942a59863335649c21c3427014f48ea485a16c37ba1f0c99781d6bd9ea3a40",
+    "git_blob": "c16822b9e8ec7caa7b957f3e5a64e5fb49ec61f7"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/文本复核结果/matched_text_delta.csv",
+    "bytes": 856,
+    "sha256": "09346a89c5f3352ee3f6cdad22d628d97c64f1f9c56a277be505ffef326fca32",
+    "git_blob": "e628ecc542df6800eebe97bf81969da41214276c"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/文本复核结果/regional_summary.csv",
+    "bytes": 10476,
+    "sha256": "4842cbffd07a65d7a7aac95cccdc7a07f8f7ac32b06d288eb104fd5cdacb159e",
+    "git_blob": "d3a90509655b818b76c42c62f3f24bf49857fe4b"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/文本复核结果/validation_weights.csv",
+    "bytes": 820,
+    "sha256": "dcda63edabe8b5f7ca5c24dfb38cdcc5088e3a444a5e72b4b9fc7be0d06c672c",
+    "git_blob": "7d45cc5f92bdc532ee6f5a75cae9440a1350d4fb"
+  },
+  {
+    "path": "dongtan_foundation_20261208/tabular/控制核验/daily_summary.csv",
+    "bytes": 10581,
+    "sha256": "38c55ec6c51fc56cac936b2035cfde351a3d334b3c073d380094c8071c7377e6",
+    "git_blob": "e6619fb6247b703f75458373dd378104223864ff"
+  },
+  {
+    "path": "dongtan_foundation_20261208/tabular/控制核验/paired_tabicl_vs_small_tree.csv",
+    "bytes": 283,
+    "sha256": "b512ceefc5274c7473b6e8cab952147672232dcebeedd50fd45259d498b43860",
+    "git_blob": "945ba5e32aecf2f2083adf4b7c21f2d184bc9959"
+  },
+  {
+    "path": "dongtan_foundation_20261208/tabular/控制核验/regional_summary.csv",
+    "bytes": 11571,
+    "sha256": "9593df3c1a7e01c77537617a5faed64160e1179feb82d3602938236fc7ca4143",
+    "git_blob": "f5d1b58597269597152f0f14dec4f6aa6b49a178"
+  },
+  {
+    "path": "dongtan_foundation_20261208/text/results/count_control_comparison_strict.csv",
+    "bytes": 5046,
+    "sha256": "4658b8ecea2d14e667dc5643cecbc8e10a649d789874f14607b04e93bea8111f",
+    "git_blob": "20ff1192c7a4c54453f221c4a017a05341339161"
+  },
+  {
+    "path": "dongtan_foundation_20261208/text/results/fixed_region_comparison_strict.csv",
+    "bytes": 8364,
+    "sha256": "82445a94ca41b39698cb733a7e4a4017ce4dfccd969ccf6b2235f61dfebf632b",
+    "git_blob": "3c63584f56e9a5933935694f6050e749ebba66b9"
+  },
+  {
+    "path": "dongtan_foundation_20261208/text/results/forecast_summary.csv",
+    "bytes": 1111,
+    "sha256": "193f537b2317682aa1bdeb72e0cf34b21a3967e43e280b24bd8ba3c75b310ff5",
+    "git_blob": "cf206c139f3b63e186498c9d161687ebb35075ad"
+  },
+  {
+    "path": "dongtan_foundation_20261208/text/results/operations_comparison.csv",
+    "bytes": 7497,
+    "sha256": "e01cc899a23ecd1e3468ee831e5c0ef6850d80e8123a84c9575d92f5a3a17f8e",
+    "git_blob": "a7307b5b4fd84a66fe0b6c4aceb918d757474b23"
+  },
+  {
+    "path": "dongtan_foundation_20261208/text/results/operations_fixed_regions_strict.csv",
+    "bytes": 8372,
+    "sha256": "f503bf427bb972881da6f4095956c9190415219936ccbdd6eb31afdd76e07ae1",
+    "git_blob": "f09f34b0eacd02c7d342971fba84ffae84bd2286"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/compare_d_counts.py",
+    "bytes": 6004,
+    "sha256": "1258d9725a784e8e38e69722978c7c653bbcb0e271fdfd1441146a3e3435f66f",
+    "git_blob": "f272aa05cdb18059a3ddeb6c05e23247a2229b33"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/d_mark_summary.csv",
+    "bytes": 424,
+    "sha256": "df1192a3558f16a15f2b60d43f0030107c2cfd352e1c188ea46cbeae141d9bbf",
+    "git_blob": "f84258a4d3f55c6169d796a7fc27d7665a8665b4"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/d_mark_intervals.json",
+    "bytes": 625,
+    "sha256": "96aa66a1098150ae8d52e7092a4f089a92dc503c4367ce0b4bb3dc476c70a85f",
+    "git_blob": "b32bdaf7d837b1e2e6dc6410cce4d199de4eb8bd"
+  },
+  {
+    "path": "dongtan_foundation_20261208/temporal/敏感性结果/verification.json",
+    "bytes": 82,
+    "sha256": "e9229689e7ca1f70e51d621a7c0ecaf94922d6e7272502c8b6d3580b15b1a5d7",
+    "git_blob": "d21232867d0bf11abdaf3790282864432311725a"
+  },
+  {
+    "path": "dongtan_foundation_20261208/README.md",
+    "bytes": 4779,
+    "sha256": "316e3930c4edbd5d21f4be001e043468a82f13362f5616b43f72fbaa9539ef19",
+    "git_blob": "0ecf323367e7969016102f385d3bdaac9376ccdb"
+  },
+  {
+    "path": "dongtan_foundation_20261208/verify_count_results.py",
+    "bytes": 3148,
+    "sha256": "d475a09743d663a520ada02a9368ccc3b526d009a39a33e33006b552f225c6a6",
+    "git_blob": "0d03c0275a0fd626cbf654a2dde2b92394f58b98"
   }
 ]

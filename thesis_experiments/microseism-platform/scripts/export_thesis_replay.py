@@ -7,6 +7,7 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+from tempfile import NamedTemporaryFile
 
 import numpy as np
 
@@ -29,12 +30,15 @@ def read_json(path):
 
 
 def source_hashes(*paths):
-    resolved = (path.resolve() for path in paths)
-    return {
-        (path.relative_to(WORKSPACE).as_posix() if path.is_relative_to(WORKSPACE) else path.name):
-        hashlib.sha256(path.read_bytes()).hexdigest()
-        for path in resolved
-    }
+    hashes = {}
+    for source in paths:
+        path = source.resolve()
+        key = path.relative_to(WORKSPACE).as_posix() if path.is_relative_to(WORKSPACE) else path.name
+        with path.open("rb") as file:
+            checksum = hashlib.file_digest(file, "sha256").hexdigest()
+        require(key not in hashes or hashes[key] == checksum, f"Conflicting source hashes for {key}")
+        hashes[key] = checksum
+    return hashes
 
 
 def require(condition, message):
@@ -42,17 +46,32 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def volume_and_budgets(probability, edges, percentages=BUDGETS, *, complete_cells=False):
+def grid_volume(edges):
+    for axis in "XYZ":
+        edge = edges[axis]
+        require(edge.ndim == 1 and edge.size > 1 and np.isfinite(edge).all() and np.all(np.diff(edge) > 0),
+                f"Invalid {axis} edges: need finite and strictly increasing coordinates")
     dx, dy, dz = (np.diff(edges[axis]) for axis in "XYZ")
     volume = dz[:, None, None] * dy[None, :, None] * dx[None, None, :]
+    require(np.isfinite(volume).all() and (volume > 0).all(), "Invalid physical voxel volumes")
+    return volume
+
+
+def volume_and_budgets(probability, edges, percentages=BUDGETS, *, complete_cells=False):
+    volume = grid_volume(edges)
+    require(probability.shape == volume.shape, "Probability field and physical axes disagree")
+    percentages = np.asarray(percentages, dtype=float)
+    require(percentages.ndim == 1 and percentages.size > 0 and np.isfinite(percentages).all()
+            and ((0 < percentages) & (percentages <= 100)).all(), "Volume budgets must be in (0, 100]")
     density = probability / volume
     order = np.argsort(-density.ravel(), kind="stable")
     running_volume = np.cumsum(volume.ravel()[order])
     if complete_cells:
         require(np.allclose(volume, volume.flat[0], rtol=0, atol=1e-10), "Uniform cells are required for floor selection")
-        budget_sizes = np.floor(volume.size * np.array(percentages) / 100).astype(int)
+        budget_sizes = np.floor(volume.size * percentages / 100).astype(int)
     else:
-        budget_sizes = np.searchsorted(running_volume, running_volume[-1] * np.array(percentages) / 100) + 1
+        budget_sizes = np.minimum(np.searchsorted(running_volume, running_volume[-1] * percentages / 100) + 1,
+                                  volume.size)
     require(np.all(budget_sizes > 0), "An empty volume budget was requested")
     ranks = np.empty_like(order, dtype=np.int32)
     ranks[order] = np.arange(len(order), dtype=np.int32)
@@ -69,31 +88,50 @@ def encode(values):
 
 
 def prepare_case(description, probability, expected, edges, events, references, *, budgets=None, reference_budgets=None):
-    shape = tuple(len(edges[axis]) - 1 for axis in "ZYX")
+    volume = grid_volume(edges)
+    shape = volume.shape
     require(probability.shape == expected.shape == shape, "Field and physical axes disagree")
     require(np.isfinite(probability).all() and np.all(probability >= 0)
             and abs(probability.sum(dtype=np.float64) - 1.0) < 3e-6, "Invalid cell probabilities")
-    require(np.isfinite(expected).all() and (expected >= 0).all(), "Invalid expected counts")
+    mu = description["mu"]
+    require(np.isfinite(mu) and mu >= 0 and np.isfinite(expected).all() and (expected >= 0).all(),
+            "Invalid expected counts")
+    require(np.allclose(expected, mu * probability, rtol=2e-6, atol=4e-10),
+            "Expected counts differ from mean times spatial probability")
     total = float(expected.sum(dtype=np.float64))
     require(abs(total - description["mu"]) < 2e-5, "Expected count field fails mass conservation")
     require(len(events) == description["observed"], "Event list and daily truth disagree")
     if budgets is None:
-        volume, budgets = volume_and_budgets(probability, edges)
-    else:
-        dx, dy, dz = (np.diff(edges[axis]) for axis in "XYZ")
-        volume = dz[:, None, None] * dy[None, :, None] * dx[None, None, :]
+        _, budgets = volume_and_budgets(probability, edges)
+    volume_total = volume.sum(dtype=np.float64)
+    require(budgets, "No volume budgets were supplied")
+    for selection in (budgets, reference_budgets):
+        if selection is None:
+            continue
+        require(selection.keys() == budgets.keys(), "Reference and forecast budgets disagree")
+        for key, (mask, fraction) in selection.items():
+            require(mask.dtype == np.bool_ and mask.shape == shape, f"Invalid voxel mask for budget {key}")
+            require(abs(volume[mask].sum(dtype=np.float64) / volume_total - fraction) < 1e-9,
+                    f"Physical fraction disagrees with the selected voxels for budget {key}")
+    require(len({(event["sourceRow"], event["id"]) for event in events}) == len(events), "Duplicate event identity")
+    plotted_events = []
     for event in events:
         def index(axis):
             coordinate = event[axis.lower()]
+            require(np.isfinite(coordinate), f"Invalid {axis} coordinate for event {event['id']}")
             return (len(edges[axis]) - 2 if coordinate == edges[axis][-1]
                     else int(np.searchsorted(edges[axis], coordinate, side="right") - 1))
 
         cell = tuple(index(axis) for axis in "ZYX")
         require(all(0 <= idx < n for idx, n in zip(cell, shape, strict=True)), "Event is outside grid")
-        event["cell"] = list(cell)
-        event["hit"] = {budget: bool(mask[cell]) for budget, (mask, _) in budgets.items()}
-        event["density_nll"] = float(-np.log(probability[cell] / volume[cell]))
-        event["voxel_expected_count"] = float(expected[cell])
+        require(probability[cell] > 0, f"Zero forecast probability at event {event['id']}")
+        plotted_events.append({
+            **event,
+            "cell": list(cell),
+            "hit": {budget: bool(mask[cell]) for budget, (mask, _) in budgets.items()},
+            "density_nll": float(np.log(volume[cell]) - np.log(probability[cell])),
+            "voxel_expected_count": float(expected[cell]),
+        })
 
     views = {}
     shared_max = 0.0
@@ -109,7 +147,7 @@ def prepare_case(description, probability, expected, edges, events, references, 
             "sum": float(projected.sum(dtype=np.float64)),
         }
     budget_receipts = {
-        budget: {"fraction": fraction, "hits": sum(e["hit"][budget] for e in events),
+        budget: {"fraction": fraction, "hits": sum(e["hit"][budget] for e in plotted_events),
                  "expectedCountInVolume": float(expected[mask].sum(dtype=np.float64))}
         for budget, (mask, fraction) in budgets.items()
     }
@@ -117,13 +155,13 @@ def prepare_case(description, probability, expected, edges, events, references, 
         for budget, (mask, _) in budgets.items():
             reference_mask, _ = reference_budgets[budget]
             budget_receipts[budget].update(
-                referenceHits=sum(bool(reference_mask[tuple(event["cell"])]) for event in events),
+                referenceHits=sum(bool(reference_mask[tuple(event["cell"])]) for event in plotted_events),
                 sameRegion=bool(np.array_equal(mask, reference_mask)),
             )
     return {
         **description, "sum": total, "shape": list(shape), "sharedMax": shared_max,
         "edges": {axis: coords.tolist() for axis, coords in edges.items()},
-        "views": views, "events": events, "sources": references,
+        "views": views, "events": plotted_events, "sources": references,
         "budgets": budget_receipts,
     }
 
@@ -349,6 +387,17 @@ def payload(cases):
     return "window.thesisReplayCases = " + data.replace("<", "\\u003c") + ";\n"
 
 
+def write_text_atomic(path, contents):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp", delete=False) as file:
+        pending = Path(file.name)
+    try:
+        pending.write_text(contents, encoding="utf-8")
+        pending.replace(path)
+    finally:
+        pending.unlink(missing_ok=True)
+
+
 def write_standalone(path, script):
     page = (OUTPUT / "index.html").read_text(encoding="utf-8")
     for tag, content in (
@@ -361,10 +410,7 @@ def write_standalone(path, script):
     ):
         require(page.count(tag) == 1, f"Unexpected standalone template marker: {tag}")
         page = page.replace(tag, content)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    pending = path.with_suffix(".tmp")
-    pending.write_text(page, encoding="utf-8")
-    pending.replace(path)
+    write_text_atomic(path, page)
 
 
 def main():
@@ -377,12 +423,9 @@ def main():
     if args.integrated_dir:
         cases.extend(integrated_case(args.integrated_dir, face, date)
                      for face, date in (("6306", "2023-06-09"), ("1208", "2023-04-01")))
-    OUTPUT.mkdir(parents=True, exist_ok=True)
     source = OUTPUT / "cases.js"
-    pending = source.with_suffix(".tmp")
     script = payload(cases)
-    pending.write_text(script, encoding="utf-8")
-    pending.replace(source)
+    write_text_atomic(source, script)
     if args.standalone_html:
         write_standalone(args.standalone_html, script)
     for case in cases:

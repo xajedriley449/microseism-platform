@@ -16,6 +16,7 @@
       <button id="print" type="button">打印当前案例</button>
     </div>
   </header>
+  <p id="load-error" role="alert" hidden></p>
   <main>
     <div class="heading">
       <div>
@@ -64,7 +65,7 @@
         <span id="event-budget"></span>
       </div>
       <table>
-        <thead><tr><th scope="col">图中编号</th><th scope="col">目录编号</th><th scope="col">能级</th><th scope="col">局部 X / m</th><th scope="col">局部 Y / m</th><th scope="col">Z / m</th><th scope="col">三维判定</th></tr></thead>
+        <thead><tr><th scope="col">图中编号</th><th scope="col">目录行号</th><th scope="col">目录编号</th><th scope="col">能级</th><th scope="col">局部 X / m</th><th scope="col">局部 Y / m</th><th scope="col">Z / m</th><th scope="col">三维判定</th></tr></thead>
         <tbody id="events"></tbody>
       </table>
     </section>
@@ -77,7 +78,6 @@
       <p id="model-metadata" hidden></p>
       <ul id="sources"></ul>
     </details>
-    <p id="load-error" role="alert" hidden></p>
   </main>
 </body>
 </html>

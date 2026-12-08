@@ -1,6 +1,5 @@
 """Compare fixed-XY section calibration with a control preserving both marginals."""
 import argparse
-import json
 from pathlib import Path
 import sys
 
@@ -11,9 +10,8 @@ import torch
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 PREV = ROOT / "dongtan_reinforcement_20261207"
-sys.path[:0] = [str(PREV / "budget"), str(PREV / "replication")]
+sys.path[:0] = [str(PREV / "budget"), str(HERE.parent / "coordinate_uncertainty")]
 from run_budget import FORMAL, intervals, iter_fields, minimum_budget
-from replay import exact_grid_history, panel_fields, prior
 from run_causal_fusion import projections
 
 COMPARISONS = [
@@ -26,8 +24,15 @@ TOL = 2e-9
 
 
 def rake(field, target, device):
-    matrix = torch.from_numpy(field.reshape(field.shape[0],-1)).to(device=device)
-    wanted = torch.from_numpy(target.reshape(field.shape[0],-1)).to(device=device)
+    if field.shape != target.shape or field.ndim != 3 or field.size == 0:
+        raise ValueError("Marginal matching requires two nonempty probability fields on the same 3-D grid")
+    matrix = torch.from_numpy(field.reshape(field.shape[0],-1)).to(device=device, dtype=torch.float64)
+    wanted = torch.from_numpy(target.reshape(target.shape[0],-1)).to(device=device, dtype=torch.float64)
+    for mass in (matrix, wanted):
+        if not torch.isfinite(mass).all() or mass.min() < 0:
+            raise ValueError("Marginal matching requires finite, nonnegative mass")
+        if not ((mass.sum(dim=0) > 0).all() and (mass.sum(dim=1) > 0).all()):
+            raise ValueError("Marginal matching requires positive mass in every XY column and Z layer")
     z = wanted.sum(dim=1)
     xy = wanted.sum(dim=0)
     scale_xy = torch.ones_like(xy)
@@ -55,44 +60,15 @@ def rake(field, target, device):
 
 
 def historical():
-    for record, volume, coords, edges, fields in iter_fields():
-        if record["split"].iloc[0] in FORMAL:
-            yield record, volume, coords, edges, fields["full_base"], fields["same_xy_sections"]
+    for record, volume, coords, edges, fields in iter_fields(FORMAL, include_compact=False):
+        yield record, volume, coords, edges, fields["full_base"], fields["same_xy_sections"]
 
 
 def later():
-    ext, kept, reports, engineering = prior.sources()
-    targets = ext.loc[ext["in_study_domain"] & ext["energy_j"].ge(10000)].copy()
-    assert len(targets) == 60
-    cutoffs = targets["day"] - pd.Timedelta(days=2)
-    assert not cutoffs.isin(reports["date"]).any()
-    assert not cutoffs.isin(engineering.loc[engineering["chainage_valid"].eq(1), "source_day"]).any()
-    torch.backends.cudnn.allow_tf32 = True
-    device = torch.device("cuda:0")
-    context, setup = prior.ablation.encoder.make_context()
-    # The original replayer extends the context through 20 April before appending later history.
-    prior.ablation.cases_with_extension(context)
-    axes = prior.extend_context(context, ext.loc[ext["energy_j"].ge(100)], setup)
-    dz,dy,dx = map(np.diff, axes)
-    volume = dz[:, None, None] * dy[None, :, None] * dx[None, None, :]
-    kept = exact_grid_history(kept, axes)
-    strength = prior._read_json(prior.CORRECTION_WEIGHTS)["xz_yz_given_xy"]
-    assert strength == .5
-    models = prior.ablation.load_models(
-        prior.CHECKPOINTS, "no_mining", device, prior.STRICT.sha(prior.CHECKPOINTS / "protocol.json"))
-    params = prior.STRICT.static(context, device)
-    lookup = {str(day): i for i, day in enumerate(context["xy"].days)}
-    for day, obs in targets.groupby("day"):
-        date = str(day.date())
-        index = lookup[date]
-        assert str(context["xy"].days[prior.STRICT.input_days(index)[1]]) == str((day-pd.Timedelta(days=2)).date())
-        raw = prior.ablation.encoder.predict_mass(models, context, index, params, device).cpu().numpy()
-        raw = np.maximum(raw.astype(np.float64), prior.FLOOR)
-        raw /= raw.sum()
-        kde, n = prior.memory(kept, day, axes, volume, {}, (10000, np.inf))
-        adjusted = panel_fields(raw, kde, strength if n else 0.0)["section_update"]
-        record = obs[["event_id","day"]].assign(split="later",band=np.where(obs.energy_j.ge(100000), 3, 2))
-        coords = tuple(obs[["iz","iy","ix"]].to_numpy(int).T)
+    from later_fields import iter_later_fields
+
+    for observed, volume, coords, axes, raw, adjusted in iter_later_fields():
+        record = observed[["event_id","day"]].assign(split="later", band=np.where(observed.energy_j.ge(100000), 3, 2))
         yield record, volume, coords, axes, raw, adjusted
 
 
@@ -134,7 +110,7 @@ def summarize(table):
     return pd.DataFrame(out)
 
 
-def main(part):
+def main(part, out=HERE):
     device = "cuda:0" if torch.cuda.is_available() else "cpu"
     torch.set_num_threads(3)
     emit = historical if part == "historical" else later
@@ -165,9 +141,10 @@ def main(part):
         {"evaluation":139,"extension":10} if part=="historical" else {"later":60})
     audits=pd.DataFrame(audit_rows)
     summary=summarize(table)
-    table.to_csv(HERE/f"{part}_event_scores.csv",index=False,encoding="utf-8-sig")
-    summary.to_csv(HERE/f"{part}_paired.csv",index=False,encoding="utf-8-sig")
-    audits.to_csv(HERE/f"{part}_margin_audit.csv",index=False,encoding="utf-8-sig")
+    out.mkdir(parents=True, exist_ok=True)
+    table.to_csv(out/f"{part}_event_scores.csv",index=False,encoding="utf-8-sig")
+    summary.to_csv(out/f"{part}_paired.csv",index=False,encoding="utf-8-sig")
+    audits.to_csv(out/f"{part}_margin_audit.csv",index=False,encoding="utf-8-sig")
     print("max numerical margins",audits[["iterations","tv_xy","tv_z","max_relative_z"]].max().to_dict())
     print(summary[["split","group","n","candidate","reference","delta_cond_z_nll","block14_lower","block14_upper"]].to_string(index=False))
 
@@ -175,5 +152,7 @@ def main(part):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("period",choices=["historical","later"])
-    main(parser.parse_args().period)
+    parser.add_argument("--out", type=Path, default=HERE)
+    args = parser.parse_args()
+    main(args.period, args.out)
 

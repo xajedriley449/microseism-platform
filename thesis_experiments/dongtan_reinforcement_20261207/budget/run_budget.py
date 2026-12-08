@@ -1,4 +1,6 @@
 """Replay frozen 6306 distributions and score a prespecified range of volume budgets."""
+import argparse
+from hashlib import file_digest
 import json
 from pathlib import Path
 import sys
@@ -9,7 +11,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "dongtan_deep_experiments_20261205/cross_view"))
-from run_causal_fusion import CACHE, FLOOR, load, marginal_residual, mass_change, memory, projections
+from run_causal_fusion import CACHE, load, marginal_residual, mass_change, memory, projections
 
 BUDGETS = (0.5, 1, 2, 3, 5, 7.5, 10)
 FORMAL = {"evaluation": ("2023-01-01", "2024-01-18"), "extension": ("2024-01-19", "2024-04-20")}
@@ -27,38 +29,80 @@ def minimum_budget(field, volume, coords):
     return np.asarray(taken) / vol.sum() * 100
 
 
-def iter_fields():
-    events, rates = load()
-    with np.load(CACHE / "axes.npz") as source:
+def snapshot_digest(path):
+    with path.open("rb") as stream:
+        return file_digest(stream, "sha256").hexdigest()
+
+
+def iter_fields(splits=None, *, include_compact=True):
+    cohort_path = CACHE / "cohort.json"
+    axes_path = CACHE / "axes.npz"
+    receipt = json.loads((CACHE / "inference_receipt.json").read_text("utf-8"))
+    cohort_digest = snapshot_digest(cohort_path)
+    if receipt["cohort_sha256"] != cohort_digest or receipt["axes_sha256"] != snapshot_digest(axes_path):
+        raise ValueError("Full-view replay cohort or grid differs from the frozen inference receipt")
+    with np.load(axes_path) as source:
         edges = tuple(source[f"{axis}_edges"] for axis in "zyx")
-    dz, dy, dx = map(np.diff, edges)
+    widths = tuple(map(np.diff, edges))
+    if any(axis.ndim != 1 or len(axis) < 2 or not np.isfinite(axis).all() or (width <= 0).any()
+           for axis, width in zip(edges, widths, strict=True)):
+        raise ValueError("Frozen grid edges must be finite and strictly increasing")
+    dz, dy, dx = widths
     volume = dz[:,None,None] * dy[None,:,None] * dx[None,None,:]
+    cases = json.loads(cohort_path.read_text("utf-8"))
+    expected_shape = (len(cases), *volume.shape)
+    complete_path = CACHE / "mass_cache.npy"
+    if "cache_sha256" in receipt and receipt["cache_sha256"] != snapshot_digest(complete_path):
+        raise ValueError("Full-view probability cache differs from the frozen inference receipt")
+    complete = np.load(complete_path, mmap_mode="r")
+    if tuple(receipt["shape"]) != expected_shape or complete.shape != expected_shape:
+        raise ValueError(f"Full-view replay cache does not match the frozen shape {expected_shape}")
+    if include_compact:
+        lean_path = CORE / "caches/mass_front_only.npy"
+        compact_receipt = json.loads(lean_path.with_name("mass_front_only_receipt.json").read_text("utf-8"))
+        if (compact_receipt["archive_cohort_sha256"] != cohort_digest
+                or compact_receipt["cache_sha256"] != snapshot_digest(lean_path)):
+            raise ValueError("Reduced-view replay cache or cohort differs from its frozen receipt")
+        lean = np.load(lean_path, mmap_mode="r")
+        if lean.shape != expected_shape:
+            raise ValueError(f"Reduced-view replay cache does not match the frozen shape {expected_shape}")
+        prior = json.loads((CORE / "results/selection.json").read_text("utf-8"))
+        if (prior["base"], prior["scheme"], prior["weight"]) != ("front_only", "rate_legacy", 1.0):
+            raise ValueError("Unexpected frozen reduced-view correction in selection.json")
+
+    events, rates = load()
     # Strong-KDE implementation explicitly filters the half-open physical grid before applying memory().
     for col, edge in zip(("z_m", "local_y_m", "local_x_m"), edges):
         events = events.loc[events[col].ge(edge[0]) & events[col].lt(edge[-1])]
-    cases = json.loads((CACHE / "cohort.json").read_text("utf-8"))
-    complete = np.load(CACHE / "mass_cache.npy", mmap_mode="r")
-    lean = np.load(CORE / "caches/mass_front_only.npy", mmap_mode="r")
     vertical_weight = json.loads((DEEP / "results/frozen_weights.json").read_text("utf-8"))["xz_yz_given_xy"]
-    prior = json.loads((CORE / "results/selection.json").read_text("utf-8"))
-    assert prior["base"] == "front_only" and prior["scheme"] == "rate_legacy" and prior["weight"] == 1.0
-    for case, raw_full, raw_lean in zip(cases, complete, lean, strict=True):
+    for i, case in enumerate(cases):
+        if splits is not None and case["split"] not in splits:
+            continue
         day = pd.Timestamp(case["date"])
         kde, n = memory(events, day, edges, volume, rates, (10_000, np.inf))
-        full = np.maximum(raw_full.astype(np.float64), FLOOR)
-        full /= full.sum()
-        compact = np.maximum(raw_lean.astype(np.float64), FLOOR)
-        compact /= compact.sum()
-        compact_components = marginal_residual(compact, kde)
-        comp_weight = rates.at[day, "mu"] / (rates.at[day, "mu"] + 0.35) if n else 0.0
-        compact = mass_change(compact, sum(compact_components) / 3, comp_weight, "all_views")
+        full = normalized_mass(complete[i], day, "full_base")
         _, xz, yz = marginal_residual(full, kde)
         conditioned = mass_change(full, (xz + yz) / 2, vertical_weight if n else 0.0, "xz_yz_given_xy")
         np.testing.assert_allclose(conditioned.sum(axis=0), full.sum(axis=0), rtol=0, atol=1e-13)
         coords = tuple(np.array([ev["cell"] for ev in case["events"]], dtype=int).T)
         observed = pd.DataFrame(case["events"])[["event_id","band","source_row"]].assign(day=day,split=case["split"])
-        fields = {"recent_59": kde, "full_base": full, "paper_triview": compact, "same_xy_sections": conditioned}
+        fields = {"recent_59": kde, "full_base": full}
+        if include_compact:
+            compact = normalized_mass(lean[i], day, "paper_triview")
+            compact_components = marginal_residual(compact, kde)
+            comp_weight = rates.at[day, "mu"] / (rates.at[day, "mu"] + 0.35) if n else 0.0
+            fields["paper_triview"] = mass_change(compact, sum(compact_components) / 3, comp_weight, "all_views")
+        fields["same_xy_sections"] = conditioned
         yield observed, volume, coords, edges, fields
+
+
+def normalized_mass(raw, day, label):
+    mass = raw.astype(np.float64)
+    total = mass.sum()
+    if not (mass.min() > 0 and abs(total - 1) < 2e-5):
+        raise ValueError(f"Invalid frozen probability field {label!r} on {day.date()}")
+    # Frozen caches use float32, so all positive entries are larger than the numerical floor.
+    return mass / total
 
 
 def run_fields():
@@ -93,22 +137,31 @@ def verify_anchors(scores):
 
 def intervals(days, diff, dates):
     day_index = pd.DatetimeIndex(days)
+    calendar = pd.date_range(*dates)
+    if calendar.empty or not day_index.isin(calendar).all():
+        raise ValueError(f"Scored event dates must fall within the declared interval {dates}")
+    diff = np.asarray(diff)
+    if diff.shape != (len(day_index),) or not np.isfinite(diff).all():
+        raise ValueError("One finite paired difference is required for each event date")
     sums = pd.DataFrame({"d":diff, "n":1.0}, index=day_index).groupby(level=0).sum()
-    sums = sums.reindex(pd.date_range(*dates),fill_value=0)
+    sums = sums.reindex(calendar,fill_value=0)
     monthly = sums.groupby(sums.index.to_period("M")).sum()
     ref = sums.index[0]
     fixed = sums.groupby((sums.index - ref).days // 14).sum()
     def draw(values):
         arr = values.to_numpy()
+        if np.count_nonzero(arr[:, 1]) < 2:
+            return np.nan, np.nan
         rng = np.random.default_rng(630607)
         draws = arr[rng.integers(len(arr),size=(10000,len(arr)))].sum(axis=1)
         ok = draws[:,1] > 0
         return np.quantile(draws[ok,0] / draws[ok,1], [0.025,0.975])
     lo,hi = draw(monthly)
     l14,h14 = draw(fixed)
-    drop = monthly.sum().to_numpy() - monthly.to_numpy()
-    drop = drop[drop[:,1] > 0]
-    loo = drop[:,0] / drop[:,1]
+    loo = np.array([np.nan])
+    if monthly["n"].gt(0).sum() >= 2:
+        drop = monthly.sum().to_numpy() - monthly.to_numpy()
+        loo = drop[:,0] / drop[:,1]
     return {"month_lower":lo,"month_upper":hi,"block14_lower":l14,"block14_upper":h14,
             "leave_month_min":loo.min(),"leave_month_max":loo.max()}
 
@@ -147,7 +200,7 @@ def summarize(scores):
     return pd.DataFrame(summary),pd.DataFrame(pairs)
 
 
-def plot(scores):
+def plot(scores, out):
     import matplotlib
     matplotlib.use("Agg")
     from matplotlib import pyplot as plt
@@ -174,17 +227,22 @@ def plot(scores):
     axes[0].set_ylabel("被圈定的实测震源占比（%）",fontproperties=f)
     fig.legend(*axes[0].get_legend_handles_labels(),prop=f,ncol=4,frameon=False,loc="lower center")
     fig.tight_layout(rect=(0,.08,1,1))
-    fig.savefig(HERE/"6306体积预算命中曲线.png",dpi=180,bbox_inches="tight")
+    fig.savefig(out/"6306体积预算命中曲线.png",dpi=180,bbox_inches="tight")
+    plt.close(fig)
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, default=HERE)
+    out = parser.parse_args().out
     result = run_fields()
     verify_anchors(result)
     summary,pairs = summarize(result)
-    result.to_csv(HERE/"event_ranks.csv",encoding="utf-8-sig",index=False)
-    summary.to_csv(HERE/"summary.csv",encoding="utf-8-sig",index=False)
-    pairs.to_csv(HERE/"paired_intervals.csv",encoding="utf-8-sig",index=False)
-    plot(result)
+    out.mkdir(parents=True, exist_ok=True)
+    result.to_csv(out/"event_ranks.csv",encoding="utf-8-sig",index=False)
+    summary.to_csv(out/"summary.csv",encoding="utf-8-sig",index=False)
+    pairs.to_csv(out/"paired_intervals.csv",encoding="utf-8-sig",index=False)
+    plot(result, out)
     print(summary.query("band=='C+D'").to_string(index=False))
     print(pairs.loc[pairs["metric"].isin(["average_hit_0_to_5","hit_at_1","hit_at_5","z_given_xy_nll"])].to_string(index=False))
 

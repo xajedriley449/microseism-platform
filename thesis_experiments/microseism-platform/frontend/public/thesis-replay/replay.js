@@ -6,6 +6,8 @@
   if (!Array.isArray(cases) || cases.length === 0) {
     $('load-error').hidden = false;
     $('load-error').textContent = '缺少 cases.js 冻结案例数据。请通过 export_thesis_replay.py 重新导出。';
+    document.querySelector('main').hidden = true;
+    $('print').disabled = true;
     return;
   }
 
@@ -149,12 +151,18 @@
     ctx.rect(left, top, right - left, bottom - top);
     ctx.clip();
     ctx.imageSmoothingEnabled = false;
-    // The horizontal axes use the 5 m grid. Draw each row with its actual vertical width,
-    // including the final short Z row of the 6306 grid.
+    const uniformX = x.every((coordinate, i) => Math.abs(coordinate - x[0] - i * (x[nx] - x[0]) / nx) < 1e-7);
+    // Draw the cells at their physical widths, including the final short Z row of the 6306 grid.
     for (let j = 0; j < ny; j++) {
       const y1 = screenY[j + 1];
       const rowHeight = screenY[j] - y1;
-      ctx.drawImage(cells, 0, j, nx, 1, left, y1, right - left, rowHeight + .5);
+      if (uniformX) {
+        ctx.drawImage(cells, 0, j, nx, 1, left, y1, right - left, rowHeight);
+      } else {
+        for (let i = 0; i < nx; i++) {
+          ctx.drawImage(cells, i, j, 1, 1, screenX[i], y1, screenX[i + 1] - screenX[i], rowHeight);
+        }
+      }
     }
     drawFootprint(ctx, decode(view.budgetFootprints[$('budget').value]), screenX, screenY);
     current.events.forEach((event, i) => drawPoint(ctx, sx(event[hx.toLowerCase()]), sy(event[hy.toLowerCase()]),
@@ -200,7 +208,8 @@
     const region = current.budgets[budget];
     const count = current.countModel ? ` · 日次数 ${countNames[current.countModel] || current.countModel}` : '';
     const seed = current.seed ? `（种子 ${current.seed}）` : '';
-    $('case-context').textContent = `${current.mine} ${current.face} 工作面 · ${current.date} · ${current.model}${seed}${count}`;
+    const cutoff = current.asof ? ` · 资料截止 ${current.asof}` : '';
+    $('case-context').textContent = `${current.mine} ${current.face} 工作面 · ${current.date}${cutoff} · ${current.model}${seed}${count}`;
     $('prediction').textContent = current.mu.toFixed(3);
     $('observation').textContent = current.observed;
     $('hit-count').textContent = `${region.hits} / ${current.observed}`;
@@ -217,7 +226,7 @@
     $('events').replaceChildren(...current.events.map((event, i) => {
       const row = document.createElement('tr');
       const hit = event.hit[budget];
-      for (const value of [i + 1, event.id, event.level, event.x.toFixed(2), event.y.toFixed(2), event.z.toFixed(2), hit ? '命中' : '未命中']) {
+      for (const value of [i + 1, event.sourceRow, event.id, event.level, event.x.toFixed(2), event.y.toFixed(2), event.z.toFixed(2), hit ? '命中' : '未命中']) {
         row.insertCell().textContent = value;
       }
       row.lastElementChild.className = hit ? 'event-hit' : 'event-miss';

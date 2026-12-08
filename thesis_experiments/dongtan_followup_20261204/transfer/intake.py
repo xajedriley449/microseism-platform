@@ -5,6 +5,7 @@ from __future__ import annotations
 from collections import defaultdict
 from pathlib import Path
 import json
+import os
 from struct import unpack_from
 
 import numpy as np
@@ -14,7 +15,8 @@ import shapely
 
 WORKSPACE = Path(__file__).resolve().parents[2]
 PROJECT = WORKSPACE / 'chazhi_6306_new6'
-CATALOGUES = tuple(Path('D:/workspace/python/data/dongtan') / f for f in ('6303-1.xls', '6305.xls'))
+CATALOGUE_DIR = Path(os.environ.get('DONGTAN_CATALOGUE_DIR', 'D:/workspace/python/data/dongtan'))
+CATALOGUES = tuple(CATALOGUE_DIR / f for f in ('6303-1.xls', '6305.xls'))
 CAD = WORKSPACE / 'chazhi_6306_new2/6306_stage02_registration_v3/results'
 CAD_ITEMS = CAD / 'registered_geometry.jsonl'
 CAD_LABELS = CAD / 'registered_labels.csv'
@@ -44,18 +46,27 @@ def biff_catalogue(path):
     cells = defaultdict(dict)
     offset = 0
     while offset < len(content):
+        if len(content) - offset < 4:
+            raise ValueError(f'Truncated BIFF record header in {path} at byte {offset}')
         opcode, length = unpack_from('<HH', content, offset)
         body = offset + 4
-        if body + length > len(content):
-            raise ValueError(f'Invalid BIFF record in {path}')
+        end = body + length
+        if end > len(content):
+            raise ValueError(f'Truncated BIFF record in {path} at byte {offset}')
         if opcode == 0x0204:
+            if length < 8:
+                raise ValueError(f'Invalid BIFF label length in {path} at byte {offset}')
             row, col, _, size = unpack_from('<HHHH', content, body)
+            if body + 8 + size > end:
+                raise ValueError(f'BIFF label crosses its record boundary in {path} at byte {offset}')
             cells[row][col] = content[body + 8:body + 8 + size].decode('gb18030')
         elif opcode == 0x0203:
+            if length < 14:
+                raise ValueError(f'Invalid BIFF number length in {path} at byte {offset}')
             row, col, _, value = unpack_from('<HHHd', content, body)
             cells[row][col] = value
-        offset = body + length
-    if cells.pop(0) != dict(enumerate(SOURCE_FIELDS)):
+        offset = end
+    if cells.pop(0, {}) != dict(enumerate(SOURCE_FIELDS)):
         raise ValueError(f'Unexpected sheet header in {path}')
     rows = [[row + 1, path.name, *(cells[row].get(col) for col in range(len(SOURCE_FIELDS)))]
             for row in sorted(cells)]

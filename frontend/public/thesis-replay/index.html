@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>高能矿震次日预测回放</title>
+  <link rel="stylesheet" href="replay.css">
+  <script defer src="cases.js"></script>
+  <script defer src="replay.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="brand"><span class="brand-mark" aria-hidden="true"></span>煤矿微震监测平台</span>
+      <button id="print" type="button">打印当前案例</button>
+    </div>
+  </header>
+  <p id="load-error" role="alert" hidden></p>
+  <main>
+    <div class="heading">
+      <div>
+        <h1>高能矿震次日预测回放</h1>
+        <p id="case-context"></p>
+      </div>
+      <div class="filters">
+        <label>工作面<select id="face"></select></label>
+        <label>预测目标日<select id="date"></select></label>
+        <label>预测模型<select id="model"></select></label>
+        <label>名义体积预算<select id="budget"></select></label>
+      </div>
+    </div>
+
+    <section aria-label="目标日统计" class="summary" aria-live="polite">
+      <div class="metric"><span>预计 C+D 事件次数</span><strong id="prediction"></strong><small>次</small></div>
+      <div class="metric"><span>实测 C+D 事件数</span><strong id="observation"></strong><small>条</small></div>
+      <div class="metric"><span>三维关注区命中</span><strong id="hit-count"></strong><small>条</small></div>
+      <div class="metric"><span>关注区内预计次数</span><strong id="budget-count"></strong><small>次</small></div>
+    </section>
+
+    <section class="plots" aria-labelledby="plots-heading">
+      <div class="panel-heading">
+        <h2 id="plots-heading">三平面期望计数及实际落点</h2>
+        <div class="legends">
+          <span><i class="region-icon" aria-hidden="true"></i>三维关注区投影</span>
+          <span><i class="hit-icon" aria-hidden="true"></i>三维命中</span>
+          <span><i class="miss-icon" aria-hidden="true"></i>三维漏点</span>
+        </div>
+      </div>
+      <div class="plot-grid">
+        <figure><figcaption><strong>XY</strong> 工作面平面 <span id="sum-XY"></span></figcaption><canvas id="view-XY" role="img" aria-label="XY 工作面平面"></canvas></figure>
+        <figure><figcaption><strong>XZ</strong> 走向剖面 <span id="sum-XZ"></span></figcaption><canvas id="view-XZ" role="img" aria-label="XZ 走向剖面"></canvas></figure>
+        <figure><figcaption><strong>YZ</strong> 横向剖面 <span id="sum-YZ"></span></figcaption><canvas id="view-YZ" role="img" aria-label="YZ 横向剖面"></canvas></figure>
+      </div>
+      <div class="colorbar" aria-label="统一色标">
+        <span>期望次数 / 投影格</span>
+        <div class="scale-container"><div class="scale"></div><div id="scale-labels"></div></div>
+      </div>
+      <p class="plot-note">各图由同一三维计数场沿另一轴求和，共享平方根色标。橙线是三维选区的投影，事件命中以原三维坐标判定。</p>
+    </section>
+
+    <section class="event-panel" aria-labelledby="events-heading">
+      <div class="panel-heading">
+        <h2 id="events-heading">实际高能事件</h2>
+        <span id="event-budget"></span>
+      </div>
+      <table>
+        <thead><tr><th scope="col">图中编号</th><th scope="col">目录行号</th><th scope="col">目录编号</th><th scope="col">能级</th><th scope="col">局部 X / m</th><th scope="col">局部 Y / m</th><th scope="col">Z / m</th><th scope="col">三维判定</th></tr></thead>
+        <tbody id="events"></tbody>
+      </table>
+    </section>
+
+    <details class="method">
+      <summary>数据与计算口径</summary>
+      <p>C+D 为能量不低于 10⁴ J 的目录事件。回放使用封存的次日模型输出及事后观测。体素按单位体积预测密度排序，同分体素按固定数组索引选入。</p>
+      <p>预计次数可为小数。三幅投影的总量分别等于同一个三维场的总量。Z 保留各试验使用的垂向坐标，现场垂向基准仍待核实。</p>
+      <p id="grid-metadata"></p>
+      <p id="model-metadata" hidden></p>
+      <ul id="sources"></ul>
+    </details>
+  </main>
+</body>
+</html>

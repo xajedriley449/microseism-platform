@@ -41,7 +41,12 @@ def verify(root):
                 np.testing.assert_allclose(field.sum(), 1, rtol=0, atol=1e-12)
         provenance = _read(root / f"6307_provenance_{radius}m.json")
         assert provenance["input_6307_events"] == 0
-        assert all(pd.Timestamp(day) < pd.Timestamp(provenance["snapshot"]) for day in provenance["dated_source_max"].values())
+        cutoff = pd.Timestamp(provenance["snapshot"]).tz_localize(None).normalize()
+        assert all(pd.Timestamp(day) < cutoff for day in provenance["dated_source_max"].values())
+        if "exclusive_calendar_cutoff" in provenance:
+            assert pd.Timestamp(provenance["exclusive_calendar_cutoff"]) == cutoff
+            used = provenance["tuning_outcome_dates"]
+            assert used and all(pd.Timestamp(row["min"]) <= pd.Timestamp(row["max"]) < cutoff for row in used.values())
         scenario_checks[str(radius)] = len(fields)
     return {"verified_outputs":len(_read(root / "verified_outputs.json")), "paired_event_predictions":len(event),
             "distinct_matched_events":len(ref), "dated_front_rows_checked":len(dated),

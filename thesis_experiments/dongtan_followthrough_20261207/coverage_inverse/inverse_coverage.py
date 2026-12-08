@@ -1,5 +1,6 @@
 """Reproduce direct and inverse physical-volume coverage on paired frozen forecasts."""
 
+import argparse
 from pathlib import Path
 
 import numpy as np
@@ -26,10 +27,13 @@ def block_coverage(paired, day_blocks, calendar_blocks):
     """Use the same paired block multiplicities across both forecast arms."""
     sizes = len(calendar_blocks)
     block_index = pd.Index(calendar_blocks).get_indexer(day_blocks)
-    assert (block_index >= 0).all()
+    if not len(paired) or len(block_index) != len(paired) or (block_index < 0).any():
+        raise ValueError("Each paired event must belong to a declared calendar block")
     rng = np.random.default_rng(630607)
     draws = rng.integers(sizes, size=(10_000, sizes))
-    weights = (draws[:, :, None] == np.arange(sizes)).sum(axis=1)[:, block_index]
+    row_offsets = np.arange(len(draws))[:, None] * sizes
+    block_counts = np.bincount((draws + row_offsets).ravel(), minlength=draws.size).reshape(draws.shape)
+    weights = block_counts[:, block_index]
     nonempty = weights.sum(axis=1) > 0
     weights = weights[nonempty]
     ordering = [np.argsort(paired[model].to_numpy()) for model in MODELS]
@@ -55,13 +59,12 @@ def inverse_coverage(paired, split):
         calendar_blocks = ((calendar - calendar[0]).days // 14).unique()
         intervals["block14"] = block_coverage(paired, event_blocks, calendar_blocks)
 
+    ordered = {model: np.sort(paired[model].to_numpy()) for model in MODELS}
     for rate in TARGETS:
         needed = (rate * len(paired) + 99) // 100
         result = {}
         for model in MODELS:
-            volume = float(paired[model].sort_values().iloc[needed - 1])
-            assert paired[model].lt(volume).sum() < needed <= paired[model].le(volume).sum()
-            result[f"{model}_volume_pct"] = volume
+            result[f"{model}_volume_pct"] = float(ordered[model][needed - 1])
         limits = {}
         for period, values in intervals.items():
             lo, hi = values[rate]
@@ -71,7 +74,7 @@ def inverse_coverage(paired, split):
                **limits}
 
 
-def main():
+def main(out=HERE):
     raw = pd.read_csv(BUDGET / "event_ranks.csv", parse_dates=["day"])
     archived = pd.read_csv(BUDGET / "summary.csv").query("band == 'C+D'").set_index(["split", "model"])
     selected = raw.loc[raw.split.isin(EXPECTED) & raw.model.isin(MODELS)]
@@ -83,12 +86,15 @@ def main():
         assert paired.gt(0).all(axis=None) and paired.le(100).all(axis=None)
         verify_direct_coverage(paired, split, archived)
         rows.extend(inverse_coverage(paired, split))
-    out = pd.DataFrame(rows)
-    assert len(out) == len(EXPECTED) * len(TARGETS)
-    print(out.round(4).to_string(index=False))
-    out.astype(object).where(out.notna(), None).to_csv(HERE / "inverse_coverage.csv", index=False,
-                                                       encoding="utf-8-sig")
+    table = pd.DataFrame(rows)
+    assert len(table) == len(EXPECTED) * len(TARGETS)
+    print(table.round(4).to_string(index=False))
+    out.mkdir(parents=True, exist_ok=True)
+    table.astype(object).where(table.notna(), None).to_csv(out / "inverse_coverage.csv", index=False,
+                                                          encoding="utf-8-sig")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, default=HERE)
+    main(parser.parse_args().out)

@@ -1,0 +1,9 @@
+split,days,d_events,count_source,mean_d_poisson_nll
+evaluation,383,10,d_direct_recent_rate,0.12339
+evaluation,383,10,recent_rate,0.11612
+evaluation,383,10,chronos-3_multienergy,0.11461
+evaluation,383,10,chronos-3_multienergy_operations,0.11392
+extension,93,1,d_direct_recent_rate,0.06810
+extension,93,1,recent_rate,0.06377
+extension,93,1,chronos-3_multienergy,0.05401
+extension,93,1,chronos-3_multienergy_operations,0.05223

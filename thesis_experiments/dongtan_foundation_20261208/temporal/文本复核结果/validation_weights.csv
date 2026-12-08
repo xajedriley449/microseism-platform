@@ -1,0 +1,16 @@
+model,weight,nll,validation_days
+recent_rate,0.0,0.30734191566808133,364
+recent_rate,0.25,0.30734191566808133,364
+recent_rate,0.5,0.30734191566808133,364
+recent_rate,0.75,0.30734191566808133,364
+recent_rate,1.0,0.30734191566808133,364
+chronos-3_matched_numeric,0.0,0.30734191566808133,364
+chronos-3_matched_numeric,0.25,0.2875580897098638,364
+chronos-3_matched_numeric,0.5,0.2693108175103395,364
+chronos-3_matched_numeric,0.75,0.25254907544098654,364
+chronos-3_matched_numeric,1.0,0.23808458103645438,364
+chronos-3_numeric_plus_report_text,0.0,0.30734191566808133,364
+chronos-3_numeric_plus_report_text,0.25,0.2870991988779204,364
+chronos-3_numeric_plus_report_text,0.5,0.2680874678183089,364
+chronos-3_numeric_plus_report_text,0.75,0.25032925832564423,364
+chronos-3_numeric_plus_report_text,1.0,0.23467003024000205,364

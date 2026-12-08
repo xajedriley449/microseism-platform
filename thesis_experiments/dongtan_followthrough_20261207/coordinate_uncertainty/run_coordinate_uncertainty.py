@@ -30,14 +30,20 @@ def exact_column_nll(field, axes, coords):
 
 
 def interval_voxels(edge, origin, radius, cell):
+    if not 0 <= cell < len(edge) - 1 or not edge[cell] <= origin < edge[cell + 1]:
+        raise ValueError("Catalogue coordinates must lie in the corresponding in-domain voxel")
+    if not np.isfinite(radius) or radius < 0:
+        raise ValueError("A scoring window needs a finite, nonnegative half-width")
     if radius == 0.:
         return slice(cell, cell + 1), np.ones(1), edge[cell+1] - edge[cell]
     lo, hi = np.clip((origin - radius, origin + radius), edge[0], edge[-1])
-    overlaps = np.maximum(0., np.minimum(edge[1:], hi) - np.maximum(edge[:-1], lo))
-    bins = np.flatnonzero(overlaps > 0.)
-    assert len(bins) > 0
-    span = slice(int(bins[0]), int(bins[-1]) + 1)
-    return span, overlaps[span]/np.diff(edge)[span], hi-lo
+    start = np.searchsorted(edge, lo, side='right') - 1
+    stop = np.searchsorted(edge, hi, side='left')
+    window_edges = edge[start:stop + 1]
+    if hi <= lo:
+        raise ValueError("The scoring window has no representable width in the grid")
+    overlap = np.minimum(window_edges[1:], hi) - np.maximum(window_edges[:-1], lo)
+    return slice(start, stop), overlap / np.diff(window_edges), hi - lo
 
 
 def window_nll(field, axes, positions, coords, radius):
@@ -56,11 +62,10 @@ def early():
     lookup = {event['event_id']:event['position_zyx'] for case in cases for event in case['events']}
     bands = pd.read_csv(REINFORCEMENT.parent/'dongtan_experiment_closeout_20261205/energy/results/paired_event_energy.csv')
     energy_column = next(iter(c for c in ('energy_j','energy') if c in bands), None)
-    assert energy_column
+    if energy_column is None or bands.groupby('event_id')[energy_column].nunique(dropna=False).gt(1).any():
+        raise ValueError('The frozen archive must provide one consistent energy per event')
     energies = bands.drop_duplicates('event_id').set_index('event_id')[energy_column]
-    for observed, _, coords, axes, fields in iter_fields():
-        if observed['split'].iloc[0] not in FORMAL:
-            continue
+    for observed, _, coords, axes, fields in iter_fields(FORMAL, include_compact=False):
         positions=np.array([lookup[event] for event in observed['event_id']])
         observed=observed.assign(energy_j=observed['event_id'].map(energies))
         yield observed, coords, axes, positions, (fields['full_base'], fields['same_xy_sections'])
@@ -91,11 +96,16 @@ def all_scores(iterator):
 
 
 def verify_exact(scores, archival_path, lookup, source_column):
-    archived = pd.read_csv(archival_path).loc[lambda p: p[source_column].isin(lookup)].copy()
+    archived = pd.read_csv(archival_path, parse_dates=['day']).loc[lambda p: p[source_column].isin(lookup)].copy()
+    if 'split' in archived:
+        archived = archived.loc[archived['split'].isin(FORMAL)].copy()
     archived['model'] = archived[source_column].map(lookup)
-    predicted = scores.query("scenario=='point'").set_index(['event_id','model']).sort_index()
-    wanted = archived.set_index(['event_id','model']).reindex(predicted.index)
-    assert wanted['z_given_xy_nll'].notna().all() and len(wanted) == len(predicted)
+    keys = ['day', 'event_id', 'model']
+    points = scores.loc[scores['scenario'].eq('point')].copy()
+    points['day'] = points['day'].astype('datetime64[ns]')
+    predicted = points.set_index(keys, verify_integrity=True).sort_index()
+    wanted = archived.set_index(keys, verify_integrity=True).sort_index()
+    pd.testing.assert_index_equal(predicted.index, wanted.index)
     np.testing.assert_allclose(predicted['nll'], wanted['z_given_xy_nll'], atol=1e-8, rtol=0.)
     return len(wanted)
 
@@ -118,9 +128,10 @@ def summarize(scores):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--stage',choices=['early','later'],required=True)
-    stage=parser.parse_args().stage
-    out=HERE/stage
-    out.mkdir(exist_ok=True)
+    parser.add_argument('--out', type=Path)
+    args = parser.parse_args()
+    stage = args.stage
+    out = args.out if args.out is not None else HERE / stage
     from threadpoolctl import threadpool_limits
     with threadpool_limits(limits=1):
         is_later = stage=='later'
@@ -128,8 +139,9 @@ if __name__=='__main__':
         lookup = {'network_base':'base', 'section_update':'sections'} if is_later else {
             'full_base':'base', 'same_xy_sections':'sections'}
         scores=all_scores(late() if is_later else early())
-        checked=verify_exact(scores, point_archive, lookup, 'method' if is_later else 'model')
+        checked = verify_exact(scores, point_archive, lookup, 'method' if is_later else 'model')
         assert checked == (120 if is_later else 298)
+        out.mkdir(parents=True, exist_ok=True)
         scores.to_csv(out/'event_scores.csv',encoding='utf-8-sig',index=False)
         summary=summarize(scores)
         summary.to_csv(out/'summary.csv',encoding='utf-8-sig',index=False)

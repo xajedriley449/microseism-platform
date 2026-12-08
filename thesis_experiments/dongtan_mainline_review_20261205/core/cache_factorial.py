@@ -40,9 +40,12 @@ def cache(output, name, models, context, cohort, values, checkpoint_paths, devic
     final = output / f"mass_{name}.npy"
     receipt = output / f"mass_{name}_receipt.json"
     source = {str(p):strict.sha(p) for p in checkpoint_paths}
+    cohort_digest = strict.sha(ARCHIVE / "cohort.json")
     if final.exists() and receipt.exists():
         archived = json.loads(receipt.read_text(encoding="utf-8"))
-        assert archived["checkpoint_sha256"] == source and archived["cache_sha256"] == strict.sha(final)
+        if (archived["archive_cohort_sha256"] != cohort_digest or archived["checkpoint_sha256"] != source
+                or archived["cache_sha256"] != coupling.cache_digest(final)):
+            raise ValueError(f"{name} cache has a different cohort, checkpoint, or probability field")
         return
     shape = context["geo"].shape
     partial = final.with_suffix(".incomplete.npy")
@@ -56,8 +59,8 @@ def cache(output, name, models, context, cohort, values, checkpoint_paths, devic
     maps.flush()
     del maps
     partial.replace(final)
-    strict.atomic_json(receipt, {"archive_cohort_sha256":strict.sha(ARCHIVE / "cohort.json"),
-                                 "checkpoint_sha256":source,"cache_sha256":strict.sha(final)})
+    strict.atomic_json(receipt, {"archive_cohort_sha256":cohort_digest,
+                                 "checkpoint_sha256":source,"cache_sha256":coupling.cache_digest(final)})
     print(f"Cached {name} for {len(cohort)} days", flush=True)
 
 

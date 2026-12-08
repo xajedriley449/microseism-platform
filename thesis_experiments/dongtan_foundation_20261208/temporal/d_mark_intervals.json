@@ -1,0 +1,26 @@
+{
+  "threshold_j": 100000,
+  "frozen_d_mark": 0.07528957528957529,
+  "d_mark_fit_last_day": "2021-12-30",
+  "shared_rate_floor": 0.01,
+  "contrast": "chronos-3_multienergy minus recent_rate",
+  "block_days": 14,
+  "bootstrap_samples": 5000,
+  "bootstrap_seed": 20261208,
+  "paired_results": {
+    "evaluation": {
+      "mean_nll_difference": -0.0015088365466147512,
+      "ci95": [
+        -0.011649566709501633,
+        0.007109991206808308
+      ]
+    },
+    "extension": {
+      "mean_nll_difference": -0.009766455463414463,
+      "ci95": [
+        -0.020739690525313874,
+        -0.003452152486800297
+      ]
+    }
+  }
+}

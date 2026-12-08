@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 import numpy as np
 import pandas as pd
-from scipy.special import gammaln
+from scipy.special import gammaln, xlogy
 from threadpoolctl import threadpool_limits
 import torch
 
@@ -26,6 +26,7 @@ from run_causal_fusion import CACHE,FLOOR,load,marginal_residual,mass_change,mem
 
 STATES=((2,"dated"),(3,"dated"),(3,"shift"),(5,"dated"),(5,"shift"))
 GATE_SCALE=(0.0,0.5,1.0,1.5)
+RECIPES=("delay_tuned_gate","original_gate","raw")
 
 
 def make_inputs(context,index,device,lag,layout):
@@ -65,14 +66,23 @@ def count_part(rates,scores):
         assert (refs["asof_day"].to_numpy() <= (primary.index-pd.Timedelta(days=lag)).to_numpy()).all()
         mu=refs["mu"].to_numpy()
         outcome=primary["count"].to_numpy()
-        pc=primary.assign(pred_count=mu,count_nll=mu-outcome*np.log(mu)+gammaln(outcome+1),
+        if not (np.isfinite(mu) & (mu >= 0)).all():
+            raise ValueError(f"Invalid Poisson intensity for catalogue lag {lag}")
+        pc=primary.assign(pred_count=mu,count_nll=mu-xlogy(outcome,mu)+gammaln(outcome+1),
                           brier=(-np.expm1(-mu)-(outcome>0))**2)
         for split,day in pc.groupby("split"):
             for layout in ("dated","shift") if lag!=2 else ("dated",):
                 part=scores.loc[scores["split"].eq(split)&scores["lag"].eq(lag)&scores["layout"].eq(layout)]
-                for name,group in part.groupby("recipe"):
-                    space=group.groupby("day")["xyz_nll"].sum().reindex(day.index,fill_value=0)
-                    assert len(group)==day["count"].sum()
+                for name in RECIPES:
+                    group=part.loc[part["recipe"].eq(name)]
+                    daily=group.groupby("day",dropna=False)["xyz_nll"]
+                    counts=daily.size()
+                    if (not counts.index.isin(day.index).all()
+                            or not np.array_equal(counts.reindex(day.index,fill_value=0),day["count"])):
+                        raise ValueError(f"Spatial cases do not match daily counts for {split}, lag {lag}, {layout}, {name}")
+                    if not np.isfinite(group["xyz_nll"].to_numpy(dtype=float)).all():
+                        raise ValueError(f"Invalid spatial NLL for {split}, lag {lag}, {layout}, {name}")
+                    space=daily.sum().reindex(day.index,fill_value=0)
                     rows.append({"split":split,"lag":lag,"layout":layout,"recipe":name,"days":len(day),
                                  "count_nll":day["count_nll"].mean(),"brier":day["brier"].mean(),
                                  "conditional_density_nll_per_day":space.mean(),

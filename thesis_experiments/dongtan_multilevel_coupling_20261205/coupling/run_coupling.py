@@ -4,15 +4,18 @@ from __future__ import annotations
 
 import argparse
 from collections import defaultdict
-from contextlib import ExitStack
+from contextlib import ExitStack, contextmanager
+from hashlib import file_digest
 import json
 import math
 from pathlib import Path
 import sys
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import numpy as np
 import torch
+from filelock import FileLock
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1] / "chazhi_6306_new6"
@@ -34,6 +37,30 @@ COHORTS = {"validation": (29, 36, 6), "evaluation": (107, 139, 10), "extension":
 
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def cache_digest(path):
+    with path.open("rb") as stream:
+        return file_digest(stream, "sha256").hexdigest()
+
+
+@contextmanager
+def staged_outputs(out, receipt_name):
+    out.mkdir(parents=True, exist_ok=True)
+    receipt = out / receipt_name
+    with FileLock(out / ".write.lock", timeout=0):
+        if receipt.exists():
+            raise FileExistsError(f"A completed run already has {receipt}; choose a new --out directory")
+        with TemporaryDirectory(prefix=".pending-", dir=out) as temporary:
+            pending = Path(temporary)
+            yield pending
+            pending_receipt = pending / receipt_name
+            if not pending_receipt.is_file():
+                raise RuntimeError(f"Cannot publish outputs without {receipt_name}")
+            for path in pending.iterdir():
+                if path != pending_receipt:
+                    path.replace(out / path.name)
+            pending_receipt.replace(receipt)
 
 
 def make_context():
@@ -131,8 +158,11 @@ def serialize_cases(cases):
 
 
 def forecast(out, requested, device):
-    out.mkdir(parents=True, exist_ok=True)
-    assert not (out / "inference_receipt.json").exists(), out
+    with staged_outputs(out, "inference_receipt.json") as pending:
+        write_forecast(pending, requested, device)
+
+
+def write_forecast(out, requested, device):
     torch.set_num_threads(4 if device.type == "cpu" else 1)
     context = make_context()
     geometry = context["geo"]
@@ -145,22 +175,26 @@ def forecast(out, requested, device):
     index = {str(day): i for i, day in enumerate(context["xy"].days)}
     actual, predict, digests = read_ensemble(requested, device)
     values = spatial.static(context, device)
-    cache = np.lib.format.open_memmap(out / "mass_cache.npy", "w+", dtype=np.float32,
-                                       shape=(len(dates), *geometry.shape))
-    with torch.inference_mode():
-        for i, key in enumerate(dates):
-            result = predict(context, index[key["date"]], values)
-            p = result.cpu().numpy() if isinstance(result, torch.Tensor) else np.asarray(result)
-            assert p.shape == tuple(geometry.shape) and np.isfinite(p).all() and p.min() > 0
-            assert abs(float(p.sum(dtype=np.float64)) - 1) < 2e-5
-            cache[i] = p
-            if (i + 1) % 20 == 0 or i + 1 == len(dates):
-                cache.flush()
-                print(f"{actual}: {i + 1}/{len(dates)}  {key['date']}", flush=True)
-    del cache
+    cache_path = out / "mass_cache.npy"
+    cache = np.lib.format.open_memmap(cache_path, "w+", dtype=np.float32, shape=(len(dates), *geometry.shape))
+    try:
+        with torch.inference_mode():
+            for i, key in enumerate(dates):
+                result = predict(context, index[key["date"]], values)
+                p = result.cpu().numpy() if isinstance(result, torch.Tensor) else np.asarray(result)
+                if (p.shape != tuple(geometry.shape) or not p.min() > 0
+                        or not abs(float(p.sum(dtype=np.float64)) - 1) < 2e-5):
+                    raise ValueError(f"Invalid inferred probability field on {key['date']}")
+                cache[i] = p
+                if (i + 1) % 20 == 0 or i + 1 == len(dates):
+                    cache.flush()
+                    print(f"{actual}: {i + 1}/{len(dates)}  {key['date']}", flush=True)
+    finally:
+        del cache
     spatial.atomic_json(out / "inference_receipt.json", {
         "encoder_requested": requested, "encoder_used": actual, "device": str(device),
         "cohort_sha256": spatial.sha(out / "cohort.json"), "axes_sha256": spatial.sha(out / "axes.npz"),
+        "cache_sha256": cache_digest(cache_path),
         "shape": [len(dates), *geometry.shape], "history_cutoff_j_inclusive": 100,
         "input_stop": "Same frozen D−2 scheme and geometry as the strict 100 J experiment",
         "model_inputs_sha256": digests,
@@ -347,17 +381,27 @@ def preservation_audit(dates, cache, ratios, selected):
 
 
 def score(out, donor):
-    assert not (out / "locked_weights.json").exists(), out
+    with staged_outputs(out, "locked_weights.json") as pending:
+        write_scores(out, pending, donor)
+    print(f"Completed {out}", flush=True)
+
+
+def write_scores(source, out, donor):
     torch.set_num_threads(4)
     verify_tilt()
-    receipt = read_json(out / "inference_receipt.json")
-    assert receipt["cohort_sha256"] == spatial.sha(out / "cohort.json")
-    assert receipt["axes_sha256"] == spatial.sha(out / "axes.npz")
-    dates = read_json(out / "cohort.json")
-    with np.load(out / "axes.npz", allow_pickle=False) as source:
-        edges = [source[f"{axis}_edges"] for axis in "xyz"]
-    cache = np.load(out / "mass_cache.npy", mmap_mode="r", allow_pickle=False)
-    assert list(cache.shape) == receipt["shape"]
+    receipt = read_json(source / "inference_receipt.json")
+    if (receipt["cohort_sha256"] != spatial.sha(source / "cohort.json")
+            or receipt["axes_sha256"] != spatial.sha(source / "axes.npz")):
+        raise ValueError("Forecast cohort or grid does not match its inference receipt")
+    dates = read_json(source / "cohort.json")
+    with np.load(source / "axes.npz", allow_pickle=False) as stored_axes:
+        edges = [stored_axes[f"{axis}_edges"] for axis in "xyz"]
+    cache_path = source / "mass_cache.npy"
+    if "cache_sha256" in receipt and cache_digest(cache_path) != receipt["cache_sha256"]:
+        raise ValueError("Forecast probability cache does not match its inference receipt")
+    cache = np.load(cache_path, mmap_mode="r", allow_pickle=False)
+    if list(cache.shape) != receipt["shape"] or cache.shape != (len(dates), *(len(axis) - 1 for axis in edges[::-1])):
+        raise ValueError("Forecast cache, grid and cohort shapes differ")
     ratios = read_maps(donor, edges)
     x, y, z = (np.diff(axis) for axis in edges)
     volume = z[:, None, None] * y[None, :, None] * x[None, None, :]
@@ -377,7 +421,6 @@ def score(out, donor):
         diagnostic["uncoupled_archived_replay"] = check_archived_baseline(rows)
     spatial.atomic_json(out / "model_validation.json", diagnostic)
     write_results(out, rows)
-    print(f"Completed {out}", flush=True)
 
 
 def main():

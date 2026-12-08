@@ -56,6 +56,7 @@ canvas { display: block; width: 100%; height: 244px; }
 .event-panel { margin-top: 14px; overflow-x: auto; }
 .event-panel .panel-heading { margin-bottom: 10px; }
 #event-budget { color: var(--muted); font-size: 12px; }
+#load-error { margin: 24px auto; max-width: 720px; padding: 18px; color: #a2392b; }
 table { width: 100%; border-collapse: collapse; font-size: 12px; text-align: left; font-variant-numeric: tabular-nums; white-space: nowrap; }
 th, td { padding: 7px 10px; border-bottom: 1px solid #e6edec; }
 thead { background: #eff5f4; }

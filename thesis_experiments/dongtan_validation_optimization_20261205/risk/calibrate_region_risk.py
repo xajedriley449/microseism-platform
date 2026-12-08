@@ -42,7 +42,8 @@ def exact_target_domain(events, rates):
         inside = np.ones(len(events), dtype=bool)
         for position, edge_key in axis_keys.items():
             edges = edge_arrays[edge_key]
-            inside &= events[position].ge(edges[0]).to_numpy() & events[position].lt(edges[-1]).to_numpy()
+            # The spatial scorer assigns an upper-edge event to the final voxel.
+            inside &= events[position].between(edges[0], edges[-1]).to_numpy()
     scoped = events.loc[inside]
     prior_counts = events.loc[events["energy_j"].ge(10_000)].groupby("day").size().reindex(rates.index,fill_value=0)
     counts = scoped.loc[scoped["energy_j"].ge(10_000)].groupby("day").size().reindex(rates.index,fill_value=0)
@@ -107,29 +108,40 @@ def fit_frozen(days, region):
 
 
 def gamma_count_policy(days, window=RECENT_WINDOW, exposure=PRIOR_EXPOSURE):
+    if not days.index.is_unique or days.index.hasnans:
+        raise ValueError("Rolling calibration requires one dated record per day")
+    ordered = days.sort_index()
+    dates = ordered.index
+    first = dates.searchsorted(dates - pd.Timedelta(days=window + 1), side="left")
+    last_known = dates - pd.Timedelta(days=2)
+    stop = dates.searchsorted(last_known, side="right")
     records = []
-    for date, now in days.iterrows():
-        last_known = date - pd.Timedelta(days=2)
-        starting = date - pd.Timedelta(days=window + 1)
-        known = days.loc[days.index.to_series().between(starting, last_known)]
+    for i, (date, now) in enumerate(ordered.iterrows()):
+        known = ordered.iloc[first[i]:stop[i]]
         alpha = exposure + known["count"].sum()
         beta = exposure + known["mu"].sum()
         records.append({"day": date, "known_max": known.index.max(), "known_days": len(known),
-                        "state_max": last_known, "alpha_count": alpha, "beta_count": beta,
-                        **state_parameters(known, now, alpha / beta)})
+                        "state_max": last_known[i], "alpha_count": alpha, "beta_count": beta,
+                        **state_parameters(known, now, alpha, beta)})
     updates = pd.DataFrame(records).set_index("day")
     assert (updates["known_max"].isna() | (updates["known_max"] <= updates.index - pd.Timedelta(days=2))).all()
-    return updates
+    return updates.reindex(days.index)
 
 
-def state_parameters(known, now, global_mean):
+def state_parameters(known, now, pooled_alpha, pooled_beta):
     params = {}
     for label, col in (("sparse", "support"), ("operations", "operation")):
-        # Unknown production must fall back to the pooled posterior, preserving reproducibility in gaps.
-        match = known.loc[known[col].eq(now[col])] if now[col] != "unknown" else known.iloc[:0]
-        params[f"alpha_{label}"] = SAME_STATE_EXPOSURE * global_mean + match["count"].sum()
-        params[f"beta_{label}"] = SAME_STATE_EXPOSURE + match["mu"].sum()
-        params[f"observed_days_{label}"] = len(match)
+        if now[col] == "unknown":
+            # Both parameters matter to Gamma–Poisson occurrence probabilities.
+            alpha, beta, n = pooled_alpha, pooled_beta, len(known)
+        else:
+            match = known.loc[known[col].eq(now[col])]
+            alpha = SAME_STATE_EXPOSURE * (pooled_alpha / pooled_beta) + match["count"].sum()
+            beta = SAME_STATE_EXPOSURE + match["mu"].sum()
+            n = len(match)
+        params[f"alpha_{label}"] = alpha
+        params[f"beta_{label}"] = beta
+        params[f"observed_days_{label}"] = n
     return params
 
 
@@ -197,7 +209,7 @@ def validate_causality(days, original):
         recent = altered.loc[altered.index.to_series().between(date-pd.Timedelta(days=RECENT_WINDOW-1), date)]
         a = PRIOR_EXPOSURE + recent["count"].sum()
         b = PRIOR_EXPOSURE + recent["mu"].sum()
-        result = {"alpha_count":a,"beta_count":b,**state_parameters(recent, altered.loc[target], a/b)}
+        result = {"alpha_count":a,"beta_count":b,**state_parameters(recent, altered.loc[target], a, b)}
         np.testing.assert_allclose([original.at[target, key] for key in result],list(result.values()),atol=1e-13)
 
 

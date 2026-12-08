@@ -55,14 +55,20 @@ def verify_scores(scored, stage):
     archive = "historical" if stage == "early" else "later"
     prior_points = pd.read_csv(MARGINAL_CONTROL / f"{archive}_event_scores.csv")
     prior_windows = pd.read_csv(HERE / stage / "event_scores.csv")
-    identity = ["event_id", "split", "scenario", "model"]
-    point = scored.loc[scored.scenario.eq("point")].set_index(identity).nll.sort_index()
-    expected = prior_points.assign(scenario="point").set_index(identity).z_given_xy_nll.sort_index()
+    identity = ["day", "event_id", "split", "scenario", "model"]
+    for table in (prior_points, prior_windows):
+        table["day"] = pd.to_datetime(table["day"])
+    scored = scored.assign(day=scored.day.astype("datetime64[ns]"))
+    point = scored.loc[scored.scenario.eq("point")].set_index(identity, verify_integrity=True).nll.sort_index()
+    expected = prior_points.assign(scenario="point").set_index(identity, verify_integrity=True).z_given_xy_nll.sort_index()
     pd.testing.assert_index_equal(point.index, expected.index)
     np.testing.assert_allclose(point, expected, atol=1e-8, rtol=0)
     models = {"base": "baseline", "sections": "sections"}
-    expected = prior_windows.assign(model=prior_windows.model.map(models)).set_index(identity).nll
-    original = scored.set_index(identity).nll.reindex(expected.index)
+    expected = (prior_windows.assign(model=prior_windows.model.map(models))
+                .set_index(identity, verify_integrity=True).nll.sort_index())
+    original = (scored.loc[scored.model.isin(models.values())]
+                .set_index(identity, verify_integrity=True).nll.sort_index())
+    pd.testing.assert_index_equal(original.index, expected.index)
     np.testing.assert_allclose(original, expected, atol=1e-8, rtol=0)
     return {"matched_point_scores_reproduced": len(point), "original_window_scores_reproduced": len(original)}
 
@@ -86,7 +92,7 @@ def summarize(scored):
     return pd.DataFrame(rows)
 
 
-def main(stage):
+def main(stage, out=None):
     cohort = early if stage == "early" else late
     target_sizes = {"evaluation": 139, "extension": 10} if stage == "early" else {"later": 60}
     device = "cuda:0" if torch.cuda.is_available() else "cpu"
@@ -96,7 +102,7 @@ def main(stage):
         assert scored.drop_duplicates("event_id").groupby("split").size().to_dict() == target_sizes
         verification = verify_scores(scored, stage)
         summary = summarize(scored)
-    out = HERE / "joint" / stage
+    out = out if out is not None else HERE / "joint" / stage
     out.mkdir(parents=True, exist_ok=True)
     for table, filename in ((scored, "event_scores.csv"), (audits, "margin_audit.csv"), (summary, "summary.csv")):
         table.to_csv(out / filename, encoding="utf-8-sig", index=False)
@@ -114,4 +120,6 @@ def main(stage):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stage", required=True, choices=["early", "later"])
-    main(parser.parse_args().stage)
+    parser.add_argument("--out", type=Path)
+    args = parser.parse_args()
+    main(args.stage, args.out)
