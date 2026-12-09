@@ -1,0 +1,25 @@
+{
+  "days": 476,
+  "new_forecast_cache_days": 361,
+  "reused_and_replayed_base_days": 115,
+  "region_rows": 3808,
+  "checked_event_model_rows": 298,
+  "event_count": 149,
+  "maximum_differences_on_cached_dates": {
+    "base_max_abs": 0.0,
+    "base_l1": 0.0,
+    "triview_max_abs": 0.0,
+    "triview_l1": 0.0,
+    "triview_mask_xor_1": 0.0,
+    "triview_mask_xor_5": 0.0
+  },
+  "base_exact_sha256_matches": 115,
+  "final_exact_sha256_matches": 115,
+  "max_cached_selection_mass_error": 5.551115123125784e-16,
+  "max_archive_event_nll_error": 3.552713678800501e-15,
+  "whole_cell_vs_legacy_point_rank_differences": {
+    "1": 0,
+    "5": 0
+  },
+  "region_sha256": "0751023e85e6b46706fa6c65dd867d0f5c9b9aefbeed27c691bc9a601267bddc"
+}

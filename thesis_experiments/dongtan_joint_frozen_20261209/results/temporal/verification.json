@@ -1,0 +1,91 @@
+{
+  "status": "verified",
+  "source_sha256": {
+    "chazhi_6306_new6/dongtan_prior_experiment/temporal.py": "fbfdf4eaaa501aafa1639b3bcf1fbec42d75f957906e8e4f4701b2d066ab4205",
+    "chazhi_6306_new6/results/dongtan_engineering_prior_v3/temporal_summary.json": "13f7f60cc801c30fa1250a6248ff1a878f3e3c8112e8ba52522145cb5780317b",
+    "chazhi_6306_new6/results/dongtan_engineering_prior_v3/temporal_model_selection.csv": "3a634e1f65fe585d81b3387e59de25b7678081844706f5f16e5b15cf3b2df62b",
+    "chazhi_6306_new6/results/dongtan_engineering_prior_v3/temporal_forecasts.csv": "6ec84b022c357ca80ef5d63bed2d3bdbbc861b71dd39b03cb2c72e54adfed724",
+    "chazhi_6306_new6/results/6306_frozen_temporal_extension_v1/daily_forecasts.csv": "2a8c66e27d927495d6b2beea9dcbbb5ee9f2714f44eb09e9b27ab6fb8bf09d2a",
+    "chazhi_6306_new6/data/source/events_local.csv": "5318666420a577d67e58c3525f3fd8043fdd03efd5570e8711600d04ce763108",
+    "chazhi_6306_new6/results/6306_frozen_temporal_extension_v1/extension_events_local.csv": "c276ff0f12825bc21b84b529737fa85ed38f1fc1a67f035794b6dba93dfb5513",
+    "dongtan_multilevel_coupling_20261205/coupling/results_convgru/axes.npz": "030737cf504a8ab73024cb1f6be636eeaf535b750d033271e034625df82e799f",
+    "dongtan_foundation_20261208/temporal/已核验结果/chronos-3_multienergy.csv": "9ff1fa428016ee198348a241ec7bf5a3ba121ac2b1eddde610b299b7a8de04d3",
+    "dongtan_foundation_20261208/temporal/已核验结果/daily_count_scores.csv": "576cdc91b35862afbefc6fe72230fd71f3d2c43ab3290651968448be874ce8de",
+    "dongtan_foundation_20261208/temporal/已核验结果/verification.json": "93e4652580a1ab550e379a7633cf2d83830c0914dc0c19557dc8f8a2948de7b2",
+    "dongtan_validation_optimization_20261205/risk/calibrate_region_risk.py": "390ba9c71e7d1669a2513136450c018769eddb6ae4820112b73a250fe3654659",
+    "dongtan_validation_optimization_20261205/risk/results_exact/daily_covariates.csv": "28aee64bfcecd0c1125d62e71ac875a080dac5eaec25dad68062e658b6877199",
+    "dongtan_validation_optimization_20261205/risk/results_exact/daily_update_audit.csv": "85d51a61db33978a3318a91d0222683af0a48ca2e357b48f153922687c4c1143",
+    "dongtan_code_audit_20261207/regional_calibration_recheck/daily_update_audit.csv": "3bcf48dc55a37f0036829e9ec8f126d7535874d002959dd57fbff02ed5aefdd7"
+  },
+  "heads": [
+    "recent",
+    "chronos"
+  ],
+  "forecast_lag_days": 2,
+  "window_selection": {
+    "train_days": 685,
+    "train_cd": 515,
+    "train_mean": 0.7518248175182481,
+    "training_period": [
+      "2020-02-16",
+      "2021-12-31"
+    ],
+    "prior_exposure_days": 7,
+    "archived_validation_period": [
+      "2022-01-01",
+      "2022-12-31"
+    ],
+    "strict_validation_period": [
+      "2022-01-01",
+      "2022-12-30"
+    ],
+    "archived_selected_window_days": 60,
+    "strict_selected_window_days": 60,
+    "original_rate_max_abs_difference": 8.326672684688674e-17
+  },
+  "count_domain": "Frozen XYZ voxel edges, inclusive lower and exclusive upper bounds",
+  "chronos": {
+    "label": "chronos-3_multienergy",
+    "locked_weight": 1.0,
+    "selection_last_day": "2022-12-30",
+    "history_days": 120,
+    "model_revision": "82143e8cca0640097599f53020829e66423e1f20"
+  },
+  "gamma_window_days": 120,
+  "gamma_pooled_prior_exposure": 10,
+  "gamma_state_prior_exposure": 5,
+  "gamma_anchors": {
+    "corrected_anchor_days": 841,
+    "corrected_anchor_max_abs_difference": 1.4210854715202004e-14,
+    "original_anchor_unchanged_days": 838,
+    "original_unknown_state_correction_count": 3
+  },
+  "gamma_exposure": "Each head uses its own archived history of daily forecast means",
+  "cohorts": {
+    "validation": {
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "days": 365,
+      "events": 36,
+      "positive_days": 29
+    },
+    "evaluation": {
+      "start": "2023-01-01",
+      "end": "2024-01-18",
+      "days": 383,
+      "events": 139,
+      "positive_days": 107
+    },
+    "extension": {
+      "start": "2024-01-19",
+      "end": "2024-04-20",
+      "days": 93,
+      "events": 10,
+      "positive_days": 8
+    }
+  },
+  "output_sha256": {
+    "rates.csv": "d02d67d62a671d64a0884011abd372105821f725b1c02d0bdba66efc95df069d",
+    "window_sensitivity.csv": "def02c7d2a2b72aa5d312f15236f42bbf371bc4f226de485d69d5e4150aa45cd"
+  }
+}

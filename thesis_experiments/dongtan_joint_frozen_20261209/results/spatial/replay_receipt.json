@@ -1,0 +1,53 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "device": "cuda:0",
+  "torch": "2.1.1+cu118",
+  "numpy": "1.24.0",
+  "block_days": 14,
+  "source_order": "ZYX",
+  "kde_threshold_j": 10000,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "grid_shape_zyx": [
+    75,
+    107,
+    304
+  ],
+  "input_sha256": {
+    "replay_code": "8ea7901994a2c39f687ee1a9c07bf5e4c69de583bd6b0e78e49e8c93c461e8f2",
+    "archive_basal_field": "1ca3a1fc37804b43a3b04f1e265e9e78affb464692bb873208891dbbbb7cc079",
+    "archive_cohort": "77539a66627500eb0750fcf5ac10a048dfae3613606ccdeaeed1bcc02078be0c",
+    "grid": "030737cf504a8ab73024cb1f6be636eeaf535b750d033271e034625df82e799f",
+    "spatial_selection": "17dca969f83e73d060d388ad21ab03f4087e856282623a706579af62494fbcf7",
+    "spatial_protocol": "4f3085b8e9fab455c179b1536c1e092f9cdc0c8f0d04399bf4a7765a5e081f17",
+    "frozen_checkpoints": {
+      "front_only_seed42.pt": "14ff275103a53bf38d2b94127b20c17b02991d4003f908fa71b5a37dd7f8071c",
+      "front_only_seed43.pt": "278e014c32bcf299442ef7c97121c3003e29fec2e0a96db2a04145bab2ae2dc3",
+      "front_only_seed44.pt": "bd76285417dc5f8e5437f36b335f4c9af2ff5b71ef535780ab28b85866ebb6ba"
+    }
+  },
+  "fixed_reference": {
+    "date": "2023-01-01",
+    "asof_date": "2022-12-30",
+    "history_events": 0,
+    "last_history_event": null,
+    "uniform_fallback": true,
+    "field_sha256": "721f0a2c36167a2d25badca26b6e9129a86e7d2bbf85d3776fc3a463c7029ff7",
+    "rule": "Whole cells; descending probability per physical volume; stable flat index for ties",
+    "regions": {
+      "1": {
+        "voxels": 24131,
+        "sha256": "73037c538111f7cd82df66360511e8e7134161b58a1c76775a2b50c6dea26e44",
+        "volume_fraction": 0.009999907969849491
+      },
+      "5": {
+        "voxels": 120656,
+        "sha256": "18cddedff29baf4eaf52fe479b15550cce9a58baec4ad131e8ae879cbb26c8f6",
+        "volume_fraction": 0.04999995425014132
+      }
+    }
+  }
+}

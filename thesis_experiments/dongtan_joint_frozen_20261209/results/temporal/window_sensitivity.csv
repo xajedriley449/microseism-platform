@@ -1,0 +1,5 @@
+window_days,archived_validation_days,archived_validation_nll,strict_validation_days,strict_validation_nll,archived_selected,strict_selected
+7,365,0.4898228790155395,364,0.49013581986789234,False,False
+14,365,0.39748707857898974,364,0.39789059178248676,False,False
+28,365,0.328317109165,364,0.32880598868604766,False,False
+60,365,0.30671508538277636,364,0.3073419156680814,True,True

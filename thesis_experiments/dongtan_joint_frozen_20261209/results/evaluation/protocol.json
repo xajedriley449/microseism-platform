@@ -1,0 +1,46 @@
+{
+  "arms": {
+    "A": [
+      "kde",
+      "recent"
+    ],
+    "B": [
+      "triview",
+      "recent"
+    ],
+    "C": [
+      "kde",
+      "chronos"
+    ],
+    "D": [
+      "triview",
+      "chronos"
+    ]
+  },
+  "strict_sensitivity_arms": {},
+  "periods": {
+    "evaluation": [
+      "2023-01-01",
+      "2024-01-18"
+    ],
+    "extension": [
+      "2024-01-19",
+      "2024-04-20"
+    ]
+  },
+  "draws": 5000,
+  "seed": 6306,
+  "log_epsilon": 1e-12,
+  "intervals": "95% percentile paired bootstrap within each split; non-overlapping 14-day blocks from first day and calendar-month blocks; reweight by sampled day count; cumulative bias uses the original split day count",
+  "count_bias_sign": "forecast predictive mean minus observed count",
+  "gamma": "rate parameterization; E[N]=raw_mean*alpha/beta; P(N>=1)=1-(1+raw_mean/beta)^(-alpha); use each head's archived alpha and beta",
+  "own_region_interpretation": "cross-space contrasts combine region selection and probability and may compare different outcomes; time contrasts within a space fix the masks and labels",
+  "inputs_sha256": {
+    "spatial": "0751023e85e6b46706fa6c65dd867d0f5c9b9aefbeed27c691bc9a601267bddc",
+    "temporal": "d02d67d62a671d64a0884011abd372105821f725b1c02d0bdba66efc95df069d"
+  },
+  "local_daily_files": [
+    "daily.csv",
+    "count_daily.csv"
+  ]
+}
